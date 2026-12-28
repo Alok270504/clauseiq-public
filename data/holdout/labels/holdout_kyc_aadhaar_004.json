@@ -1,0 +1,28 @@
+{
+  "doc_id": "holdout_kyc_aadhaar_004",
+  "doc_type": "kyc_aadhaar",
+  "source_file": "holdout_kyc_aadhaar_004.pdf",
+  "customer_id": "CUST0010",
+  "reference_name": "Melvin D'Cruz",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "invalid_aadhaar_checksum"
+  ],
+  "fields": {
+    "full_name": "Shri Melvin D'Cruz",
+    "date_of_birth": "08/02/1968",
+    "gender": "Male",
+    "aadhaar_number": "XXXX XXXX 9214",
+    "address": "121, Prashad Street, Sri Ganganagar, Karnataka - 266720"
+  },
+  "signals": {
+    "aadhaar_checksum_valid": false
+  },
+  "holdout": {
+    "name_shape": "apostrophe or hyphen",
+    "name_style": "title",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

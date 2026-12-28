@@ -1,0 +1,25 @@
+{
+  "doc_id": "holdout_kyc_passport_006",
+  "doc_type": "kyc_passport",
+  "source_file": "holdout_kyc_passport_006.pdf",
+  "customer_id": "CUST0018",
+  "reference_name": "Ekavir Chakraborty",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Ekavir Chakraborty",
+    "passport_number": "XXXXXX59",
+    "date_of_birth": "14/03/2000",
+    "date_of_issue": "02/01/2024",
+    "date_of_expiry": "30/12/2033",
+    "place_of_issue": "Burhanpur"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "capitals",
+    "passport_layout": "Surname, then Given Name(s)",
+    "empty_fields": {}
+  }
+}

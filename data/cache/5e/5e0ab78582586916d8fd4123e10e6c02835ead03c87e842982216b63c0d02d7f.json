@@ -1,0 +1,8 @@
+{
+  "text": "The technical conditions applying to video-based customer identification are [rbi-kyc-03-vcip, page 1, chunk 2]. These include capturing and matching the customer’s live photograph against an identification document, verifying the customer’s location within national territory, and ensuring sufficient connection quality for the official to observe the session. Furthermore, the entire session is time-stamped for reconstruction [rbi-kyc-03-vcip, page 1, chunk 2].",
+  "parsed": null,
+  "prompt_tokens": 931,
+  "completion_tokens": 105,
+  "latency_s": 23.203209250001237,
+  "_cached_at": "2026-10-11T22:17:21"
+}

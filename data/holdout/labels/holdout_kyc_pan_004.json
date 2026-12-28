@@ -1,0 +1,31 @@
+{
+  "doc_id": "holdout_kyc_pan_004",
+  "doc_type": "kyc_pan",
+  "source_file": "holdout_kyc_pan_004.pdf",
+  "customer_id": "CUST0004",
+  "reference_name": "Udyati Mahal",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "invalid_pan"
+  ],
+  "fields": {
+    "full_name": "UDYATI MAHAL",
+    "father_name": null,
+    "date_of_birth": "16/05/2004",
+    "pan_number": "XXXXXX709H"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "capitals",
+    "passport_layout": null,
+    "empty_fields": {
+      "father_name": {
+        "printed": "Not available",
+        "wording": "Not declared, Not applicable and similar",
+        "from_defect": false
+      }
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "doc_id": "kyc_address_proof_004",
+  "doc_type": "kyc_address_proof",
+  "source_file": "kyc_address_proof_004.pdf",
+  "customer_id": "CUST0005",
+  "reference_name": "Bakhshi Bath",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Bakhshi Bath",
+    "address": "188C, Rai Zila, Malda, Karnataka - 668583",
+    "bill_date": "06/08/2026",
+    "service_provider": "Tamil Nadu Generation and Distribution Corporation",
+    "consumer_number": "XXXXX3584"
+  },
+  "signals": {}
+}

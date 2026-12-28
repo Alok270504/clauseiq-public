@@ -1,0 +1,289 @@
+{
+ "example": {
+  "slug": "loan-1",
+  "title": "Home loan agreement, instalment wrong",
+  "kind": "Loan",
+  "outcome": "review",
+  "why": "The monthly instalment does not add up. The form says Rs. 40,464. At that loan amount, rate and term it should be about Rs. 54,681.",
+  "planted": true,
+  "confidence": 0.93,
+  "scanned": false,
+  "pages": 2,
+  "ratio": 1.4143,
+  "fields": [
+   {
+    "name": "borrower_name",
+    "label": "Borrower",
+    "value": "Nakul Kala",
+    "page": 1,
+    "box": [
+     9.52,
+     19.47,
+     40.51,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Matches the name on file",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "co_applicant_name",
+    "label": "Co-applicant",
+    "value": "Advika Jayaraman",
+    "page": 1,
+    "box": [
+     9.52,
+     21.73,
+     46.67,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No name on file to compare",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "loan_account_number",
+    "label": "Loan account",
+    "value": "•••••••4251",
+    "page": 1,
+    "box": [
+     11.2,
+     32.66,
+     45.55,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "principal_amount",
+    "label": "Loan amount",
+    "value": "Rs. 25,00,000",
+    "page": 1,
+    "box": [
+     11.2,
+     37.41,
+     45.83,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "annual_interest_rate",
+    "label": "Interest rate",
+    "value": "11.26%",
+    "page": 1,
+    "box": [
+     11.2,
+     39.78,
+     50.03,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "tenure_months",
+    "label": "Term, months",
+    "value": "60",
+    "page": 1,
+    "box": [
+     11.2,
+     42.16,
+     43.68,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "emi_amount",
+    "label": "Monthly instalment",
+    "value": "Rs. 40,464",
+    "page": 1,
+    "box": [
+     11.2,
+     44.53,
+     43.5,
+     1.64
+    ],
+    "confidence": 0.6,
+    "status": "fail",
+    "check": "Does not add up",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "sanction_date",
+    "label": "Date approved",
+    "value": "11/06/2025",
+    "page": 1,
+    "box": [
+     11.2,
+     46.91,
+     43.68,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "bank_name",
+    "label": "Bank",
+    "value": "Name covered",
+    "page": 1,
+    "box": [
+     11.2,
+     54.27,
+     44.52,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "ifsc_code",
+    "label": "IFSC code",
+    "value": "•••••••••••",
+    "page": 1,
+    "box": [
+     11.2,
+     56.53,
+     47.32,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   }
+  ]
+ },
+ "original": {
+  "documents": 70,
+  "commit": "15009de",
+  "f1": 0.959,
+  "f1_text": 0.9816,
+  "f1_scans": 0.8872,
+  "planted": 21,
+  "caught": 21,
+  "approved": 40,
+  "wrong": 11,
+  "empty_box_as_name": 8,
+  "name_reversed": 3,
+  "lowest_wrong_score": 0.9625,
+  "unplanted": 49,
+  "unplanted_errors": 20,
+  "unplanted_caught": 9
+ },
+ "v11": {
+  "documents": 70,
+  "old": {
+   "approved": 39,
+   "wrong": 11,
+   "f1": 0.9384,
+   "invented": 25
+  },
+  "new": {
+   "approved": 42,
+   "wrong": 6,
+   "f1": 0.9564,
+   "invented": 7
+  }
+ },
+ "site": {
+  "documents": 12,
+  "recorded_questions": 36,
+  "summaries": 15,
+  "approved": 2,
+  "approved_wrong": 3,
+  "review": 7
+ },
+ "live": {
+  "questions": 36,
+  "answerable": 30,
+  "correct": 29,
+  "wrong": 0,
+  "wrongly_refused": 1,
+  "no_answer": 6,
+  "refused": 6,
+  "answered_anyway": 0,
+  "pages": 12,
+  "readable": 83,
+  "right": 83,
+  "covered": 17,
+  "made_up": 0,
+  "runs": 1,
+  "marked_by": "Marks were suggested by one AI and reviewed by another. I accepted them without checking each one myself.",
+  "later": "On 28 December, the live model misread one amount on claim-4 in all three readings: Rs. 37,200 as Rs. 37.200. It had read it correctly in this test."
+ },
+ "real": {
+  "documents": 11,
+  "questions": 40,
+  "answerable": 30,
+  "correct": 14,
+  "wrong": 13,
+  "wrongly_refused": 3,
+  "no_answer": 10,
+  "refused": 6,
+  "answered_anyway": 4,
+  "right_page": 24,
+  "answered": 27,
+  "citation_correct": 18,
+  "refused_by_threshold": 0,
+  "cited_unseen": 5,
+  "search_missed": 9,
+  "model_misread": 7,
+  "lowest": 12,
+  "highest": 15,
+  "marked_by": "Marks were suggested by one AI and reviewed by another. I accepted them without checking each one myself.",
+  "questions_checked": "Questions and expected answers were drafted by one AI and checked against the PDFs by another. They have not been checked by a person.",
+  "languages": [
+   {
+    "name": "English",
+    "answerable": 26,
+    "correct": 13,
+    "no_answer": 8,
+    "refused": 4
+   },
+   {
+    "name": "Hindi",
+    "answerable": 2,
+    "correct": 1,
+    "no_answer": 1,
+    "refused": 1
+   },
+   {
+    "name": "Telugu",
+    "answerable": 2,
+    "correct": 0,
+    "no_answer": 1,
+    "refused": 1
+   }
+  ]
+ }
+}

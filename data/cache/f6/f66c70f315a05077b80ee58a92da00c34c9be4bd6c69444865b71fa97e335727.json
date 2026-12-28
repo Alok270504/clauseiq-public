@@ -1,0 +1,69 @@
+{
+  "text": "{\"borrower_name\": {\"value\": \"Janani Kaul\", \"source_page\": 1, \"source_span\": \"Borrower Name : Janani Kaul\", \"confidence\": 1.0}, \"co_applicant_name\": {\"value\": null, \"source_page\": 1, \"source_span\": \"Co-Applicant Name : Not applicable\", \"confidence\": 1.0}, \"loan_account_number\": {\"value\": \"XXXXXXX6483\", \"source_page\": 1, \"source_span\": \"Loan Account Number : XXXXXXX6483\", \"confidence\": 1.0}, \"principal_amount\": {\"value\": \"18,00,000\", \"source_page\": 1, \"source_span\": \"Sanctioned Principal : Rs. 18,00,000\", \"confidence\": 1.0}, \"annual_interest_rate\": {\"value\": \"9.24%\", \"source_page\": 1, \"source_span\": \"Rate of Interest : 9.24% per annum\", \"confidence\": 1.0}, \"tenure_months\": {\"value\": \"240\", \"source_page\": 1, \"source_span\": \"Tenure : 240 months\", \"confidence\": 1.0}, \"emi_amount\": {\"value\": \"16,474\", \"source_page\": 1, \"source_span\": \"Equated Monthly Instalment : Rs. 16,474\", \"confidence\": 1.0}, \"sanction_date\": {\"value\": \"18/05/2026\", \"source_page\": 1, \"source_span\": \"Date of Sanction > 18/05/2026\", \"confidence\": 1.0}, \"bank_name\": {\"value\": \"Punjab National Bank\", \"source_page\": 1, \"source_span\": \"Bank Name : Punjab National Bank\", \"confidence\": 1.0}, \"ifsc_code\": {\"value\": \"PUNBOXKXWNR\", \"source_page\": 1, \"source_span\": \"IFSC Code : PUNBOXKXWNR\", \"confidence\": 1.0}}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Janani Kaul",
+      "source_page": 1,
+      "source_span": "Borrower Name : Janani Kaul",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": null,
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : Not applicable",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX6483",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX6483",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "18,00,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 18,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "9.24%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 9.24% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "240",
+      "source_page": 1,
+      "source_span": "Tenure : 240 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "16,474",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 16,474",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "18/05/2026",
+      "source_page": 1,
+      "source_span": "Date of Sanction > 18/05/2026",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "Punjab National Bank",
+      "source_page": 1,
+      "source_span": "Bank Name : Punjab National Bank",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "PUNBOXKXWNR",
+      "source_page": 1,
+      "source_span": "IFSC Code : PUNBOXKXWNR",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1250,
+  "completion_tokens": 511,
+  "latency_s": 73.43664975001593,
+  "_cached_at": "2026-10-11T22:11:49"
+}

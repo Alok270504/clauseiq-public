@@ -1,0 +1,25 @@
+{
+  "doc_id": "holdout_kyc_pan_006",
+  "doc_type": "kyc_pan",
+  "source_file": "holdout_kyc_pan_006.pdf",
+  "customer_id": "CUST0006",
+  "reference_name": "Ekavir Srinivas",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [
+    "invalid_pan"
+  ],
+  "fields": {
+    "full_name": "Ekavir Srinivas",
+    "father_name": "Gabriel Bajwa",
+    "date_of_birth": "04/12/1977",
+    "pan_number": "XXXXXX649A"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

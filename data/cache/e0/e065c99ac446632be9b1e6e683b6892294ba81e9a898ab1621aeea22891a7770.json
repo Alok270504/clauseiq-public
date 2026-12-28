@@ -1,0 +1,8 @@
+{
+  "text": "A Key Facts Statement must disclose the loan amount, tenure, rate of interest (fixed or floating), instalment amount and schedule, and an all-inclusive annualised cost [rbi-lending-08-fair-practices-kfs, page 1, chunk 1]. Critically, this all-inclusive figure must capture all fees and charges the borrower will incur [rbi-lending-08-fair-practices-kfs, page 1, chunk 1]. Furthermore, the statement must be provided in a language the borrower understands and a copy retained as part of the loan file [rbi-lending-08-fair-practices-kfs, page 1, chunk 2]. The lender must also inform the borrower who they are and provide the statement before the agreement is concluded [rbi-lending-09-digital-lending, page 1, chunk 2].",
+  "parsed": null,
+  "prompt_tokens": 1166,
+  "completion_tokens": 192,
+  "latency_s": 36.991282540984685,
+  "_cached_at": "2026-10-11T22:22:33"
+}

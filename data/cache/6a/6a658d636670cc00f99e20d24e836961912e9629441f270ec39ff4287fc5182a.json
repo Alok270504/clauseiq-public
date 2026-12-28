@@ -1,0 +1,33 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Tanish Rastogi\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : Tanish Rastogi\",\n    \"confidence\": 1.0\n  },\n  \"father_name\": {\n    \"value\": \"Yatin Chand\",\n    \"source_page\": 1,\n    \"source_span\": \"Father's Name : Yatin Chand\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"19/02/1975\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 19/02/1975\",\n    \"confidence\": 1.0\n  },\n  \"pan_number\": {\n    \"value\": \"XXXXXX666A\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXXXX666A\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Tanish Rastogi",
+      "source_page": 1,
+      "source_span": "Name : Tanish Rastogi",
+      "confidence": 1.0
+    },
+    "father_name": {
+      "value": "Yatin Chand",
+      "source_page": 1,
+      "source_span": "Father's Name : Yatin Chand",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "19/02/1975",
+      "source_page": 1,
+      "source_span": "Date of Birth : 19/02/1975",
+      "confidence": 1.0
+    },
+    "pan_number": {
+      "value": "XXXXXX666A",
+      "source_page": 1,
+      "source_span": "XXXXXX666A",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 754,
+  "completion_tokens": 252,
+  "latency_s": 38.01332408399685,
+  "_cached_at": "2026-10-05T22:12:59"
+}

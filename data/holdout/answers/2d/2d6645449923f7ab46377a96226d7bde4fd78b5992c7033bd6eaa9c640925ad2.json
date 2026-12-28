@@ -1,0 +1,33 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Ekavir Srinivas\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : Ekavir Srinivas\",\n    \"confidence\": 1.0\n  },\n  \"father_name\": {\n    \"value\": \"Gabriel Bajwa\",\n    \"source_page\": 1,\n    \"source_span\": \"Father's Name : Gabriel Bajwa\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"04/12/1977\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 04/12/1977\",\n    \"confidence\": 1.0\n  },\n  \"pan_number\": {\n    \"value\": \"XXXXXX649A\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXXXX649A\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Ekavir Srinivas",
+      "source_page": 1,
+      "source_span": "Name : Ekavir Srinivas",
+      "confidence": 1.0
+    },
+    "father_name": {
+      "value": "Gabriel Bajwa",
+      "source_page": 1,
+      "source_span": "Father's Name : Gabriel Bajwa",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "04/12/1977",
+      "source_page": 1,
+      "source_span": "Date of Birth : 04/12/1977",
+      "confidence": 1.0
+    },
+    "pan_number": {
+      "value": "XXXXXX649A",
+      "source_page": 1,
+      "source_span": "XXXXXX649A",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 747,
+  "completion_tokens": 252,
+  "latency_s": 36.1564374160007,
+  "_cached_at": "2026-12-25T20:25:01"
+}

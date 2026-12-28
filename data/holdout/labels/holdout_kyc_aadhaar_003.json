@@ -1,0 +1,26 @@
+{
+  "doc_id": "holdout_kyc_aadhaar_003",
+  "doc_type": "kyc_aadhaar",
+  "source_file": "holdout_kyc_aadhaar_003.pdf",
+  "customer_id": "CUST0009",
+  "reference_name": "Ranveer Pal Choudhuri",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Shri Ranveer Pal Choudhuri",
+    "date_of_birth": "25/06/1995",
+    "gender": "Male",
+    "aadhaar_number": "XXXX XXXX 8959",
+    "address": "107, Narain Marg, Gurgaon, Telangana - 343958"
+  },
+  "signals": {
+    "aadhaar_checksum_valid": true
+  },
+  "holdout": {
+    "name_shape": "two-word surname",
+    "name_style": "title",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

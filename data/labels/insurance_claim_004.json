@@ -1,0 +1,25 @@
+{
+  "doc_id": "insurance_claim_004",
+  "doc_type": "insurance_claim",
+  "source_file": "insurance_claim_004.pdf",
+  "customer_id": "CUST0008",
+  "reference_name": "Nakul Kala",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "invalid_ifsc"
+  ],
+  "fields": {
+    "insured_name": "Nakul Kala",
+    "policy_number": "POL/71/8799287",
+    "claim_number": "CLM2026556732",
+    "claim_amount": "Rs. 4,54,700",
+    "sum_insured": "Rs. 7,50,000",
+    "incident_date": "27/08/2026",
+    "claim_date": "11/09/2026",
+    "nominee_name": null,
+    "hospital_or_garage": "Apex Care Hospital",
+    "ifsc_code": "HDFC93J1L7R"
+  },
+  "signals": {}
+}

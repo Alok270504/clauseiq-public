@@ -1,0 +1,54 @@
+{
+  "sample": [
+    "kyc_pan_001",
+    "kyc_aadhaar_001",
+    "kyc_passport_002",
+    "kyc_address_proof_001",
+    "loan_agreement_001",
+    "insurance_claim_001"
+  ],
+  "results": [
+    {
+      "model": "gemma3:4b",
+      "documents": 6,
+      "field_accuracy": 0.975,
+      "fields_matched": 39,
+      "fields_total": 40,
+      "mean_latency_s": 87.6,
+      "tokens_per_s": 5.1,
+      "resident_size": "3.6 GB",
+      "failures": [],
+      "completed": true
+    },
+    {
+      "model": "phi3:mini",
+      "documents": 6,
+      "field_accuracy": 0.75,
+      "fields_matched": 30,
+      "fields_total": 40,
+      "mean_latency_s": 204.8,
+      "tokens_per_s": 1.9,
+      "resident_size": "5.6 GB",
+      "failures": [
+        "kyc_passport_002: extraction failed: ReadTimeout: timed out"
+      ],
+      "completed": true
+    },
+    {
+      "model": "qwen2.5:latest (7B)",
+      "documents": 0,
+      "field_accuracy": null,
+      "fields_matched": null,
+      "fields_total": null,
+      "mean_latency_s": null,
+      "tokens_per_s": null,
+      "resident_size": "4.7 GB on disk",
+      "failures": [
+        "did not complete 6 documents within ~65 minutes; aborted"
+      ],
+      "completed": false
+    }
+  ],
+  "recommended": "gemma3:4b",
+  "note": "qwen2.5 7B was aborted, not measured: it did not finish the sample on an 8 GB machine. That non-completion is the finding."
+}

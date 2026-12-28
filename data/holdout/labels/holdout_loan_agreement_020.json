@@ -1,0 +1,29 @@
+{
+  "doc_id": "holdout_loan_agreement_020",
+  "doc_type": "loan_agreement",
+  "source_file": "holdout_loan_agreement_020.pdf",
+  "customer_id": "CUST0050",
+  "reference_name": "Wakeeta Samra",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Wakeeta Samra",
+    "co_applicant_name": "Chameli Aarnav Devi",
+    "loan_account_number": "XXXXXXX0445",
+    "principal_amount": "Rs. 18,00,000",
+    "annual_interest_rate": "13.65% per annum",
+    "tenure_months": "24 months",
+    "emi_amount": "Rs. 86,126",
+    "sanction_date": "24/05/2025",
+    "bank_name": "Kotak Mahindra Bank",
+    "ifsc_code": "KKBK014FFCT"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

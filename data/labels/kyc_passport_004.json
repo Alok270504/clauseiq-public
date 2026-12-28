@@ -1,0 +1,19 @@
+{
+  "doc_id": "kyc_passport_004",
+  "doc_type": "kyc_passport",
+  "source_file": "kyc_passport_004.pdf",
+  "customer_id": "CUST0021",
+  "reference_name": "Ayushman Gala",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Ayushman Gala",
+    "passport_number": "XXXXXX26",
+    "date_of_birth": "14/12/1975",
+    "date_of_issue": "25/07/2022",
+    "date_of_expiry": "22/07/2032",
+    "place_of_issue": "Bhatpara"
+  },
+  "signals": {}
+}

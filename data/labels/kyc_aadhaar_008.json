@@ -1,0 +1,20 @@
+{
+  "doc_id": "kyc_aadhaar_008",
+  "doc_type": "kyc_aadhaar",
+  "source_file": "kyc_aadhaar_008.pdf",
+  "customer_id": "CUST0017",
+  "reference_name": "Dominic Solanki",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Dominic Solanki",
+    "date_of_birth": "04/06/1969",
+    "gender": "Male",
+    "aadhaar_number": "XXXX XXXX 6574",
+    "address": "179B, Chatterjee Zila, Raichur, Karnataka - 703424"
+  },
+  "signals": {
+    "aadhaar_checksum_valid": true
+  }
+}

@@ -1,0 +1,527 @@
+{
+  "old": {
+    "fields": {
+      "precision": 0.9179,
+      "recall": 0.9599,
+      "f1": 0.9384,
+      "true_positive": 503,
+      "wrong_value": 20,
+      "false_positive": 25,
+      "false_negative": 1,
+      "true_negative": 9
+    },
+    "documents": 70,
+    "auto_approved": 39,
+    "auto_approved_with_wrong_field": 11,
+    "doc_ids": [
+      "holdout_insurance_claim_002",
+      "holdout_insurance_claim_003",
+      "holdout_insurance_claim_005",
+      "holdout_insurance_claim_007",
+      "holdout_insurance_claim_012",
+      "holdout_kyc_address_proof_001",
+      "holdout_kyc_passport_002",
+      "holdout_kyc_passport_005",
+      "holdout_kyc_passport_007",
+      "holdout_kyc_passport_012",
+      "holdout_loan_agreement_006"
+    ],
+    "documents_by_cause": {
+      "another mistake": 2,
+      "empty field read as a value, covered wording": 6,
+      "passport name in the wrong order, uncovered layout": 3
+    }
+  },
+  "new": {
+    "fields": {
+      "precision": 0.9509,
+      "recall": 0.9618,
+      "f1": 0.9564,
+      "true_positive": 504,
+      "wrong_value": 19,
+      "false_positive": 7,
+      "false_negative": 1,
+      "true_negative": 27
+    },
+    "documents": 70,
+    "auto_approved": 42,
+    "auto_approved_with_wrong_field": 6,
+    "doc_ids": [
+      "holdout_insurance_claim_006",
+      "holdout_kyc_address_proof_001",
+      "holdout_kyc_passport_002",
+      "holdout_kyc_passport_005",
+      "holdout_kyc_passport_007",
+      "holdout_kyc_passport_012"
+    ],
+    "documents_by_cause": {
+      "another mistake": 2,
+      "empty field read as a value, uncovered wording": 1,
+      "passport name in the wrong order, uncovered layout": 3
+    }
+  },
+  "empty_fields": {
+    "rows": [
+      {
+        "row": "N/A",
+        "fields": 5,
+        "old_right": 0,
+        "new_right": 5,
+        "old_auto_approved_wrong": 1,
+        "new_auto_approved_wrong": 0
+      },
+      {
+        "row": "Nil",
+        "fields": 4,
+        "old_right": 0,
+        "new_right": 4,
+        "old_auto_approved_wrong": 0,
+        "new_auto_approved_wrong": 0
+      },
+      {
+        "row": "None",
+        "fields": 4,
+        "old_right": 0,
+        "new_right": 4,
+        "old_auto_approved_wrong": 3,
+        "new_auto_approved_wrong": 0
+      },
+      {
+        "row": "Not declared, Not applicable and similar",
+        "fields": 5,
+        "old_right": 0,
+        "new_right": 5,
+        "old_auto_approved_wrong": 2,
+        "new_auto_approved_wrong": 0
+      },
+      {
+        "row": "a dash",
+        "fields": 4,
+        "old_right": 3,
+        "new_right": 3,
+        "old_auto_approved_wrong": 0,
+        "new_auto_approved_wrong": 0
+      },
+      {
+        "row": "blank",
+        "fields": 4,
+        "old_right": 4,
+        "new_right": 4,
+        "old_auto_approved_wrong": 0,
+        "new_auto_approved_wrong": 0
+      },
+      {
+        "row": "wording the rule does not cover",
+        "fields": 6,
+        "old_right": 1,
+        "new_right": 1,
+        "old_auto_approved_wrong": 0,
+        "new_auto_approved_wrong": 1
+      }
+    ],
+    "totals": [
+      {
+        "row": "covered by the rule",
+        "fields": 26,
+        "old_right": 7,
+        "new_right": 25,
+        "old_auto_approved_wrong": 6,
+        "new_auto_approved_wrong": 0
+      },
+      {
+        "row": "not covered",
+        "fields": 6,
+        "old_right": 1,
+        "new_right": 1,
+        "old_auto_approved_wrong": 0,
+        "new_auto_approved_wrong": 1
+      },
+      {
+        "row": "all",
+        "fields": 32,
+        "old_right": 8,
+        "new_right": 26,
+        "old_auto_approved_wrong": 6,
+        "new_auto_approved_wrong": 1
+      }
+    ]
+  },
+  "passport_names": {
+    "rows": [
+      {
+        "row": "Given Names, then Surname",
+        "fields": 1,
+        "old_right": 1,
+        "new_right": 1,
+        "old_auto_approved_wrong": 0,
+        "new_auto_approved_wrong": 0
+      },
+      {
+        "row": "Last Name, then First Name",
+        "fields": 2,
+        "old_right": 0,
+        "new_right": 0,
+        "old_auto_approved_wrong": 1,
+        "new_auto_approved_wrong": 1
+      },
+      {
+        "row": "Surname, then Given Name(s)",
+        "fields": 8,
+        "old_right": 7,
+        "new_right": 8,
+        "old_auto_approved_wrong": 0,
+        "new_auto_approved_wrong": 0
+      },
+      {
+        "row": "SURNAME, GIVEN on one line",
+        "fields": 3,
+        "old_right": 0,
+        "new_right": 0,
+        "old_auto_approved_wrong": 3,
+        "new_auto_approved_wrong": 3
+      }
+    ],
+    "totals": [
+      {
+        "row": "covered by the rule",
+        "fields": 11,
+        "old_right": 8,
+        "new_right": 9,
+        "old_auto_approved_wrong": 1,
+        "new_auto_approved_wrong": 1
+      },
+      {
+        "row": "not covered",
+        "fields": 3,
+        "old_right": 0,
+        "new_right": 0,
+        "old_auto_approved_wrong": 3,
+        "new_auto_approved_wrong": 3
+      },
+      {
+        "row": "all",
+        "fields": 14,
+        "old_right": 8,
+        "new_right": 9,
+        "old_auto_approved_wrong": 4,
+        "new_auto_approved_wrong": 4
+      }
+    ]
+  },
+  "changed_by_rule": [
+    {
+      "doc_id": "holdout_insurance_claim_002",
+      "field": "nominee_name",
+      "rule": "empty_wording",
+      "model_value": "Not available",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_insurance_claim_003",
+      "field": "nominee_name",
+      "rule": "empty_wording",
+      "model_value": "NONE",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_insurance_claim_004",
+      "field": "hospital_or_garage",
+      "rule": "empty_wording",
+      "model_value": "N.A.",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_insurance_claim_005",
+      "field": "nominee_name",
+      "rule": "empty_wording",
+      "model_value": "NONE",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_insurance_claim_006",
+      "field": "nominee_name",
+      "rule": "empty_wording",
+      "model_value": "N/A",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_insurance_claim_007",
+      "field": "nominee_name",
+      "rule": "empty_wording",
+      "model_value": "None",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_insurance_claim_012",
+      "field": "nominee_name",
+      "rule": "empty_wording",
+      "model_value": "Not available",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_insurance_claim_013",
+      "field": "ifsc_code",
+      "rule": "empty_wording",
+      "model_value": "Not available",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_insurance_claim_016",
+      "field": "nominee_name",
+      "rule": "empty_wording",
+      "model_value": "Not given",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_insurance_claim_019",
+      "field": "nominee_name",
+      "rule": "empty_wording",
+      "model_value": "NIL",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_kyc_pan_001",
+      "field": "father_name",
+      "rule": "empty_wording",
+      "model_value": "NIL",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_kyc_pan_004",
+      "field": "father_name",
+      "rule": "empty_wording",
+      "model_value": "Not available",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_kyc_passport_013",
+      "field": "full_name",
+      "rule": "name_order",
+      "model_value": "CHAHAL SHIVANI",
+      "stored": "SHIVANI CHAHAL",
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_loan_agreement_004",
+      "field": "co_applicant_name",
+      "rule": "empty_wording",
+      "model_value": "NIL",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_loan_agreement_006",
+      "field": "co_applicant_name",
+      "rule": "empty_wording",
+      "model_value": "NA",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_loan_agreement_007",
+      "field": "co_applicant_name",
+      "rule": "empty_wording",
+      "model_value": "NA",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_loan_agreement_009",
+      "field": "co_applicant_name",
+      "rule": "empty_wording",
+      "model_value": "None",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_loan_agreement_014",
+      "field": "co_applicant_name",
+      "rule": "empty_wording",
+      "model_value": "NIL",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    },
+    {
+      "doc_id": "holdout_loan_agreement_016",
+      "field": "co_applicant_name",
+      "rule": "empty_wording",
+      "model_value": "N/A",
+      "stored": null,
+      "right_before": false,
+      "right_now": true
+    }
+  ],
+  "new_errors": {
+    "fields": [],
+    "documents_no_longer_reviewed_with_a_wrong_field": [
+      "holdout_insurance_claim_006"
+    ]
+  },
+  "routed_differently": [
+    {
+      "doc_id": "holdout_insurance_claim_006",
+      "old": "review",
+      "new": "auto-approved",
+      "old_reasons": [
+        "nominee_name: name 'N/A' contains no alphabetic content"
+      ],
+      "new_reasons": [],
+      "wrong_fields_now": [
+        "hospital_or_garage"
+      ]
+    },
+    {
+      "doc_id": "holdout_insurance_claim_013",
+      "old": "review",
+      "new": "auto-approved",
+      "old_reasons": [
+        "ifsc_code: IFSC 'NOT AVAILABLE' does not match AAAA0XXXXXX (5th char must be 0)"
+      ],
+      "new_reasons": [],
+      "wrong_fields_now": []
+    },
+    {
+      "doc_id": "holdout_loan_agreement_016",
+      "old": "review",
+      "new": "auto-approved",
+      "old_reasons": [
+        "co_applicant_name: name 'N/A' contains no alphabetic content"
+      ],
+      "new_reasons": [],
+      "wrong_fields_now": []
+    }
+  ],
+  "still_wrong_in_auto_approved": [
+    {
+      "doc_id": "holdout_insurance_claim_006",
+      "field": "hospital_or_garage",
+      "stored": "No treatment taken",
+      "right_value": null,
+      "cause": "empty field read as a value, uncovered wording"
+    },
+    {
+      "doc_id": "holdout_kyc_address_proof_001",
+      "field": "full_name",
+      "stored": "Smt. Amara Luke",
+      "right_value": "Smt. Amara Luke Shukla",
+      "cause": "another mistake"
+    },
+    {
+      "doc_id": "holdout_kyc_passport_002",
+      "field": "full_name",
+      "stored": "DYAL, HARSH",
+      "right_value": "Harsh Dyal",
+      "cause": "passport name in the wrong order, uncovered layout"
+    },
+    {
+      "doc_id": "holdout_kyc_passport_005",
+      "field": "full_name",
+      "stored": "GUNEET MAANAS",
+      "right_value": "Guneet Maanas Menon",
+      "cause": "another mistake"
+    },
+    {
+      "doc_id": "holdout_kyc_passport_007",
+      "field": "full_name",
+      "stored": "PAL CHOUDHURI, JACOB",
+      "right_value": "Jacob Pal Choudhuri",
+      "cause": "passport name in the wrong order, uncovered layout"
+    },
+    {
+      "doc_id": "holdout_kyc_passport_012",
+      "field": "full_name",
+      "stored": "WALI, PATRICK",
+      "right_value": "Patrick Wali",
+      "cause": "passport name in the wrong order, uncovered layout"
+    }
+  ],
+  "model_check": {
+    "model": "gemma3:4b",
+    "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+    "ollama_version": "0.40.25",
+    "documents": [
+      {
+        "doc_id": "kyc_passport_004",
+        "identical": true,
+        "values_that_differ": [],
+        "seconds": 71.8,
+        "seconds_originally": 50.8
+      },
+      {
+        "doc_id": "loan_agreement_009",
+        "identical": false,
+        "values_that_differ": [
+          {
+            "field": "principal_amount",
+            "original": "25,00,000",
+            "now": "Rs. 25,00,000"
+          },
+          {
+            "field": "emi_amount",
+            "original": "64,565",
+            "now": "Rs. 64,565"
+          }
+        ],
+        "seconds": 109.3,
+        "seconds_originally": 100.5
+      },
+      {
+        "doc_id": "insurance_claim_001",
+        "identical": true,
+        "values_that_differ": [],
+        "seconds": 93.5,
+        "seconds_originally": 179.2
+      }
+    ],
+    "notes": [
+      "- **The two values that differ are the same amounts** with \"Rs.\" in front. They score as right either way.",
+      "- **The digest could not be compared with the original run**, which did not record one. Today's is `68ceab7e468a`.",
+      "- **An older copy looks like the same model.** Ollama had kept its record of a copy downloaded on 11 October 2026, digest `c30276f7dffe`. The prompt template and the settings are the same files. Of the 444 parts of the language model, 438 have the same size and precision, and 99.95% of their bytes match. The other 6 differ in size or precision. At most 19 of the 70 original answers came from that copy, because the other 51 were made before it was downloaded.",
+      "- **None of this affects old against new**, because both versions used the same answers."
+    ]
+  },
+  "run": {
+    "documents": 70,
+    "old_version": "1d071e7",
+    "new_version": "0ca6210",
+    "model": "gemma3:4b",
+    "prompt_version": "extract_v1@1",
+    "ocr_engine": "tesseract",
+    "temperature": 0.0,
+    "seed": 42,
+    "model_calls": 70,
+    "model_minutes": 79.85761666666666,
+    "model_mean_s": 68.44938571428571,
+    "finished": "2026-12-25T21:13:14"
+  }
+}

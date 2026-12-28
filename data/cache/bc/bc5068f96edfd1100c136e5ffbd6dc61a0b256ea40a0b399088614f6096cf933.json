@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"ARYA ZACHARIAH\",\n    \"source_page\": 1,\n    \"source_span\": \"Surname : ZACHARIAH\\nGiven Name(s) : ARYA\",\n    \"confidence\": 1.0\n  },\n  \"passport_number\": {\n    \"value\": \"XXXXXX41\",\n    \"source_page\": 1,\n    \"source_span\": \"Passport No. : XXXXXX41\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"21/11/1997\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 21/11/1997\",\n    \"confidence\": 1.0\n  },\n  \"date_of_issue\": {\n    \"value\": \"17/05/2014\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Issue : 17/05/2014\",\n    \"confidence\": 1.0\n  },\n  \"date_of_expiry\": {\n    \"value\": \"14/05/2024\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Expiry : 14/05/2024\",\n    \"confidence\": 1.0\n  },\n  \"place_of_issue\": {\n    \"value\": \"Kakinada\",\n    \"source_page\": 1,\n    \"source_span\": \"Place of Issue : Kakinada\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "ARYA ZACHARIAH",
+      "source_page": 1,
+      "source_span": "Surname : ZACHARIAH\nGiven Name(s) : ARYA",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX41",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX41",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "21/11/1997",
+      "source_page": 1,
+      "source_span": "Date of Birth : 21/11/1997",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "17/05/2014",
+      "source_page": 1,
+      "source_span": "Date of Issue : 17/05/2014",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "14/05/2024",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 14/05/2024",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": "Kakinada",
+      "source_page": 1,
+      "source_span": "Place of Issue : Kakinada",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 820,
+  "completion_tokens": 416,
+  "latency_s": 52.971550000002026,
+  "_cached_at": "2026-10-05T22:15:41"
+}

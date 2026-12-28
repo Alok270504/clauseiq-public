@@ -1,0 +1,76 @@
+# Render Blueprint for the ClauseIQ public demo.
+#
+# WHAT THIS DEPLOYS, AND WHAT IT DOES NOT
+#
+# This is a READ-ONLY REPLAY of a real local run, not a live pipeline, and that is a
+# deliberate choice rather than a compromise. ClauseIQ's central product argument is that
+# all inference runs on your own machine, so no document content ever leaves it. A hosted
+# instance cannot honour that and could not run the model anyway: gemma3:4b needs about
+# 3.6 GB resident and a free instance provides 512 MB.
+#
+# So the demo ships the recorded outputs of an actual run (data/demo/) and states that on
+# every page. Nothing shown is fabricated: every field, confidence, validator verdict and
+# citation is genuine model output, carrying the model, prompt version and commit that
+# produced it.
+#
+# Uploads and reviewer actions are disabled. A public upload form would let a stranger
+# send a real identity document to a server you operate, and with no authentication
+# anyone could write into an append-only audit log that cannot be cleaned up.
+#
+# FREE TIER BEHAVIOUR: free services sleep after about 15 minutes idle, so the first
+# request after a quiet period waits roughly 30 to 60 seconds. Both services below are
+# independent and neither waits on the other, so a cold start never cascades.
+
+services:
+  - type: web
+    name: clauseiq-console
+    runtime: python
+    plan: free
+    region: oregon
+    buildCommand: pip install --no-cache-dir -r requirements-demo.txt
+    startCommand: >
+      streamlit run app/main.py
+      --server.port $PORT
+      --server.address 0.0.0.0
+      --server.headless true
+      --browser.gatherUsageStats false
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.0"
+      - key: PYTHONPATH
+        value: src
+      - key: CLAUSEIQ_DEMO
+        value: "1"
+      - key: CLAUSEIQ_DEMO_READ_ONLY
+        value: "1"
+      # In-process, deliberately: the console must not depend on the API service being
+      # awake, or one cold start would become two.
+      - key: CLAUSEIQ_API_MODE
+        value: local
+      # Nothing calls a model, but an unset backend would still try to import ollama on
+      # a code path that should never run. Fail loudly if one is ever reached.
+      - key: CLAUSEIQ_LLM_BACKEND
+        value: heuristic
+
+  - type: web
+    name: clauseiq-api
+    runtime: python
+    plan: free
+    region: oregon
+    buildCommand: pip install --no-cache-dir -r requirements-demo.txt
+    startCommand: >
+      uvicorn clauseiq.api.app:app
+      --host 0.0.0.0 --port $PORT --app-dir src
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.0"
+      - key: PYTHONPATH
+        value: src
+      - key: CLAUSEIQ_DEMO
+        value: "1"
+      - key: CLAUSEIQ_DEMO_READ_ONLY
+        value: "1"
+      - key: CLAUSEIQ_LLM_BACKEND
+        value: heuristic

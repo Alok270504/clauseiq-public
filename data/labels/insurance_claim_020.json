@@ -1,0 +1,23 @@
+{
+  "doc_id": "insurance_claim_020",
+  "doc_type": "insurance_claim",
+  "source_file": "insurance_claim_020.pdf",
+  "customer_id": "CUST0001",
+  "reference_name": "Advik Maharaj",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Advik Maharaj",
+    "policy_number": "POL/73/5835492",
+    "claim_number": "CLM2026794769",
+    "claim_amount": "Rs. 2,20,000",
+    "sum_insured": "Rs. 7,50,000",
+    "incident_date": "28/08/2026",
+    "claim_date": "04/09/2026",
+    "nominee_name": "Warjas Gaba",
+    "hospital_or_garage": "Kumar Motors Service Centre",
+    "ifsc_code": "SBIN00O2RAK"
+  },
+  "signals": {}
+}

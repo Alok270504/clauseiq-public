@@ -1,0 +1,23 @@
+{
+  "doc_id": "insurance_claim_009",
+  "doc_type": "insurance_claim",
+  "source_file": "insurance_claim_009.pdf",
+  "customer_id": "CUST0013",
+  "reference_name": "Barkha Khosla",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Barkha Khosla",
+    "policy_number": "POL/34/5970190",
+    "claim_number": "CLM2026338533",
+    "claim_amount": "Rs. 1,92,700",
+    "sum_insured": "Rs. 7,50,000",
+    "incident_date": "12/05/2026",
+    "claim_date": "02/06/2026",
+    "nominee_name": null,
+    "hospital_or_garage": "Apex Care Hospital",
+    "ifsc_code": "HDFC0G1OL73"
+  },
+  "signals": {}
+}

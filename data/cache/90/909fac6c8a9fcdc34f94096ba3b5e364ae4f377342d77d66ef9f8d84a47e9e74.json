@@ -1,0 +1,33 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Libni Bassi\",\n    \"source_page\": 1,\n    \"source_span\": \":Libni Bassi\",\n    \"confidence\": 1.0\n  },\n  \"father_name\": {\n    \"value\": \"Ranbir Brar\",\n    \"source_page\": 1,\n    \"source_span\": \":Ranbir Brar\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"14/10/1992\",\n    \"source_page\": 1,\n    \"source_span\": \":14/10/1992\",\n    \"confidence\": 1.0\n  },\n  \"pan_number\": {\n    \"value\": \"XXXXXX573D\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXXXX573D\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Libni Bassi",
+      "source_page": 1,
+      "source_span": ":Libni Bassi",
+      "confidence": 1.0
+    },
+    "father_name": {
+      "value": "Ranbir Brar",
+      "source_page": 1,
+      "source_span": ":Ranbir Brar",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "14/10/1992",
+      "source_page": 1,
+      "source_span": ":14/10/1992",
+      "confidence": 1.0
+    },
+    "pan_number": {
+      "value": "XXXXXX573D",
+      "source_page": 1,
+      "source_span": "XXXXXX573D",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 757,
+  "completion_tokens": 242,
+  "latency_s": 41.86755012499998,
+  "_cached_at": "2026-10-05T22:08:23"
+}

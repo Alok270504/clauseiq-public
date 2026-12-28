@@ -1,0 +1,26 @@
+{
+  "doc_id": "holdout_kyc_address_proof_004",
+  "doc_type": "kyc_address_proof",
+  "source_file": "holdout_kyc_address_proof_004.pdf",
+  "customer_id": "CUST0030",
+  "reference_name": "Tejas Bansal",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "expired_document"
+  ],
+  "fields": {
+    "full_name": "Shri Tejas Bansal",
+    "address": "209A, Bhagat Circle, Tumkur, Tamil Nadu - 403184",
+    "bill_date": "16/07/2025",
+    "service_provider": "Tamil Nadu Generation and Distribution Corporation",
+    "consumer_number": "XXXXX4588"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "title",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

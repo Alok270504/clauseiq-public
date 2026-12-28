@@ -1,0 +1,39 @@
+# ClauseIQ dependencies. Python 3.11.
+# Pinned to minor versions: this is a portfolio project that must still run in 6 months.
+
+# --- Core / config ---
+pydantic>=2.7,<3
+pyyaml>=6.0,<7
+python-dotenv>=1.0,<2
+
+# --- PDF generation (synthetic corpus) ---
+reportlab>=4.1,<5
+Faker>=25.0,<38
+
+# --- PDF ingestion ---
+pdfplumber>=0.11,<0.12
+pymupdf>=1.24,<2          # page rasterization; avoids the poppler system dependency
+pytesseract>=0.3.10,<0.4  # needs the `tesseract` binary (make setup installs it)
+Pillow>=10.3,<12
+
+# --- Local LLM inference ---
+ollama>=0.3,<1
+
+# --- RAG ---
+chromadb>=0.5,<2
+sentence-transformers>=3.0,<6
+rank-bm25>=0.2.2,<0.3
+
+# --- API (FastAPI backend) ---
+fastapi>=0.111,<1
+uvicorn[standard]>=0.30,<1
+python-multipart>=0.0.9,<1   # multipart/form-data for PDF upload
+httpx>=0.27,<1               # the console's HTTP client when it runs in remote mode
+
+# --- Console ---
+streamlit>=1.35,<2
+pandas>=2.2,<3
+numpy>=1.26,<3
+
+# --- Tests ---
+pytest>=8.2,<9

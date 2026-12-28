@@ -1,0 +1,8 @@
+{
+  "text": "Generally, an insurer must settle or repudiate a claim within fifteen days after receiving the last necessary document [irdai-10-claim-timelines, page 1, chunk 2]. However, where a claim requires investigation, a longer period applies, but it must be completed promptly [irdai-10-claim-timelines, page 1, chunk 2]. The date of the last document received is key to determining the settlement timeline [irdai-10-claim-timelines, page 1, chunk 2].",
+  "parsed": null,
+  "prompt_tokens": 1081,
+  "completion_tokens": 114,
+  "latency_s": 28.986368499987293,
+  "_cached_at": "2026-10-11T22:24:25"
+}

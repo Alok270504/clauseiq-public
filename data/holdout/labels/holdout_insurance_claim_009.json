@@ -1,0 +1,35 @@
+{
+  "doc_id": "holdout_insurance_claim_009",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_009.pdf",
+  "customer_id": "CUST0059",
+  "reference_name": "Charvi Pal Choudhuri",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "CHARVI PAL CHOUDHURI",
+    "policy_number": "POL/62/6689566",
+    "claim_number": "CLM2026681687",
+    "claim_amount": "Rs. 2,12,300",
+    "sum_insured": "Rs. 5,00,000",
+    "incident_date": "27/06/2026",
+    "claim_date": "17/07/2026",
+    "nominee_name": null,
+    "hospital_or_garage": "Apex Care Hospital",
+    "ifsc_code": "KKBK0JPBISR"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two-word surname",
+    "name_style": "capitals",
+    "passport_layout": null,
+    "empty_fields": {
+      "nominee_name": {
+        "printed": "Will inform later",
+        "wording": "wording the rule does not cover",
+        "from_defect": false
+      }
+    }
+  }
+}

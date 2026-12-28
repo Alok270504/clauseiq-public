@@ -1,0 +1,17 @@
+{
+  "doc_id": "kyc_pan_007",
+  "doc_type": "kyc_pan",
+  "source_file": "kyc_pan_007.pdf",
+  "customer_id": "CUST0007",
+  "reference_name": "Lopa Kanda",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Lopa Kanda",
+    "father_name": "Ishwar Balay",
+    "date_of_birth": "15/08/1990",
+    "pan_number": "XXXXXX502M"
+  },
+  "signals": {}
+}

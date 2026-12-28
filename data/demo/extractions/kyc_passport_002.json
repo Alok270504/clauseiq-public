@@ -1,0 +1,130 @@
+{
+  "doc_id": "kyc_passport_002",
+  "source_path": "data/raw/kyc_passport_002.pdf",
+  "doc_type": "kyc_passport",
+  "doc_type_label": "Passport",
+  "classified_by": "rules",
+  "classifier_confidence": 0.99,
+  "fields": [
+    {
+      "name": "full_name",
+      "value": "IKSHITA YADAV",
+      "source_page": 1,
+      "source_span": "Surname : YADAV\nGiven Name(s) : IKSHITA",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": "name matches reference exactly",
+      "confidence": 1.0,
+      "required": true,
+      "kind": "name",
+      "entity_id": "name:652fe73c012a6607"
+    },
+    {
+      "name": "passport_number",
+      "value": "XXXXXX52",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX52",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 1.0,
+      "required": true,
+      "kind": "passport",
+      "entity_id": null
+    },
+    {
+      "name": "date_of_birth",
+      "value": "18/04/1979",
+      "source_page": 1,
+      "source_span": "Date of Birth : 18/04/1979",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 1.0,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "date_of_issue",
+      "value": "25/08/2014",
+      "source_page": 1,
+      "source_span": "Date of Issue : 25/08/2014",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 1.0,
+      "required": false,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "date_of_expiry",
+      "value": "22/08/2024",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 22/08/2024",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "fail",
+      "validation_message": "date 2024-08-22 is in the past (expired)",
+      "confidence": 0.6,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "place_of_issue",
+      "value": "Mango",
+      "source_page": 1,
+      "source_span": "Place of Issue : Mango",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'text'",
+      "confidence": 0.9,
+      "required": false,
+      "kind": "text",
+      "entity_id": null
+    }
+  ],
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 472,
+      "used_ocr": false,
+      "ocr_confidence": null,
+      "image_path": "data/pages/kyc_passport_002/page_001.jpg",
+      "script": "Latin",
+      "language": "en",
+      "ocr_engine": null
+    }
+  ],
+  "document_confidence": 0.91,
+  "requires_review": true,
+  "review_reasons": [
+    "date_of_expiry: date 2024-08-22 is in the past (expired)"
+  ],
+  "aadhaar_checksum_valid": null,
+  "mode": "ollama",
+  "model": "gemma3:4b",
+  "prompt_version": "extract_v1@1",
+  "git_sha": "dfe76cd",
+  "latency_s": 0.123,
+  "model_latency_s": 51.966,
+  "prompt_tokens": 816,
+  "completion_tokens": 412,
+  "cache_hit": true,
+  "errors": [],
+  "_label": {
+    "doc_type": "kyc_passport",
+    "is_scanned": false,
+    "defects": [
+      "expired_document"
+    ],
+    "customer_id": "CUST0019"
+  }
+}

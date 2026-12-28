@@ -1,0 +1,11 @@
+{
+  "text": "{\"doc_type\": \"kyc_pan\", \"confidence\": 0.95}",
+  "parsed": {
+    "doc_type": "kyc_pan",
+    "confidence": 0.95
+  },
+  "prompt_tokens": 395,
+  "completion_tokens": 21,
+  "latency_s": 10.1957841250005,
+  "_cached_at": "2026-10-05T22:09:27"
+}

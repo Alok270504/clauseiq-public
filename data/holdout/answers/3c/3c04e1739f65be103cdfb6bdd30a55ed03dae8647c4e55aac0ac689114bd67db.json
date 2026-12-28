@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"borrower_name\": {\n    \"value\": \"Maria D'Souza\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : Maria D'Souza\",\n    \"confidence\": 1.0\n  },\n  \"co_applicant_name\": {\n    \"value\": \"Mr. Jean-Paul Mathew\",\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name : Mr. Jean-Paul Mathew\",\n    \"confidence\": 1.0\n  },\n  \"loan_account_number\": {\n    \"value\": \"XXXXXXX7502\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX7502\",\n    \"confidence\": 1.0\n  },\n  \"principal_amount\": {\n    \"value\": \"4,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 4,00,000\",\n    \"confidence\": 1.0\n  },\n  \"annual_interest_rate\": {\n    \"value\": \"14.04%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 14.04% per annum\",\n    \"confidence\": 1.0\n  },\n  \"tenure_months\": {\n    \"value\": \"120\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 120 months\",\n    \"confidence\": 1.0\n  },\n  \"emi_amount\": {\n    \"value\": \"6,220\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 6,220\",\n    \"confidence\": 1.0\n  },\n  \"sanction_date\": {\n    \"value\": \"11/08/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 11/08/2026\",\n    \"confidence\": 1.0\n  },\n  \"bank_name\": {\n    \"value\": \"Canara Bank\",\n    \"source_page\": 1,\n    \"source_span\": \"CANARA BANK\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"CNRB0RUPVNN\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : CNRB0RUPVNN\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Maria D'Souza",
+      "source_page": 1,
+      "source_span": "Borrower Name : Maria D'Souza",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "Mr. Jean-Paul Mathew",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : Mr. Jean-Paul Mathew",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX7502",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX7502",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "4,00,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 4,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "14.04%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 14.04% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "120",
+      "source_page": 1,
+      "source_span": "Tenure : 120 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "6,220",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 6,220",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "11/08/2026",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 11/08/2026",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "Canara Bank",
+      "source_page": 1,
+      "source_span": "CANARA BANK",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "CNRB0RUPVNN",
+      "source_page": 1,
+      "source_span": "IFSC Code : CNRB0RUPVNN",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1291,
+  "completion_tokens": 652,
+  "latency_s": 95.58627054099634,
+  "_cached_at": "2026-12-25T21:08:37"
+}

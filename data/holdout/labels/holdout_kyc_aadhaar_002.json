@@ -1,0 +1,28 @@
+{
+  "doc_id": "holdout_kyc_aadhaar_002",
+  "doc_type": "kyc_aadhaar",
+  "source_file": "holdout_kyc_aadhaar_002.pdf",
+  "customer_id": "CUST0008",
+  "reference_name": "Amol",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "invalid_aadhaar_checksum"
+  ],
+  "fields": {
+    "full_name": "Amol",
+    "date_of_birth": "27/09/1984",
+    "gender": "Male",
+    "aadhaar_number": "XXXX XXXX 0712",
+    "address": "171C, Nath Path, Pondicherry, Telangana - 768443"
+  },
+  "signals": {
+    "aadhaar_checksum_valid": false
+  },
+  "holdout": {
+    "name_shape": "single name",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

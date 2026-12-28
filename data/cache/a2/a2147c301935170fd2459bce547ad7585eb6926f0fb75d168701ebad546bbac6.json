@@ -1,0 +1,8 @@
+{
+  "text": "The beneficial owner should be identified by examining other means [rbi-kyc-04-beneficial-ownership, page 1, chunk 3]. Specifically, this includes the right to appoint directors, agreements conferring decisive influence, or informal arrangements that achieve the same result [rbi-kyc-04-beneficial-ownership, page 1, chunk 3]. Only if these methods fail should the senior managing official be identified [rbi-kyc-04-beneficial-ownership, page 1, chunk 3]. It is important to note that this obligation is ongoing, and any change in the ownership chain constitutes a change in the beneficial owner [rbi-kyc-04-beneficial-ownership, page 1, chunk 3].",
+  "parsed": null,
+  "prompt_tokens": 967,
+  "completion_tokens": 163,
+  "latency_s": 35.675979791994905,
+  "_cached_at": "2026-10-11T22:18:56"
+}

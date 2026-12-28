@@ -1,0 +1,23 @@
+{
+  "doc_id": "loan_agreement_017",
+  "doc_type": "loan_agreement",
+  "source_file": "loan_agreement_017.pdf",
+  "customer_id": "CUST0001",
+  "reference_name": "Advik Maharaj",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Advik Maharaj",
+    "co_applicant_name": "Hredhaan Dugal",
+    "loan_account_number": "XXXXXXX1615",
+    "principal_amount": "Rs. 4,00,000",
+    "annual_interest_rate": "9.95% per annum",
+    "tenure_months": "240 months",
+    "emi_amount": "Rs. 3,847",
+    "sanction_date": "27/08/2026",
+    "bank_name": "State Bank of India",
+    "ifsc_code": "SBIN00O2RAK"
+  },
+  "signals": {}
+}

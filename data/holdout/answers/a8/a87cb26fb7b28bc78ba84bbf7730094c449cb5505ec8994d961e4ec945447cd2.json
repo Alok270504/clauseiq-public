@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"EDHITHA PAL CHOUDHURI\",\n    \"source_page\": 1,\n    \"source_span\": \"Surname : PAL CHOUDHURI\",\n    \"confidence\": 1.0\n  },\n  \"passport_number\": {\n    \"value\": \"XXXXXX30\",\n    \"source_page\": 1,\n    \"source_span\": \"Passport No. : XXXXXX30\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"05/12/1989\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 05/12/1989\",\n    \"confidence\": 1.0\n  },\n  \"date_of_issue\": {\n    \"value\": \"03/04/2014\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Issue : 03/04/2014\",\n    \"confidence\": 1.0\n  },\n  \"date_of_expiry\": {\n    \"value\": \"31/03/2024\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Expiry : 31/03/2024\",\n    \"confidence\": 1.0\n  },\n  \"place_of_issue\": {\n    \"value\": \"Bally\",\n    \"source_page\": 1,\n    \"source_span\": \"Place of Issue : Bally\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "EDHITHA PAL CHOUDHURI",
+      "source_page": 1,
+      "source_span": "Surname : PAL CHOUDHURI",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX30",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX30",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "05/12/1989",
+      "source_page": 1,
+      "source_span": "Date of Birth : 05/12/1989",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "03/04/2014",
+      "source_page": 1,
+      "source_span": "Date of Issue : 03/04/2014",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "31/03/2024",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 31/03/2024",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": "Bally",
+      "source_page": 1,
+      "source_span": "Place of Issue : Bally",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 819,
+  "completion_tokens": 407,
+  "latency_s": 54.44928300000174,
+  "_cached_at": "2026-12-25T20:25:56"
+}

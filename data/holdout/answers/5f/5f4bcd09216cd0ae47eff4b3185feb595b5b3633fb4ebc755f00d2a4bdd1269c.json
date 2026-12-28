@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Shri Melvin D'Cruz\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : Shri Melvin D'Cruz\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"08/02/1968\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 08/02/1968\",\n    \"confidence\": 1.0\n  },\n  \"gender\": {\n    \"value\": \"Male\",\n    \"source_page\": 1,\n    \"source_span\": \"PHOTO Gender : Male\",\n    \"confidence\": 1.0\n  },\n  \"aadhaar_number\": {\n    \"value\": \"XXXX XXXX 9214\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXX XXXX 9214\",\n    \"confidence\": 0.9\n  },\n  \"address\": {\n    \"value\": \"121, Prashad Street, Sri Ganganagar, Karnataka - 266720\",\n    \"source_page\": 1,\n    \"source_span\": \"Address\\n121, Prashad Street, Sri Ganganagar, Karnataka - 266720\",\n    \"confidence\": 0.9\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Shri Melvin D'Cruz",
+      "source_page": 1,
+      "source_span": "Name : Shri Melvin D'Cruz",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "08/02/1968",
+      "source_page": 1,
+      "source_span": "Date of Birth : 08/02/1968",
+      "confidence": 1.0
+    },
+    "gender": {
+      "value": "Male",
+      "source_page": 1,
+      "source_span": "PHOTO Gender : Male",
+      "confidence": 1.0
+    },
+    "aadhaar_number": {
+      "value": "XXXX XXXX 9214",
+      "source_page": 1,
+      "source_span": "XXXX XXXX 9214",
+      "confidence": 0.9
+    },
+    "address": {
+      "value": "121, Prashad Street, Sri Ganganagar, Karnataka - 266720",
+      "source_page": 1,
+      "source_span": "Address\n121, Prashad Street, Sri Ganganagar, Karnataka - 266720",
+      "confidence": 0.9
+    }
+  },
+  "prompt_tokens": 759,
+  "completion_tokens": 339,
+  "latency_s": 41.41400329099997,
+  "_cached_at": "2026-12-25T20:16:11"
+}

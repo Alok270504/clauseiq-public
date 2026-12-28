@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\"value\": \"Vasatika\", \"source_page\": 1, \"source_span\": \": Vasatika\\nAUTO_HEIGHT_14_4: 20/06/1987AUTO_HEIGHT_14_4:\",\"confidence\": 1.0},\n  \"date_of_birth\": {\"value\": \"20/06/1987\", \"source_page\": 1, \"source_span\": \"Date of Birth : 20/06/1987\", \"confidence\": 1.0},\n  \"gender\": {\"value\": \"Female\", \"source_page\": 1, \"source_span\": \"PHOTO Gender : Female\", \"confidence\": 1.0},\n  \"aadhaar_number\": {\"value\": \"XXXX XXXX 9841\", \"source_page\": 1, \"source_span\": \"XXXX XXXX 9841\", \"confidence\": 0.9},\n  \"address\": {\"value\": \"104A, Chander Street, Bikaner, Karnataka - 796786\", \"source_page\": 1, \"source_span\": \"Address\\nAUTO_HEIGHT_14_4: 104A, Chander Street, Bikaner, Karnataka - 796786\", \"confidence\": 0.9}\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Vasatika",
+      "source_page": 1,
+      "source_span": ": Vasatika\nAUTO_HEIGHT_14_4: 20/06/1987AUTO_HEIGHT_14_4:",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "20/06/1987",
+      "source_page": 1,
+      "source_span": "Date of Birth : 20/06/1987",
+      "confidence": 1.0
+    },
+    "gender": {
+      "value": "Female",
+      "source_page": 1,
+      "source_span": "PHOTO Gender : Female",
+      "confidence": 1.0
+    },
+    "aadhaar_number": {
+      "value": "XXXX XXXX 9841",
+      "source_page": 1,
+      "source_span": "XXXX XXXX 9841",
+      "confidence": 0.9
+    },
+    "address": {
+      "value": "104A, Chander Street, Bikaner, Karnataka - 796786",
+      "source_page": 1,
+      "source_span": "Address\nAUTO_HEIGHT_14_4: 104A, Chander Street, Bikaner, Karnataka - 796786",
+      "confidence": 0.9
+    }
+  },
+  "prompt_tokens": 756,
+  "completion_tokens": 316,
+  "latency_s": 41.536890250004944,
+  "_cached_at": "2026-12-25T20:14:03"
+}

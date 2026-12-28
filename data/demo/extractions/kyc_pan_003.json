@@ -1,0 +1,102 @@
+{
+  "doc_id": "kyc_pan_003",
+  "source_path": "data/raw/kyc_pan_003.pdf",
+  "doc_type": "kyc_pan",
+  "doc_type_label": "PAN Card",
+  "classified_by": "rules",
+  "classifier_confidence": 0.9,
+  "fields": [
+    {
+      "name": "full_name",
+      "value": "Udyati Oak",
+      "source_page": 1,
+      "source_span": "Name : Udyati Oak",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9228125,
+      "validation_status": "pass",
+      "validation_message": "name matches reference exactly",
+      "confidence": 0.9884,
+      "required": true,
+      "kind": "name",
+      "entity_id": "name:ba38ae483a81823e"
+    },
+    {
+      "name": "father_name",
+      "value": "Om Chaudry",
+      "source_page": 1,
+      "source_span": "Father's Name : Om Chaudry",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9228125,
+      "validation_status": "not_applicable",
+      "validation_message": "no reference name to cross-check against",
+      "confidence": 0.8884,
+      "required": false,
+      "kind": "name",
+      "entity_id": "name:2dca819031089209"
+    },
+    {
+      "name": "date_of_birth",
+      "value": "05/02/1971",
+      "source_page": 1,
+      "source_span": "Date of Birth : 05/02/1971",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9228125,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 0.9884,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "pan_number",
+      "value": "XXXX0X155G",
+      "source_page": 1,
+      "source_span": "XXXX0X155G",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9228125,
+      "validation_status": "fail",
+      "validation_message": "PAN 'XXXX0X155G' does not match AAAAA9999A",
+      "confidence": 0.5884,
+      "required": true,
+      "kind": "pan",
+      "entity_id": null
+    }
+  ],
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 391,
+      "used_ocr": true,
+      "ocr_confidence": 0.9228125,
+      "image_path": "data/pages/kyc_pan_003/page_001.jpg",
+      "script": "Latin",
+      "language": "en",
+      "ocr_engine": "tesseract"
+    }
+  ],
+  "document_confidence": 0.8598,
+  "requires_review": true,
+  "review_reasons": [
+    "pan_number: PAN 'XXXX0X155G' does not match AAAAA9999A"
+  ],
+  "aadhaar_checksum_valid": null,
+  "mode": "ollama",
+  "model": "gemma3:4b",
+  "prompt_version": "extract_v1@1",
+  "git_sha": "dfe76cd",
+  "latency_s": 1.168,
+  "model_latency_s": 53.149,
+  "prompt_tokens": 750,
+  "completion_tokens": 254,
+  "cache_hit": true,
+  "errors": [],
+  "_label": {
+    "doc_type": "kyc_pan",
+    "is_scanned": true,
+    "defects": [
+      "invalid_pan"
+    ],
+    "customer_id": "CUST0003"
+  }
+}

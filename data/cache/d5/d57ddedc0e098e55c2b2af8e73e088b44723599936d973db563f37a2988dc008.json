@@ -1,0 +1,8 @@
+{
+  "text": "The beneficial ownership threshold for a partnership firm is fifteen percent of capital or profits [rbi-kyc-04-beneficial-ownership, page 1, chunk 2]. For a company, the threshold is twenty-five percent of shares, capital or profits [rbi-kyc-04-beneficial-ownership, page 1, chunk 2]. Identifying the beneficial owner requires looking through legal entities to the natural persons who ultimately own or control them [rbi-kyc-04-beneficial-ownership, page 1, chunk 1]. The obligation is continuing and any change in the ownership chain changes the beneficial owner [rbi-kyc-04-beneficial-ownership, page 1, chunk 3].",
+  "parsed": null,
+  "prompt_tokens": 1014,
+  "completion_tokens": 159,
+  "latency_s": 31.005272625014186,
+  "_cached_at": "2026-10-11T22:18:20"
+}

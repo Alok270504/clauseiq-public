@@ -1,0 +1,8 @@
+{
+  "text": "An electricity bill must not be older than two months from its issue [rbi-kyc-07-address-proof, page 1, chunk 2]. The source instrument should be consulted for the precise definition of “recent” [rbi-kyc-07-address-proof, page 1, chunk 2]. Furthermore, the system must check that the document date falls within the recency window relative to the date of assessment, not the upload date [rbi-kyc-07-address-proof, page 1, chunk 2].",
+  "parsed": null,
+  "prompt_tokens": 1089,
+  "completion_tokens": 121,
+  "latency_s": 28.62676695798291,
+  "_cached_at": "2026-10-11T22:21:29"
+}

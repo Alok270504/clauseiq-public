@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"CHANDANI DEV BURMAN\",\n    \"source_page\": 1,\n    \"source_span\": \"Given Names : CHANDANI\\nSurname : DEV BURMAN\",\n    \"confidence\": 1.0\n  },\n  \"passport_number\": {\n    \"value\": \"XXXXXX20\",\n    \"source_page\": 1,\n    \"source_span\": \"Passport No. : XXXXXX20\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"07/12/1958\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 07/12/1958\",\n    \"confidence\": 1.0\n  },\n  \"date_of_issue\": {\n    \"value\": \"09/06/2024\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Issue : 09/06/2024\",\n    \"confidence\": 1.0\n  },\n  \"date_of_expiry\": {\n    \"value\": \"07/06/2034\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Expiry : 07/06/2034\",\n    \"confidence\": 1.0\n  },\n  \"place_of_issue\": {\n    \"value\": null,\n    \"source_page\": 1,\n    \"source_span\": \"Place of Issue :\",\n    \"confidence\": 0.9\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "CHANDANI DEV BURMAN",
+      "source_page": 1,
+      "source_span": "Given Names : CHANDANI\nSurname : DEV BURMAN",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX20",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX20",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "07/12/1958",
+      "source_page": 1,
+      "source_span": "Date of Birth : 07/12/1958",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "09/06/2024",
+      "source_page": 1,
+      "source_span": "Date of Issue : 09/06/2024",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "07/06/2034",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 07/06/2034",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": null,
+      "source_page": 1,
+      "source_span": "Place of Issue :",
+      "confidence": 0.9
+    }
+  },
+  "prompt_tokens": 816,
+  "completion_tokens": 407,
+  "latency_s": 49.87951658399834,
+  "_cached_at": "2026-12-25T20:38:12"
+}

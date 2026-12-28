@@ -1,0 +1,33 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Udyati Oak\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : Udyati Oak\",\n    \"confidence\": 1.0\n  },\n  \"father_name\": {\n    \"value\": \"Om Chaudry\",\n    \"source_page\": 1,\n    \"source_span\": \"Father's Name : Om Chaudry\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"05/02/1971\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 05/02/1971\",\n    \"confidence\": 1.0\n  },\n  \"pan_number\": {\n    \"value\": \"XXXX0X155G\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXX0X155G\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Udyati Oak",
+      "source_page": 1,
+      "source_span": "Name : Udyati Oak",
+      "confidence": 1.0
+    },
+    "father_name": {
+      "value": "Om Chaudry",
+      "source_page": 1,
+      "source_span": "Father's Name : Om Chaudry",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "05/02/1971",
+      "source_page": 1,
+      "source_span": "Date of Birth : 05/02/1971",
+      "confidence": 1.0
+    },
+    "pan_number": {
+      "value": "XXXX0X155G",
+      "source_page": 1,
+      "source_span": "XXXX0X155G",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 750,
+  "completion_tokens": 254,
+  "latency_s": 53.148968250025064,
+  "_cached_at": "2026-10-11T21:59:34"
+}

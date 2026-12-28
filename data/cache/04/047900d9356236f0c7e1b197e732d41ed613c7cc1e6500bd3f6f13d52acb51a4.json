@@ -1,0 +1,8 @@
+{
+  "text": "No, a customer cannot complete identification over a recorded video they submit [rbi-kyc-03-vcip, page 1, chunk 1]. The regulations state that a live video interaction is permitted, not a recorded video [rbi-kyc-03-vcip, page 1, chunk 1]. Furthermore, the official conducting the session must ask unscripted questions to verify the customer’s presence in real time [rbi-kyc-03-vcip, page 1, chunk 1].",
+  "parsed": null,
+  "prompt_tokens": 1022,
+  "completion_tokens": 115,
+  "latency_s": 25.601269749982748,
+  "_cached_at": "2026-10-11T22:16:58"
+}

@@ -1,0 +1,8 @@
+{
+  "text": "The lender must pay fees due to the service provider [rbi-lending-09-digital-lending, page 1, chunk 1]. These fees cannot be deducted from the borrower’s disbursement [rbi-lending-09-digital-lending, page 1, chunk 1].",
+  "parsed": null,
+  "prompt_tokens": 1061,
+  "completion_tokens": 68,
+  "latency_s": 21.057429249980487,
+  "_cached_at": "2026-10-11T22:23:56"
+}

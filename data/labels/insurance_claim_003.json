@@ -1,0 +1,23 @@
+{
+  "doc_id": "insurance_claim_003",
+  "doc_type": "insurance_claim",
+  "source_file": "insurance_claim_003.pdf",
+  "customer_id": "CUST0007",
+  "reference_name": "Lopa Kanda",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Lopa Kanda",
+    "policy_number": "POL/64/7217147",
+    "claim_number": "CLM2026172306",
+    "claim_amount": "Rs. 3,12,100",
+    "sum_insured": "Rs. 5,00,000",
+    "incident_date": "24/08/2026",
+    "claim_date": "13/09/2026",
+    "nominee_name": "Zayan Behl",
+    "hospital_or_garage": "Sunrise Multispeciality Hospital",
+    "ifsc_code": "HDFC0SND8DU"
+  },
+  "signals": {}
+}

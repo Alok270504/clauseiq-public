@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"borrower_name\": {\n    \"value\": \"Mr. Utkarsh Das Gupta\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : Mr. Utkarsh Das Gupta\",\n    \"confidence\": 1.0\n  },\n  \"co_applicant_name\": {\n    \"value\": null,\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name : -\",\n    \"confidence\": 1.0\n  },\n  \"loan_account_number\": {\n    \"value\": \"XXXXXXX4488\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX4488\",\n    \"confidence\": 1.0\n  },\n  \"principal_amount\": {\n    \"value\": \"Rs. 18,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 18,00,000\",\n    \"confidence\": 1.0\n  },\n  \"annual_interest_rate\": {\n    \"value\": \"14.34%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 14.34% per annum\",\n    \"confidence\": 1.0\n  },\n  \"tenure_months\": {\n    \"value\": \"24\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 24 months\",\n    \"confidence\": 1.0\n  },\n  \"emi_amount\": {\n    \"value\": \"Rs. 86,713\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 86,713\",\n    \"confidence\": 1.0\n  },\n  \"sanction_date\": {\n    \"value\": \"08/11/2024\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 08/11/2024\",\n    \"confidence\": 1.0\n  },\n  \"bank_name\": {\n    \"value\": \"Axis Bank\",\n    \"source_page\": 1,\n    \"source_span\": \"AXIS BANK\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"UTIB0TQHZ2E\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : UTIB0TQHZ2E\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Mr. Utkarsh Das Gupta",
+      "source_page": 1,
+      "source_span": "Borrower Name : Mr. Utkarsh Das Gupta",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": null,
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : -",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX4488",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX4488",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "Rs. 18,00,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 18,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "14.34%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 14.34% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "24",
+      "source_page": 1,
+      "source_span": "Tenure : 24 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "Rs. 86,713",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 86,713",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "08/11/2024",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 08/11/2024",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "Axis Bank",
+      "source_page": 1,
+      "source_span": "AXIS BANK",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "UTIB0TQHZ2E",
+      "source_page": 1,
+      "source_span": "IFSC Code : UTIB0TQHZ2E",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1289,
+  "completion_tokens": 654,
+  "latency_s": 85.6632141250011,
+  "_cached_at": "2026-12-25T20:41:10"
+}

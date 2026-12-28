@@ -1,0 +1,35 @@
+{
+  "doc_id": "holdout_loan_agreement_008",
+  "doc_type": "loan_agreement",
+  "source_file": "holdout_loan_agreement_008.pdf",
+  "customer_id": "CUST0038",
+  "reference_name": "Rosy D'Silva",
+  "is_scanned": true,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Rosy D'Silva",
+    "co_applicant_name": null,
+    "loan_account_number": "XXXXXXX0371",
+    "principal_amount": "Rs. 4,00,000",
+    "annual_interest_rate": "10.37% per annum",
+    "tenure_months": "84 months",
+    "emi_amount": "Rs. 6,717",
+    "sanction_date": "17/05/2025",
+    "bank_name": "State Bank of India",
+    "ifsc_code": "SBIN0URXX4Z"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "apostrophe or hyphen",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {
+      "co_applicant_name": {
+        "printed": "--",
+        "wording": "a dash",
+        "from_defect": false
+      }
+    }
+  }
+}

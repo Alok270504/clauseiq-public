@@ -1,0 +1,15 @@
+{
+  "built_at": "2026-10-11 18:03 UTC",
+  "artifacts": 70,
+  "page_images": 0,
+  "page_image_bytes": 0,
+  "questions": 36,
+  "provenance": {
+    "model": "gemma3:4b",
+    "prompt_version": "extract_v1@1",
+    "git_sha": "dfe76cd",
+    "mode": "ollama",
+    "corpus_as_of": "2026-10-05"
+  },
+  "note": "Recorded real outputs from a local run, not fixtures and not fabricated. A public deployment cannot host the model, so the demo replays this run. Questions outside the recorded set return an explicit not-in-demo response rather than a misleading insufficient-evidence refusal. The page images are not in this repository."
+}

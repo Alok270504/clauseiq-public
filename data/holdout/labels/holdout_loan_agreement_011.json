@@ -1,0 +1,31 @@
+{
+  "doc_id": "holdout_loan_agreement_011",
+  "doc_type": "loan_agreement",
+  "source_file": "holdout_loan_agreement_011.pdf",
+  "customer_id": "CUST0041",
+  "reference_name": "Ishita Kale",
+  "is_scanned": true,
+  "n_pages": 2,
+  "defects": [
+    "emi_mismatch"
+  ],
+  "fields": {
+    "borrower_name": "Ishita Kale",
+    "co_applicant_name": "S. GARG",
+    "loan_account_number": "XXXXXXX7950",
+    "principal_amount": "Rs. 18,00,000",
+    "annual_interest_rate": "12.65% per annum",
+    "tenure_months": "48 months",
+    "emi_amount": "Rs. 35,503",
+    "sanction_date": "25/07/2026",
+    "bank_name": "HDFC Bank",
+    "ifsc_code": "HDFC0RW10BM"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

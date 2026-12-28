@@ -1,0 +1,37 @@
+{
+  "doc_id": "holdout_insurance_claim_020",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_020.pdf",
+  "customer_id": "CUST0070",
+  "reference_name": "Ira",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [
+    "missing_required_field"
+  ],
+  "fields": {
+    "insured_name": "Ira",
+    "policy_number": null,
+    "claim_number": "CLM2026826755",
+    "claim_amount": "Rs. 1,01,700",
+    "sum_insured": "Rs. 2,00,000",
+    "incident_date": "30/08/2026",
+    "claim_date": "23/09/2026",
+    "nominee_name": "TEJAS SAHOTA",
+    "hospital_or_garage": "Sunrise Multispeciality Hospital",
+    "ifsc_code": "CNRB0VIDSCK"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "single name",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {
+      "policy_number": {
+        "printed": null,
+        "wording": "blank",
+        "from_defect": true
+      }
+    }
+  }
+}

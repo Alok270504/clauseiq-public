@@ -1,0 +1,21 @@
+{
+  "doc_id": "kyc_passport_002",
+  "doc_type": "kyc_passport",
+  "source_file": "kyc_passport_002.pdf",
+  "customer_id": "CUST0019",
+  "reference_name": "Ikshita Yadav",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "expired_document"
+  ],
+  "fields": {
+    "full_name": "Ikshita Yadav",
+    "passport_number": "XXXXXX52",
+    "date_of_birth": "18/04/1979",
+    "date_of_issue": "25/08/2014",
+    "date_of_expiry": "22/08/2024",
+    "place_of_issue": "Mango"
+  },
+  "signals": {}
+}

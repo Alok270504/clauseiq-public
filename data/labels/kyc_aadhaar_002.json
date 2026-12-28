@@ -1,0 +1,22 @@
+{
+  "doc_id": "kyc_aadhaar_002",
+  "doc_type": "kyc_aadhaar",
+  "source_file": "kyc_aadhaar_002.pdf",
+  "customer_id": "CUST0011",
+  "reference_name": "Nandini Saran",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "invalid_aadhaar_checksum"
+  ],
+  "fields": {
+    "full_name": "Nandini Saran",
+    "date_of_birth": "08/05/1965",
+    "gender": "Female",
+    "aadhaar_number": "XXXX XXXX 5102",
+    "address": "79A, Tripathi Street, Bihar Sharif, Tamil Nadu - 134814"
+  },
+  "signals": {
+    "aadhaar_checksum_valid": false
+  }
+}

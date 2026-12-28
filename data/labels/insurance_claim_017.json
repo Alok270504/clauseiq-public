@@ -1,0 +1,23 @@
+{
+  "doc_id": "insurance_claim_017",
+  "doc_type": "insurance_claim",
+  "source_file": "insurance_claim_017.pdf",
+  "customer_id": "CUST0021",
+  "reference_name": "Ayushman Gala",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Ayushman Gala",
+    "policy_number": "POL/65/6407658",
+    "claim_number": "CLM2026733039",
+    "claim_amount": "Rs. 4,25,600",
+    "sum_insured": "Rs. 10,00,000",
+    "incident_date": "03/06/2026",
+    "claim_date": "07/06/2026",
+    "nominee_name": "Irya Ray",
+    "hospital_or_garage": "Prime Car Care",
+    "ifsc_code": "ICIC08OJRJE"
+  },
+  "signals": {}
+}

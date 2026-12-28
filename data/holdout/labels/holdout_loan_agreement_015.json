@@ -1,0 +1,29 @@
+{
+  "doc_id": "holdout_loan_agreement_015",
+  "doc_type": "loan_agreement",
+  "source_file": "holdout_loan_agreement_015.pdf",
+  "customer_id": "CUST0045",
+  "reference_name": "Amara Krish Shan",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Ms. Amara Krish Shan",
+    "co_applicant_name": "Jalsa Dixit",
+    "loan_account_number": "XXXXXXX5919",
+    "principal_amount": "Rs. 18,00,000",
+    "annual_interest_rate": "9.93% per annum",
+    "tenure_months": "120 months",
+    "emi_amount": "Rs. 23,717",
+    "sanction_date": "16/09/2025",
+    "bank_name": "HDFC Bank",
+    "ifsc_code": "HDFC0TQNE46"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "three words",
+    "name_style": "title",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

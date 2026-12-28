@@ -1,0 +1,37 @@
+{
+  "doc_id": "holdout_loan_agreement_017",
+  "doc_type": "loan_agreement",
+  "source_file": "holdout_loan_agreement_017.pdf",
+  "customer_id": "CUST0047",
+  "reference_name": "Ria Chandran",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [
+    "emi_mismatch"
+  ],
+  "fields": {
+    "borrower_name": "Ria Chandran",
+    "co_applicant_name": null,
+    "loan_account_number": "XXXXXXX6153",
+    "principal_amount": "Rs. 7,50,000",
+    "annual_interest_rate": "10.07% per annum",
+    "tenure_months": "180 months",
+    "emi_amount": "Rs. 11,733",
+    "sanction_date": "03/01/2026",
+    "bank_name": "Bank of Baroda",
+    "ifsc_code": "BARB096TEV8"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {
+      "co_applicant_name": {
+        "printed": null,
+        "wording": "blank",
+        "from_defect": false
+      }
+    }
+  }
+}

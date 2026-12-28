@@ -1,0 +1,61 @@
+# Two services over one pipeline, plus Ollama on the host.
+#
+#   docker compose up --build
+#     api     -> http://localhost:8000/docs
+#     console -> http://localhost:8501
+#
+# The model deliberately stays on the HOST rather than in a container. Baking a 3.3 GB
+# model into an image makes it enormous and the build slow, Ollama already manages model
+# storage well, and the "inference is local" property holds either way: the model runs on
+# your machine in both cases.
+#
+# NOTE: this stack has never been built or run. The Docker daemon was not available on
+# the development machine, so treat it as reviewed-but-unproven. `make dev` is the
+# supported way to run both services.
+
+services:
+  api:
+    build: .
+    command: >
+      uvicorn clauseiq.api.app:app
+      --host 0.0.0.0 --port 8000 --app-dir src
+    ports:
+      # Published to this machine only. Inside the container the API still has to listen on
+      # 0.0.0.0, because the console reaches it from another container.
+      - "127.0.0.1:8000:8000"
+    environment:
+      # host.docker.internal resolves to the host on Docker Desktop. On Linux, add
+      # extra_hosts: ["host.docker.internal:host-gateway"] to both services.
+      OLLAMA_HOST: http://host.docker.internal:11434
+      PYTHONPATH: /app/src
+    volumes:
+      # The corpus, cache and database are shared state, so both services see the same
+      # review queue and audit log.
+      - ./data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c",
+             "import urllib.request;urllib.request.urlopen('http://localhost:8000/health').read()"]
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      retries: 3
+
+  console:
+    build: .
+    command: >
+      streamlit run app/main.py
+      --server.port 8501 --server.address 0.0.0.0
+      --server.headless true --browser.gatherUsageStats false
+    ports:
+      - "127.0.0.1:8501:8501"
+    environment:
+      # Talk to the API service rather than running the pipeline in-process.
+      CLAUSEIQ_API_MODE: remote
+      CLAUSEIQ_API_BASE_URL: http://api:8000
+      OLLAMA_HOST: http://host.docker.internal:11434
+      PYTHONPATH: /app/src
+    volumes:
+      - ./data:/app/data
+    depends_on:
+      api:
+        condition: service_healthy

@@ -1,0 +1,20 @@
+{
+  "doc_id": "kyc_aadhaar_004",
+  "doc_type": "kyc_aadhaar",
+  "source_file": "kyc_aadhaar_004.pdf",
+  "customer_id": "CUST0013",
+  "reference_name": "Barkha Khosla",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Barkha Khosla",
+    "date_of_birth": "27/11/1999",
+    "gender": "Female",
+    "aadhaar_number": "XXXX XXXX 7639",
+    "address": "210A, Walia Zila, Warangal, Delhi - 345553"
+  },
+  "signals": {
+    "aadhaar_checksum_valid": true
+  }
+}

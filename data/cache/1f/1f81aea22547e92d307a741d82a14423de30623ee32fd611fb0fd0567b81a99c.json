@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"GALA AYUSHMAN\",\n    \"source_page\": 1,\n    \"source_span\": \"Surname : GALA\\nGiven Name(s) : AYUSHMAN\",\n    \"confidence\": 1.0\n  },\n  \"passport_number\": {\n    \"value\": \"XXXXXX26\",\n    \"source_page\": 1,\n    \"source_span\": \"Passport No. : XXXXXX26\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"14/12/1975\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 14/12/1975\",\n    \"confidence\": 1.0\n  },\n  \"date_of_issue\": {\n    \"value\": \"25/07/2022\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Issue : 25/07/2022\",\n    \"confidence\": 1.0\n  },\n  \"date_of_expiry\": {\n    \"value\": \"22/07/2032\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Expiry : 22/07/2032\",\n    \"confidence\": 1.0\n  },\n  \"place_of_issue\": {\n    \"value\": \"Bhatpara\",\n    \"source_page\": 1,\n    \"source_span\": \"Place of Issue : Bhatpara\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "GALA AYUSHMAN",
+      "source_page": 1,
+      "source_span": "Surname : GALA\nGiven Name(s) : AYUSHMAN",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX26",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX26",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "14/12/1975",
+      "source_page": 1,
+      "source_span": "Date of Birth : 14/12/1975",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "25/07/2022",
+      "source_page": 1,
+      "source_span": "Date of Issue : 25/07/2022",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "22/07/2032",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 22/07/2032",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": "Bhatpara",
+      "source_page": 1,
+      "source_span": "Place of Issue : Bhatpara",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 817,
+  "completion_tokens": 413,
+  "latency_s": 50.81748158299888,
+  "_cached_at": "2026-10-05T22:16:32"
+}

@@ -1,0 +1,23 @@
+{
+  "doc_id": "insurance_claim_012",
+  "doc_type": "insurance_claim",
+  "source_file": "insurance_claim_012.pdf",
+  "customer_id": "CUST0016",
+  "reference_name": "Bhanumati Karnik",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Bhanumati Karnik",
+    "policy_number": "POL/87/4786401",
+    "claim_number": "CLM2026913373",
+    "claim_amount": "Rs. 67,300",
+    "sum_insured": "Rs. 5,00,000",
+    "incident_date": "22/07/2026",
+    "claim_date": "27/07/2026",
+    "nominee_name": null,
+    "hospital_or_garage": "Prime Car Care",
+    "ifsc_code": "PUNB0N3QXKH"
+  },
+  "signals": {}
+}

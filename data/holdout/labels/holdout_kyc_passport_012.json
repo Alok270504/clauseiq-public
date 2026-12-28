@@ -1,0 +1,25 @@
+{
+  "doc_id": "holdout_kyc_passport_012",
+  "doc_type": "kyc_passport",
+  "source_file": "holdout_kyc_passport_012.pdf",
+  "customer_id": "CUST0024",
+  "reference_name": "Patrick Wali",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Patrick Wali",
+    "passport_number": "XXXXXX90",
+    "date_of_birth": "29/08/1972",
+    "date_of_issue": "16/05/2022",
+    "date_of_expiry": "13/05/2032",
+    "place_of_issue": "Bhilai"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "capitals",
+    "passport_layout": "SURNAME, GIVEN on one line",
+    "empty_fields": {}
+  }
+}

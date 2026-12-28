@@ -1,0 +1,98 @@
+{
+  "doc_id": "kyc_pan_004",
+  "source_path": "data/raw/kyc_pan_004.pdf",
+  "doc_type": "kyc_pan",
+  "doc_type_label": "PAN Card",
+  "classified_by": "rules",
+  "classifier_confidence": 0.9,
+  "fields": [
+    {
+      "name": "full_name",
+      "value": "Libni Bassi",
+      "source_page": 1,
+      "source_span": ": Libni Bassi",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.92125,
+      "validation_status": "pass",
+      "validation_message": "name matches reference exactly",
+      "confidence": 0.9882,
+      "required": true,
+      "kind": "name",
+      "entity_id": "name:07c6bfa5b50dafd2"
+    },
+    {
+      "name": "father_name",
+      "value": "Ranbir Brar",
+      "source_page": 1,
+      "source_span": ": Ranbir Brar",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.92125,
+      "validation_status": "not_applicable",
+      "validation_message": "no reference name to cross-check against",
+      "confidence": 0.8882,
+      "required": false,
+      "kind": "name",
+      "entity_id": "name:e9800d324056d09e"
+    },
+    {
+      "name": "date_of_birth",
+      "value": "14/10/1992",
+      "source_page": 1,
+      "source_span": "> 14/10/1992",
+      "llm_confidence": 0.9,
+      "ocr_quality": 0.92125,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 0.9432,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "pan_number",
+      "value": "XXXXXX573D",
+      "source_page": 1,
+      "source_span": "XXXXXX573D",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.92125,
+      "validation_status": "pass",
+      "validation_message": "valid PAN, holder type Individual",
+      "confidence": 0.9882,
+      "required": true,
+      "kind": "pan",
+      "entity_id": null
+    }
+  ],
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 391,
+      "used_ocr": true,
+      "ocr_confidence": 0.92125,
+      "image_path": "data/pages/kyc_pan_004/page_001.jpg",
+      "script": "Latin",
+      "language": "en",
+      "ocr_engine": "tesseract"
+    }
+  ],
+  "document_confidence": 0.9611,
+  "requires_review": false,
+  "review_reasons": [],
+  "aadhaar_checksum_valid": null,
+  "mode": "ollama",
+  "model": "gemma3:4b",
+  "prompt_version": "extract_v1@1",
+  "git_sha": "dfe76cd",
+  "latency_s": 1.119,
+  "model_latency_s": 49.273,
+  "prompt_tokens": 750,
+  "completion_tokens": 242,
+  "cache_hit": true,
+  "errors": [],
+  "_label": {
+    "doc_type": "kyc_pan",
+    "is_scanned": true,
+    "defects": [],
+    "customer_id": "CUST0004"
+  }
+}

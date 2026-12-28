@@ -1,0 +1,31 @@
+{
+  "doc_id": "holdout_loan_agreement_018",
+  "doc_type": "loan_agreement",
+  "source_file": "holdout_loan_agreement_018.pdf",
+  "customer_id": "CUST0048",
+  "reference_name": "Aayush Balan",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [
+    "emi_mismatch"
+  ],
+  "fields": {
+    "borrower_name": "Aayush Balan",
+    "co_applicant_name": "Akshay",
+    "loan_account_number": "XXXXXXX8687",
+    "principal_amount": "Rs. 25,00,000",
+    "annual_interest_rate": "10.04% per annum",
+    "tenure_months": "36 months",
+    "emi_amount": "Rs. 50,043",
+    "sanction_date": "21/01/2026",
+    "bank_name": "Canara Bank",
+    "ifsc_code": "CNRB0L4V2QC"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

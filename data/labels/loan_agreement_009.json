@@ -1,0 +1,23 @@
+{
+  "doc_id": "loan_agreement_009",
+  "doc_type": "loan_agreement",
+  "source_file": "loan_agreement_009.pdf",
+  "customer_id": "CUST0016",
+  "reference_name": "Bhanumati Karnik",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Bhanumati Karnik",
+    "co_applicant_name": null,
+    "loan_account_number": "XXXXXXX6631",
+    "principal_amount": "Rs. 25,00,000",
+    "annual_interest_rate": "10.96% per annum",
+    "tenure_months": "48 months",
+    "emi_amount": "Rs. 64,565",
+    "sanction_date": "13/04/2025",
+    "bank_name": "Punjab National Bank",
+    "ifsc_code": "PUNB0N3QXKH"
+  },
+  "signals": {}
+}

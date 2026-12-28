@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"borrower_name\": {\n    \"value\": \"Arya Zachariah\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : Arya Zachariah\",\n    \"confidence\": 1.0\n  },\n  \"co_applicant_name\": {\n    \"value\": \"Nakul Sarma\",\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name : Nakul Sarma\",\n    \"confidence\": 1.0\n  },\n  \"loan_account_number\": {\n    \"value\": \"XXXXXXX1334\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX1334\",\n    \"confidence\": 1.0\n  },\n  \"principal_amount\": {\n    \"value\": \"Rs. 25,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 25,00,000\",\n    \"confidence\": 1.0\n  },\n  \"annual_interest_rate\": {\n    \"value\": \"13.28%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 13.28% per annum\",\n    \"confidence\": 1.0\n  },\n  \"tenure_months\": {\n    \"value\": \"240\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 240 months\",\n    \"confidence\": 1.0\n  },\n  \"emi_amount\": {\n    \"value\": \"Rs. 29,789\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 29,789\",\n    \"confidence\": 1.0\n  },\n  \"sanction_date\": {\n    \"value\": \"23/12/2024\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 23/12/2024\",\n    \"confidence\": 1.0\n  },\n  \"bank_name\": {\n    \"value\": \"Canara Bank\",\n    \"source_page\": 1,\n    \"source_span\": \"CANARA BANK\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"CNRB0O7Y22T\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : CNRB0O7Y22T\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Arya Zachariah",
+      "source_page": 1,
+      "source_span": "Borrower Name : Arya Zachariah",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "Nakul Sarma",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : Nakul Sarma",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX1334",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX1334",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "Rs. 25,00,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 25,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "13.28%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 13.28% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "240",
+      "source_page": 1,
+      "source_span": "Tenure : 240 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "Rs. 29,789",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 29,789",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "23/12/2024",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 23/12/2024",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "Canara Bank",
+      "source_page": 1,
+      "source_span": "CANARA BANK",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "CNRB0O7Y22T",
+      "source_page": 1,
+      "source_span": "IFSC Code : CNRB0O7Y22T",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1292,
+  "completion_tokens": 661,
+  "latency_s": 120.50223858299796,
+  "_cached_at": "2026-10-06T07:47:29"
+}

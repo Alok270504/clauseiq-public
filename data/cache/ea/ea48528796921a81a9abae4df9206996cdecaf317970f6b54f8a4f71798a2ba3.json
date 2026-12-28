@@ -1,0 +1,8 @@
+{
+  "text": "A lender cannot levy a charge that was not disclosed in the Key Facts Statement unless the borrower provides express consent [rbi-lending-08-fair-practices-kfs, page 1, chunk 2]. The Key Facts Statement must include an all-inclusive annualised cost, capturing fees and charges [rbi-lending-08-fair-practices-kfs, page 1, chunk 1]. Furthermore, the lender must disclose the cost of a loan in a form the borrower can compare, and the borrower must receive the Key Facts Statement before the agreement is concluded [rbi-lending-09-digital-lending, page 1, chunk 2].",
+  "parsed": null,
+  "prompt_tokens": 1171,
+  "completion_tokens": 146,
+  "latency_s": 34.62154033299885,
+  "_cached_at": "2026-10-11T22:23:08"
+}

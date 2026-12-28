@@ -1,0 +1,111 @@
+{
+  "doc_id": "holdout_kyc_aadhaar_002",
+  "source_path": "data/holdout/raw/holdout_kyc_aadhaar_002.pdf",
+  "source_sha256": "4f2ceca2449e76fb690db38378f93567b2e62f2a73c6e23702757865bf1b3289",
+  "doc_type": "kyc_aadhaar",
+  "doc_type_label": "Aadhaar",
+  "classified_by": "rules",
+  "classifier_confidence": 0.9,
+  "fields": [
+    {
+      "name": "full_name",
+      "value": "Amol",
+      "source_page": 1,
+      "source_span": "Name : Amol",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": "name matches reference exactly",
+      "confidence": 1.0,
+      "required": true,
+      "kind": "name",
+      "entity_id": "name:55d74e1127437978"
+    },
+    {
+      "name": "date_of_birth",
+      "value": "27/09/1984",
+      "source_page": 1,
+      "source_span": "Date of Birth : 27/09/1984",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 1.0,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "gender",
+      "value": "Male",
+      "source_page": 1,
+      "source_span": "PHOTO Gender : Male",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'text'",
+      "confidence": 0.9,
+      "required": false,
+      "kind": "text",
+      "entity_id": null
+    },
+    {
+      "name": "aadhaar_number",
+      "value": "XXXX XXXX 0712",
+      "source_page": 1,
+      "source_span": "XXXX XXXX 0712",
+      "llm_confidence": 0.9,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": "masked Aadhaar, last 4 digits present",
+      "confidence": 0.955,
+      "required": true,
+      "kind": "aadhaar",
+      "entity_id": null
+    },
+    {
+      "name": "address",
+      "value": "171C, Nath Path, Pondicherry, Telangana - 768443",
+      "source_page": 1,
+      "source_span": "Address\n171C, Nath Path, Pondicherry, Telangana - 768443",
+      "llm_confidence": 0.8,
+      "ocr_quality": 1.0,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'address'",
+      "confidence": 0.81,
+      "required": false,
+      "kind": "address",
+      "entity_id": "address:e9eebeffb00923ea"
+    }
+  ],
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 339,
+      "used_ocr": false,
+      "ocr_confidence": null,
+      "image_path": "holdout/pages/holdout_kyc_aadhaar_002/page_001.jpg",
+      "image_status": "masked",
+      "image_note": null,
+      "script": "Latin",
+      "language": "en",
+      "ocr_engine": null
+    }
+  ],
+  "document_confidence": 0.9525,
+  "requires_review": true,
+  "review_reasons": [
+    "the Aadhaar number printed on this document fails its Verhoeff checksum, so it is not a validly formed Aadhaar"
+  ],
+  "aadhaar_checksum_valid": false,
+  "mode": "ollama",
+  "model": "gemma3:4b",
+  "prompt_version": "extract_v1@1",
+  "git_sha": "1d071e7",
+  "latency_s": 41.687,
+  "model_latency_s": 40.078,
+  "prompt_tokens": 754,
+  "completion_tokens": 328,
+  "cache_hit": false,
+  "errors": []
+}

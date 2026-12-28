@@ -1,0 +1,1810 @@
+[
+ {
+  "slug": "loan-1",
+  "title": "Home loan agreement, instalment wrong",
+  "kind": "Loan",
+  "outcome": "review",
+  "why": "The monthly instalment does not add up. The form says Rs. 40,464. At that loan amount, rate and term it should be about Rs. 54,681.",
+  "planted": true,
+  "confidence": 0.93,
+  "scanned": false,
+  "pages": 2,
+  "ratio": 1.4143,
+  "fields": [
+   {
+    "name": "borrower_name",
+    "label": "Borrower",
+    "value": "Nakul Kala",
+    "page": 1,
+    "box": [
+     9.52,
+     19.47,
+     40.51,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Matches the name on file",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "co_applicant_name",
+    "label": "Co-applicant",
+    "value": "Advika Jayaraman",
+    "page": 1,
+    "box": [
+     9.52,
+     21.73,
+     46.67,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No name on file to compare",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "loan_account_number",
+    "label": "Loan account",
+    "value": "•••••••4251",
+    "page": 1,
+    "box": [
+     11.2,
+     32.66,
+     45.55,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "principal_amount",
+    "label": "Loan amount",
+    "value": "Rs. 25,00,000",
+    "page": 1,
+    "box": [
+     11.2,
+     37.41,
+     45.83,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "annual_interest_rate",
+    "label": "Interest rate",
+    "value": "11.26%",
+    "page": 1,
+    "box": [
+     11.2,
+     39.78,
+     50.03,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "tenure_months",
+    "label": "Term, months",
+    "value": "60",
+    "page": 1,
+    "box": [
+     11.2,
+     42.16,
+     43.68,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "emi_amount",
+    "label": "Monthly instalment",
+    "value": "Rs. 40,464",
+    "page": 1,
+    "box": [
+     11.2,
+     44.53,
+     43.5,
+     1.64
+    ],
+    "confidence": 0.6,
+    "status": "fail",
+    "check": "Does not add up",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "sanction_date",
+    "label": "Date approved",
+    "value": "11/06/2025",
+    "page": 1,
+    "box": [
+     11.2,
+     46.91,
+     43.68,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "bank_name",
+    "label": "Bank",
+    "value": "Name covered",
+    "page": 1,
+    "box": [
+     11.2,
+     54.27,
+     44.52,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "ifsc_code",
+    "label": "IFSC code",
+    "value": "•••••••••••",
+    "page": 1,
+    "box": [
+     11.2,
+     56.53,
+     47.32,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   }
+  ]
+ },
+ {
+  "slug": "loan-2",
+  "title": "Loan agreement, all correct",
+  "kind": "Loan",
+  "outcome": "approved",
+  "why": "Every rule passed, and every field was read correctly.",
+  "planted": false,
+  "confidence": 0.98,
+  "scanned": false,
+  "pages": 2,
+  "ratio": 1.4143,
+  "fields": [
+   {
+    "name": "borrower_name",
+    "label": "Borrower",
+    "value": "Bhavika Rajan",
+    "page": 1,
+    "box": [
+     9.52,
+     19.47,
+     43.4,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Matches the name on file",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "co_applicant_name",
+    "label": "Co-applicant",
+    "value": "Karan Mital",
+    "page": 1,
+    "box": [
+     9.52,
+     21.73,
+     40.97,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No name on file to compare",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "loan_account_number",
+    "label": "Loan account",
+    "value": "•••••••0733",
+    "page": 1,
+    "box": [
+     11.2,
+     32.66,
+     45.55,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "principal_amount",
+    "label": "Loan amount",
+    "value": "Rs. 2,50,000",
+    "page": 1,
+    "box": [
+     11.2,
+     37.41,
+     44.9,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "annual_interest_rate",
+    "label": "Interest rate",
+    "value": "12.09%",
+    "page": 1,
+    "box": [
+     11.2,
+     39.78,
+     50.03,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "tenure_months",
+    "label": "Term, months",
+    "value": "120",
+    "page": 1,
+    "box": [
+     11.2,
+     42.16,
+     44.61,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "emi_amount",
+    "label": "Monthly instalment",
+    "value": "Rs. 3,600",
+    "page": 1,
+    "box": [
+     11.2,
+     44.53,
+     42.56,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Adds up",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "sanction_date",
+    "label": "Date approved",
+    "value": "08/11/2025",
+    "page": 1,
+    "box": [
+     11.2,
+     46.91,
+     43.68,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "bank_name",
+    "label": "Bank",
+    "value": "Name covered",
+    "page": 1,
+    "box": [
+     11.2,
+     54.27,
+     50.4,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "ifsc_code",
+    "label": "IFSC code",
+    "value": "•••••••••••",
+    "page": 1,
+    "box": [
+     11.2,
+     56.53,
+     46.76,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   }
+  ]
+ },
+ {
+  "slug": "loan-3",
+  "title": "Home loan agreement, scanned",
+  "kind": "Loan",
+  "outcome": "review",
+  "why": "The IFSC code broke its format rule. Its fifth character must be a zero, but the scan was read as the letter O.",
+  "planted": false,
+  "confidence": 0.94,
+  "scanned": true,
+  "pages": 2,
+  "ratio": 1.4143,
+  "fields": [
+   {
+    "name": "borrower_name",
+    "label": "Borrower",
+    "value": "Ganga Prakash",
+    "page": 1,
+    "box": null,
+    "confidence": 0.99,
+    "status": "pass",
+    "check": "Matches the name on file",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "co_applicant_name",
+    "label": "Co-applicant",
+    "value": "Tara Chaudhry",
+    "page": 1,
+    "box": null,
+    "confidence": 0.89,
+    "status": "not_applicable",
+    "check": "No name on file to compare",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "loan_account_number",
+    "label": "Loan account",
+    "value": "•••••••1489",
+    "page": 1,
+    "box": null,
+    "confidence": 0.89,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "principal_amount",
+    "label": "Loan amount",
+    "value": "Rs. 12,00,000",
+    "page": 1,
+    "box": null,
+    "confidence": 0.99,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "annual_interest_rate",
+    "label": "Interest rate",
+    "value": "14.26%",
+    "page": 1,
+    "box": null,
+    "confidence": 0.99,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "tenure_months",
+    "label": "Term, months",
+    "value": "60",
+    "page": 1,
+    "box": null,
+    "confidence": 0.99,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "emi_amount",
+    "label": "Monthly instalment",
+    "value": "Rs. 28,084",
+    "page": 1,
+    "box": null,
+    "confidence": 0.99,
+    "status": "pass",
+    "check": "Adds up",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "sanction_date",
+    "label": "Date approved",
+    "value": "18/09/2025",
+    "page": 1,
+    "box": null,
+    "confidence": 0.99,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "bank_name",
+    "label": "Bank",
+    "value": "Name covered",
+    "page": 1,
+    "box": null,
+    "confidence": 0.89,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "ifsc_code",
+    "label": "IFSC code",
+    "value": "••••O••••••",
+    "page": 1,
+    "box": null,
+    "confidence": 0.59,
+    "status": "fail",
+    "check": "Wrong format",
+    "correct": false,
+    "should_be": null
+   }
+  ]
+ },
+ {
+  "slug": "loan-4",
+  "title": "Loan agreement, no co-applicant",
+  "kind": "Loan",
+  "outcome": "approved_wrong",
+  "why": "No rule failed, so nobody looked. But the co-applicant box says “Not applicable”, and that was stored as a person’s name. It should have been left blank.",
+  "planted": false,
+  "confidence": 0.98,
+  "scanned": false,
+  "pages": 2,
+  "ratio": 1.4143,
+  "fields": [
+   {
+    "name": "borrower_name",
+    "label": "Borrower",
+    "value": "Bhanumati Karnik",
+    "page": 1,
+    "box": [
+     9.52,
+     19.47,
+     46.29,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Matches the name on file",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "co_applicant_name",
+    "label": "Co-applicant",
+    "value": "Not applicable",
+    "page": 1,
+    "box": [
+     9.52,
+     21.73,
+     43.4,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No name on file to compare",
+    "correct": false,
+    "should_be": "left blank"
+   },
+   {
+    "name": "loan_account_number",
+    "label": "Loan account",
+    "value": "•••••••6631",
+    "page": 1,
+    "box": [
+     11.2,
+     32.66,
+     45.55,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "principal_amount",
+    "label": "Loan amount",
+    "value": "Rs. 25,00,000",
+    "page": 1,
+    "box": [
+     11.2,
+     37.41,
+     45.83,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "annual_interest_rate",
+    "label": "Interest rate",
+    "value": "10.96%",
+    "page": 1,
+    "box": [
+     11.2,
+     39.78,
+     50.03,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "tenure_months",
+    "label": "Term, months",
+    "value": "48",
+    "page": 1,
+    "box": [
+     11.2,
+     42.16,
+     43.68,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "emi_amount",
+    "label": "Monthly instalment",
+    "value": "Rs. 64,565",
+    "page": 1,
+    "box": [
+     11.2,
+     44.53,
+     43.5,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Adds up",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "sanction_date",
+    "label": "Date approved",
+    "value": "13/04/2025",
+    "page": 1,
+    "box": [
+     11.2,
+     46.91,
+     43.68,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "bank_name",
+    "label": "Bank",
+    "value": "Name covered",
+    "page": 1,
+    "box": [
+     11.2,
+     54.27,
+     52.55,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "ifsc_code",
+    "label": "IFSC code",
+    "value": "•••••••••••",
+    "page": 1,
+    "box": [
+     11.2,
+     56.53,
+     47.97,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   }
+  ]
+ },
+ {
+  "slug": "claim-1",
+  "title": "Insurance claim, no nominee",
+  "kind": "Claim",
+  "outcome": "approved_wrong",
+  "why": "No rule failed, so nobody looked. But the nominee box says “Not declared”, and that was stored as a person’s name. It should have been left blank.",
+  "planted": false,
+  "confidence": 0.96,
+  "scanned": false,
+  "pages": 1,
+  "ratio": 1.4143,
+  "fields": [
+   {
+    "name": "insured_name",
+    "label": "Insured person",
+    "value": "Bakhshi Bath",
+    "page": 1,
+    "box": [
+     11.2,
+     30.16,
+     44.33,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Matches the name on file",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "policy_number",
+    "label": "Policy number",
+    "value": "••••••••••5034",
+    "page": 1,
+    "box": [
+     11.2,
+     17.21,
+     46.39,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "claim_number",
+    "label": "Claim number",
+    "value": "•••••••••5324",
+    "page": 1,
+    "box": [
+     11.2,
+     14.96,
+     46.58,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "claim_amount",
+    "label": "Amount claimed",
+    "value": "Rs. 3,81,300",
+    "page": 1,
+    "box": [
+     11.2,
+     23.99,
+     43.22,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "sum_insured",
+    "label": "Sum insured",
+    "value": "Rs. 7,50,000",
+    "page": 1,
+    "box": [
+     11.2,
+     21.73,
+     43.22,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "incident_date",
+    "label": "Date of incident",
+    "value": "02/05/2026",
+    "page": 1,
+    "box": [
+     11.2,
+     43.11,
+     42.0,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "claim_date",
+    "label": "Date of claim",
+    "value": "10/05/2026",
+    "page": 1,
+    "box": [
+     11.2,
+     45.37,
+     42.0,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "nominee_name",
+    "label": "Nominee",
+    "value": "Not declared",
+    "page": 1,
+    "box": [
+     11.2,
+     36.93,
+     43.77,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No name on file to compare",
+    "correct": false,
+    "should_be": "left blank"
+   },
+   {
+    "name": "hospital_or_garage",
+    "label": "Hospital or garage",
+    "value": "Name covered",
+    "page": 1,
+    "box": [
+     11.2,
+     47.62,
+     50.77,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "ifsc_code",
+    "label": "IFSC code",
+    "value": "•••••••••••",
+    "page": 1,
+    "box": [
+     11.2,
+     56.06,
+     46.01,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   }
+  ]
+ },
+ {
+  "slug": "claim-2",
+  "title": "Insurance claim, dates in the wrong order",
+  "kind": "Claim",
+  "outcome": "review",
+  "why": "The claim is dated 02/05/2026, before the incident on 21/05/2026.",
+  "planted": true,
+  "confidence": 0.91,
+  "scanned": false,
+  "pages": 1,
+  "ratio": 1.4143,
+  "fields": [
+   {
+    "name": "insured_name",
+    "label": "Insured person",
+    "value": "Nandini Saran",
+    "page": 1,
+    "box": [
+     11.2,
+     30.16,
+     44.89,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Matches the name on file",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "policy_number",
+    "label": "Policy number",
+    "value": "••••••••••1983",
+    "page": 1,
+    "box": [
+     11.2,
+     17.21,
+     46.39,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "claim_number",
+    "label": "Claim number",
+    "value": "•••••••••1080",
+    "page": 1,
+    "box": [
+     11.2,
+     14.96,
+     46.58,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "claim_amount",
+    "label": "Amount claimed",
+    "value": "Rs. 3,70,000",
+    "page": 1,
+    "box": [
+     11.2,
+     23.99,
+     43.22,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "sum_insured",
+    "label": "Sum insured",
+    "value": "Rs. 7,50,000",
+    "page": 1,
+    "box": [
+     11.2,
+     21.73,
+     43.22,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "incident_date",
+    "label": "Date of incident",
+    "value": "21/05/2026",
+    "page": 1,
+    "box": [
+     11.2,
+     43.11,
+     42.0,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "claim_date",
+    "label": "Date of claim",
+    "value": "02/05/2026",
+    "page": 1,
+    "box": [
+     11.2,
+     45.37,
+     42.0,
+     1.64
+    ],
+    "confidence": 0.6,
+    "status": "fail",
+    "check": "Before the incident",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "nominee_name",
+    "label": "Nominee",
+    "value": "Adweta Edwin",
+    "page": 1,
+    "box": [
+     11.2,
+     36.93,
+     44.99,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No name on file to compare",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "hospital_or_garage",
+    "label": "Hospital or garage",
+    "value": "Name covered",
+    "page": 1,
+    "box": [
+     11.2,
+     47.62,
+     48.16,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "ifsc_code",
+    "label": "IFSC code",
+    "value": "•••••••••••",
+    "page": 1,
+    "box": [
+     11.2,
+     56.06,
+     46.29,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   }
+  ]
+ },
+ {
+  "slug": "claim-3",
+  "title": "Insurance claim, no policy number",
+  "kind": "Claim",
+  "outcome": "review",
+  "why": "The policy number is missing from the form, and a claim needs one.",
+  "planted": true,
+  "confidence": 0.86,
+  "scanned": false,
+  "pages": 1,
+  "ratio": 1.4143,
+  "fields": [
+   {
+    "name": "insured_name",
+    "label": "Insured person",
+    "value": "Ikshita Yadav",
+    "page": 1,
+    "box": [
+     11.2,
+     30.16,
+     44.34,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Matches the name on file",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "policy_number",
+    "label": "Policy number",
+    "value": "",
+    "page": 1,
+    "box": [
+     11.2,
+     17.21,
+     10.92,
+     1.63
+    ],
+    "confidence": 0.15,
+    "status": "fail",
+    "check": "Missing",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "claim_number",
+    "label": "Claim number",
+    "value": "•••••••••6785",
+    "page": 1,
+    "box": [
+     11.2,
+     14.96,
+     46.58,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "claim_amount",
+    "label": "Amount claimed",
+    "value": "Rs. 2,01,400",
+    "page": 1,
+    "box": [
+     11.2,
+     23.99,
+     43.22,
+     1.64
+    ],
+    "confidence": 0.95,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "sum_insured",
+    "label": "Sum insured",
+    "value": "Rs. 3,00,000",
+    "page": 1,
+    "box": [
+     11.2,
+     21.73,
+     43.22,
+     1.64
+    ],
+    "confidence": 0.95,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "incident_date",
+    "label": "Date of incident",
+    "value": "04/08/2026",
+    "page": 1,
+    "box": [
+     11.2,
+     43.11,
+     42.0,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "claim_date",
+    "label": "Date of claim",
+    "value": "19/08/2026",
+    "page": 1,
+    "box": [
+     11.2,
+     45.37,
+     42.0,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "nominee_name",
+    "label": "Nominee",
+    "value": "Janya Baral",
+    "page": 1,
+    "box": [
+     11.2,
+     36.93,
+     43.03,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No name on file to compare",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "hospital_or_garage",
+    "label": "Hospital or garage",
+    "value": "Name covered",
+    "page": 1,
+    "box": [
+     11.2,
+     47.62,
+     48.16,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "ifsc_code",
+    "label": "IFSC code",
+    "value": "•••••••••••",
+    "page": 1,
+    "box": [
+     11.2,
+     56.06,
+     46.2,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   }
+  ]
+ },
+ {
+  "slug": "claim-4",
+  "title": "Insurance claim, all correct",
+  "kind": "Claim",
+  "outcome": "approved",
+  "why": "Every rule passed, and every field was read correctly.",
+  "planted": false,
+  "confidence": 0.96,
+  "scanned": false,
+  "pages": 1,
+  "ratio": 1.4143,
+  "fields": [
+   {
+    "name": "insured_name",
+    "label": "Insured person",
+    "value": "Arya Zachariah",
+    "page": 1,
+    "box": [
+     11.2,
+     30.16,
+     45.74,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Matches the name on file",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "policy_number",
+    "label": "Policy number",
+    "value": "••••••••••1803",
+    "page": 1,
+    "box": [
+     11.2,
+     17.21,
+     46.39,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "claim_number",
+    "label": "Claim number",
+    "value": "•••••••••3723",
+    "page": 1,
+    "box": [
+     11.2,
+     14.96,
+     46.58,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "claim_amount",
+    "label": "Amount claimed",
+    "value": "Rs. 37,200",
+    "page": 1,
+    "box": [
+     11.2,
+     23.99,
+     41.82,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "sum_insured",
+    "label": "Sum insured",
+    "value": "Rs. 2,00,000",
+    "page": 1,
+    "box": [
+     11.2,
+     21.73,
+     43.22,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "incident_date",
+    "label": "Date of incident",
+    "value": "07/07/2026",
+    "page": 1,
+    "box": [
+     11.2,
+     43.11,
+     42.0,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "claim_date",
+    "label": "Date of claim",
+    "value": "28/07/2026",
+    "page": 1,
+    "box": [
+     11.2,
+     45.37,
+     42.0,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "nominee_name",
+    "label": "Nominee",
+    "value": "Shivansh Krish",
+    "page": 1,
+    "box": [
+     11.2,
+     36.93,
+     45.83,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No name on file to compare",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "hospital_or_garage",
+    "label": "Hospital or garage",
+    "value": "Name covered",
+    "page": 1,
+    "box": [
+     11.2,
+     47.62,
+     49.0,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "ifsc_code",
+    "label": "IFSC code",
+    "value": "•••••••••••",
+    "page": 1,
+    "box": [
+     11.2,
+     56.06,
+     45.64,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   }
+  ]
+ },
+ {
+  "slug": "identity-1",
+  "title": "Identity form, number fails its checksum",
+  "kind": "Identity",
+  "outcome": "review",
+  "why": "The identity number fails its checksum, so it cannot be a properly formed number.",
+  "planted": true,
+  "confidence": 0.96,
+  "scanned": false,
+  "pages": 1,
+  "ratio": 1.4143,
+  "fields": [
+   {
+    "name": "full_name",
+    "label": "Name",
+    "value": "Bhavika Rajan",
+    "page": 1,
+    "box": [
+     28.0,
+     16.15,
+     29.96,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Matches the name on file",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "date_of_birth",
+    "label": "Date of birth",
+    "value": "••/••/1976",
+    "page": 1,
+    "box": [
+     28.0,
+     18.52,
+     26.89,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "gender",
+    "label": "Gender",
+    "value": "Female",
+    "page": 1,
+    "box": null,
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "aadhaar_number",
+    "label": "Identity number",
+    "value": "•••• •••• 9856",
+    "page": 1,
+    "box": null,
+    "confidence": 0.95,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "address",
+    "label": "Address",
+    "value": "••, Yadav Zila, Mau, Telangana - ••••••",
+    "page": 1,
+    "box": [
+     9.52,
+     38.72,
+     27.82,
+     3.49
+    ],
+    "confidence": 0.85,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   }
+  ]
+ },
+ {
+  "slug": "identity-2",
+  "title": "Tax form, name does not match",
+  "kind": "Identity",
+  "outcome": "review",
+  "why": "The name on the form, Shaurya Virk, does not match the name on file, Nakul Kala.",
+  "planted": true,
+  "confidence": 0.87,
+  "scanned": false,
+  "pages": 1,
+  "ratio": 1.4143,
+  "fields": [
+   {
+    "name": "full_name",
+    "label": "Name",
+    "value": "Shaurya Virk",
+    "page": 1,
+    "box": [
+     11.87,
+     23.75,
+     30.43,
+     1.64
+    ],
+    "confidence": 0.6,
+    "status": "fail",
+    "check": "Not the name on file",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "father_name",
+    "label": "Father’s name",
+    "value": "Veer Dhar",
+    "page": 1,
+    "box": [
+     11.87,
+     26.12,
+     28.09,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No name on file to compare",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "date_of_birth",
+    "label": "Date of birth",
+    "value": "••/••/1989",
+    "page": 1,
+    "box": [
+     11.87,
+     28.5,
+     28.56,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "pan_number",
+    "label": "Tax number",
+    "value": "••••••651T",
+    "page": 1,
+    "box": [
+     11.87,
+     19.19,
+     16.73,
+     2.62
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   }
+  ]
+ },
+ {
+  "slug": "identity-3",
+  "title": "Travel form, name in the wrong order",
+  "kind": "Identity",
+  "outcome": "approved_wrong",
+  "why": "No rule failed, so nobody looked. But the name was stored as “GALA AYUSHMAN”, and it is Ayushman Gala. The name check ignores word order.",
+  "planted": false,
+  "confidence": 0.99,
+  "scanned": false,
+  "pages": 1,
+  "ratio": 1.4143,
+  "fields": [
+   {
+    "name": "full_name",
+    "label": "Name",
+    "value": "GALA AYUSHMAN",
+    "page": 1,
+    "box": [
+     9.52,
+     19.83,
+     39.94,
+     3.9
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Matches the name on file",
+    "correct": false,
+    "should_be": "Ayushman Gala"
+   },
+   {
+    "name": "passport_number",
+    "label": "Travel form number",
+    "value": "••••••26",
+    "page": 1,
+    "box": [
+     9.52,
+     17.57,
+     37.9,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "date_of_birth",
+    "label": "Date of birth",
+    "value": "••/••/1975",
+    "page": 1,
+    "box": [
+     9.52,
+     28.86,
+     38.64,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "date_of_issue",
+    "label": "Date of issue",
+    "value": "25/07/2022",
+    "page": 1,
+    "box": [
+     9.52,
+     35.63,
+     38.64,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "date_of_expiry",
+    "label": "Date of expiry",
+    "value": "22/07/2032",
+    "page": 1,
+    "box": [
+     9.52,
+     37.88,
+     38.64,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Passed",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "place_of_issue",
+    "label": "Place of issue",
+    "value": "Bhatpara",
+    "page": 1,
+    "box": [
+     9.52,
+     33.37,
+     37.52,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   }
+  ]
+ },
+ {
+  "slug": "address-1",
+  "title": "Electricity bill, too old",
+  "kind": "Address proof",
+  "outcome": "review",
+  "why": "The bill was 238 days old. As proof of address it may be at most 62 days old.",
+  "planted": true,
+  "confidence": 0.85,
+  "scanned": false,
+  "pages": 1,
+  "ratio": 1.4143,
+  "fields": [
+   {
+    "name": "full_name",
+    "label": "Name",
+    "value": "Udyati Oak",
+    "page": 1,
+    "box": [
+     9.52,
+     14.84,
+     37.33,
+     1.64
+    ],
+    "confidence": 1.0,
+    "status": "pass",
+    "check": "Matches the name on file",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "address",
+    "label": "Address",
+    "value": "••, Rai Zila, Secunderabad, Gujarat - ••••••",
+    "page": 1,
+    "box": [
+     9.52,
+     27.91,
+     30.51,
+     3.49
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "bill_date",
+    "label": "Bill date",
+    "value": "09/02/2026",
+    "page": 1,
+    "box": [
+     9.52,
+     17.1,
+     36.96,
+     1.64
+    ],
+    "confidence": 0.6,
+    "status": "fail",
+    "check": "Too old",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "service_provider",
+    "label": "Supplier",
+    "value": "Name covered",
+    "page": 1,
+    "box": [
+     27.04,
+     6.4,
+     45.92,
+     1.96
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   },
+   {
+    "name": "consumer_number",
+    "label": "Consumer number",
+    "value": "•••••3666",
+    "page": 1,
+    "box": [
+     9.52,
+     12.58,
+     36.96,
+     1.64
+    ],
+    "confidence": 0.9,
+    "status": "not_applicable",
+    "check": "No rule for this field",
+    "correct": true,
+    "should_be": null
+   }
+  ]
+ }
+]

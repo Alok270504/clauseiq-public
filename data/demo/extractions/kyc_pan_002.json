@@ -1,0 +1,98 @@
+{
+  "doc_id": "kyc_pan_002",
+  "source_path": "data/raw/kyc_pan_002.pdf",
+  "doc_type": "kyc_pan",
+  "doc_type_label": "PAN Card",
+  "classified_by": "rules",
+  "classifier_confidence": 0.9,
+  "fields": [
+    {
+      "name": "full_name",
+      "value": "Janani Kaul",
+      "source_page": 1,
+      "source_span": "Name : Janani Kaul",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9464516129032258,
+      "validation_status": "pass",
+      "validation_message": "name matches reference exactly",
+      "confidence": 0.992,
+      "required": true,
+      "kind": "name",
+      "entity_id": "name:b1da85e83a028ecc"
+    },
+    {
+      "name": "father_name",
+      "value": "Hardik Saini",
+      "source_page": 1,
+      "source_span": "Father's Name : Hardik Saini",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9464516129032258,
+      "validation_status": "not_applicable",
+      "validation_message": "no reference name to cross-check against",
+      "confidence": 0.892,
+      "required": false,
+      "kind": "name",
+      "entity_id": "name:24c30c208ddd33ef"
+    },
+    {
+      "name": "date_of_birth",
+      "value": "06/01/1982",
+      "source_page": 1,
+      "source_span": "Date of Birth : 06/01/1982",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9464516129032258,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 0.992,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "pan_number",
+      "value": "XXXXXX803U",
+      "source_page": 1,
+      "source_span": "XXXXXX803U",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9464516129032258,
+      "validation_status": "pass",
+      "validation_message": "valid PAN, holder type Individual",
+      "confidence": 0.992,
+      "required": true,
+      "kind": "pan",
+      "entity_id": null
+    }
+  ],
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 386,
+      "used_ocr": true,
+      "ocr_confidence": 0.9464516129032258,
+      "image_path": "data/pages/kyc_pan_002/page_001.jpg",
+      "script": "Latin",
+      "language": "en",
+      "ocr_engine": "tesseract"
+    }
+  ],
+  "document_confidence": 0.9777,
+  "requires_review": false,
+  "review_reasons": [],
+  "aadhaar_checksum_valid": null,
+  "mode": "ollama",
+  "model": "gemma3:4b",
+  "prompt_version": "extract_v1@1",
+  "git_sha": "dfe76cd",
+  "latency_s": 1.271,
+  "model_latency_s": 54.199,
+  "prompt_tokens": 746,
+  "completion_tokens": 254,
+  "cache_hit": true,
+  "errors": [],
+  "_label": {
+    "doc_type": "kyc_pan",
+    "is_scanned": true,
+    "defects": [],
+    "customer_id": "CUST0002"
+  }
+}

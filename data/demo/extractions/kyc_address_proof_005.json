@@ -1,0 +1,112 @@
+{
+  "doc_id": "kyc_address_proof_005",
+  "source_path": "data/raw/kyc_address_proof_005.pdf",
+  "doc_type": "kyc_address_proof",
+  "doc_type_label": "Address Proof (Utility Bill)",
+  "classified_by": "rules",
+  "classifier_confidence": 0.99,
+  "fields": [
+    {
+      "name": "full_name",
+      "value": "Finn Prabhakar",
+      "source_page": 1,
+      "source_span": "Consumer Name : Finn Prabhakar",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9408536585365853,
+      "validation_status": "pass",
+      "validation_message": "name matches reference exactly",
+      "confidence": 0.9911,
+      "required": true,
+      "kind": "name",
+      "entity_id": "name:84e776fb3e71a62b"
+    },
+    {
+      "name": "address",
+      "value": "190B, Sami, Ludhiana, Tamil Nadu - 344054",
+      "source_page": 1,
+      "source_span": "Service Address 190B, Sami, Ludhiana, Tamil Nadu - 344054",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9408536585365853,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'address'",
+      "confidence": 0.8911,
+      "required": true,
+      "kind": "address",
+      "entity_id": "address:5c3a5cc82d55e226"
+    },
+    {
+      "name": "bill_date",
+      "value": "31/08/2026",
+      "source_page": 1,
+      "source_span": "Bill Date : 31/08/2026",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9408536585365853,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 0.9911,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "service_provider",
+      "value": "Tamil Nadu Generation and Distribution Corporation",
+      "source_page": 1,
+      "source_span": "Tamil Nadu Generation and Distribution Corporation",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9408536585365853,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'text'",
+      "confidence": 0.8911,
+      "required": false,
+      "kind": "text",
+      "entity_id": null
+    },
+    {
+      "name": "consumer_number",
+      "value": "XXXXX4941",
+      "source_page": 1,
+      "source_span": "Consumer Number : XXXXX4941",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9408536585365853,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'account'",
+      "confidence": 0.8911,
+      "required": false,
+      "kind": "account",
+      "entity_id": null
+    }
+  ],
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 516,
+      "used_ocr": true,
+      "ocr_confidence": 0.9408536585365853,
+      "image_path": "data/pages/kyc_address_proof_005/page_001.jpg",
+      "script": "Latin",
+      "language": "en",
+      "ocr_engine": "tesseract"
+    }
+  ],
+  "document_confidence": 0.9411,
+  "requires_review": false,
+  "review_reasons": [],
+  "aadhaar_checksum_valid": null,
+  "mode": "ollama",
+  "model": "gemma3:4b",
+  "prompt_version": "extract_v1@1",
+  "git_sha": "dfe76cd",
+  "latency_s": 1.205,
+  "model_latency_s": 61.645,
+  "prompt_tokens": 793,
+  "completion_tokens": 342,
+  "cache_hit": true,
+  "errors": [],
+  "_label": {
+    "doc_type": "kyc_address_proof",
+    "is_scanned": true,
+    "defects": [],
+    "customer_id": "CUST0006"
+  }
+}

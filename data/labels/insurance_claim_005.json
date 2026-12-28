@@ -1,0 +1,23 @@
+{
+  "doc_id": "insurance_claim_005",
+  "doc_type": "insurance_claim",
+  "source_file": "insurance_claim_005.pdf",
+  "customer_id": "CUST0009",
+  "reference_name": "Tanish Rastogi",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Tanish Rastogi",
+    "policy_number": "POL/69/7358385",
+    "claim_number": "CLM2026452737",
+    "claim_amount": "Rs. 1,83,500",
+    "sum_insured": "Rs. 3,00,000",
+    "incident_date": "01/09/2026",
+    "claim_date": "11/09/2026",
+    "nominee_name": "Pallavi Malhotra",
+    "hospital_or_garage": "Kumar Motors Service Centre",
+    "ifsc_code": "BARB0NQ65QD"
+  },
+  "signals": {}
+}

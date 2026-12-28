@@ -1,0 +1,45 @@
+{
+  "model": "gemma3:4b",
+  "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "ollama_version": "0.40.25",
+  "documents": [
+    {
+      "doc_id": "kyc_passport_004",
+      "identical": true,
+      "values_that_differ": [],
+      "seconds": 71.8,
+      "seconds_originally": 50.8
+    },
+    {
+      "doc_id": "loan_agreement_009",
+      "identical": false,
+      "values_that_differ": [
+        {
+          "field": "principal_amount",
+          "original": "25,00,000",
+          "now": "Rs. 25,00,000"
+        },
+        {
+          "field": "emi_amount",
+          "original": "64,565",
+          "now": "Rs. 64,565"
+        }
+      ],
+      "seconds": 109.3,
+      "seconds_originally": 100.5
+    },
+    {
+      "doc_id": "insurance_claim_001",
+      "identical": true,
+      "values_that_differ": [],
+      "seconds": 93.5,
+      "seconds_originally": 179.2
+    }
+  ],
+  "notes": [
+    "- **The two values that differ are the same amounts** with \"Rs.\" in front. They score as right either way.",
+    "- **The digest could not be compared with the original run**, which did not record one. Today's is `68ceab7e468a`.",
+    "- **An older copy looks like the same model.** Ollama had kept its record of a copy downloaded on 11 October 2026, digest `c30276f7dffe`. The prompt template and the settings are the same files. Of the 444 parts of the language model, 438 have the same size and precision, and 99.95% of their bytes match. The other 6 differ in size or precision. At most 19 of the 70 original answers came from that copy, because the other 51 were made before it was downloaded.",
+    "- **None of this affects old against new**, because both versions used the same answers."
+  ]
+}

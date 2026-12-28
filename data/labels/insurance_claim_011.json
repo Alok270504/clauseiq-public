@@ -1,0 +1,23 @@
+{
+  "doc_id": "insurance_claim_011",
+  "doc_type": "insurance_claim",
+  "source_file": "insurance_claim_011.pdf",
+  "customer_id": "CUST0015",
+  "reference_name": "Upkaar Dara",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Upkaar Dara",
+    "policy_number": "POL/19/1899411",
+    "claim_number": "CLM2026259097",
+    "claim_amount": "Rs. 3,41,100",
+    "sum_insured": "Rs. 5,00,000",
+    "incident_date": "24/05/2026",
+    "claim_date": "29/05/2026",
+    "nominee_name": "Kala Divan",
+    "hospital_or_garage": "Sunrise Multispeciality Hospital",
+    "ifsc_code": "KKBK08BZBF1"
+  },
+  "signals": {}
+}

@@ -1,0 +1,23 @@
+{
+  "doc_id": "insurance_claim_014",
+  "doc_type": "insurance_claim",
+  "source_file": "insurance_claim_014.pdf",
+  "customer_id": "CUST0018",
+  "reference_name": "Tripti Sibal",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Tripti Sibal",
+    "policy_number": "POL/19/3626181",
+    "claim_number": "CLM2026102805",
+    "claim_amount": "Rs. 74,800",
+    "sum_insured": "Rs. 3,00,000",
+    "incident_date": "03/09/2026",
+    "claim_date": "10/09/2026",
+    "nominee_name": "Joshua Barman",
+    "hospital_or_garage": "Shree Auto Works",
+    "ifsc_code": "BARB0452BFS"
+  },
+  "signals": {}
+}

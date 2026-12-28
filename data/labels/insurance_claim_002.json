@@ -1,0 +1,23 @@
+{
+  "doc_id": "insurance_claim_002",
+  "doc_type": "insurance_claim",
+  "source_file": "insurance_claim_002.pdf",
+  "customer_id": "CUST0006",
+  "reference_name": "Finn Prabhakar",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Finn Prabhakar",
+    "policy_number": "POL/35/2275009",
+    "claim_number": "CLM2026720859",
+    "claim_amount": "Rs. 74,600",
+    "sum_insured": "Rs. 5,00,000",
+    "incident_date": "17/09/2026",
+    "claim_date": "28/09/2026",
+    "nominee_name": "Samar Lalla",
+    "hospital_or_garage": "Nirmal Nursing Home",
+    "ifsc_code": "BARB0GDZVGP"
+  },
+  "signals": {}
+}

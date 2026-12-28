@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"FREDERICK EKAPAD ARYA\",\n    \"source_page\": 1,\n    \"source_span\": \"> 11/10/1961\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"11/10/1961\",\n    \"source_page\": 1,\n    \"source_span\": \"> 11/10/1961\",\n    \"confidence\": 1.0\n  },\n  \"gender\": {\n    \"value\": \"Male\",\n    \"source_page\": 1,\n    \"source_span\": \"Male XXXX XXXX 3458\",\n    \"confidence\": 1.0\n  },\n  \"aadhaar_number\": {\n    \"value\": \"XXXX XXXX 3458\",\n    \"source_page\": 1,\n    \"source_span\": \"Aam Aadmi ka Adhikar\",\n    \"confidence\": 0.9\n  },\n  \"address\": {\n    \"value\": \"190C, Ahuja Chowk, Delhi, Karnataka - 795091\",\n    \"source_page\": 1,\n    \"source_span\": \"190C, Ahuja Chowk, Delhi, Karnataka - 795091\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "FREDERICK EKAPAD ARYA",
+      "source_page": 1,
+      "source_span": "> 11/10/1961",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "11/10/1961",
+      "source_page": 1,
+      "source_span": "> 11/10/1961",
+      "confidence": 1.0
+    },
+    "gender": {
+      "value": "Male",
+      "source_page": 1,
+      "source_span": "Male XXXX XXXX 3458",
+      "confidence": 1.0
+    },
+    "aadhaar_number": {
+      "value": "XXXX XXXX 3458",
+      "source_page": 1,
+      "source_span": "Aam Aadmi ka Adhikar",
+      "confidence": 0.9
+    },
+    "address": {
+      "value": "190C, Ahuja Chowk, Delhi, Karnataka - 795091",
+      "source_page": 1,
+      "source_span": "190C, Ahuja Chowk, Delhi, Karnataka - 795091",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 750,
+  "completion_tokens": 341,
+  "latency_s": 41.872840415999235,
+  "_cached_at": "2026-12-25T20:17:01"
+}

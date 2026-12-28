@@ -1,0 +1,130 @@
+{
+  "doc_id": "kyc_passport_003",
+  "source_path": "data/raw/kyc_passport_003.pdf",
+  "doc_type": "kyc_passport",
+  "doc_type_label": "Passport",
+  "classified_by": "rules",
+  "classifier_confidence": 0.99,
+  "fields": [
+    {
+      "name": "full_name",
+      "value": "ARYA ZACHARIAH",
+      "source_page": 1,
+      "source_span": "Surname : ZACHARIAH\nGiven Name(s) : ARYA",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": "name matches reference exactly",
+      "confidence": 1.0,
+      "required": true,
+      "kind": "name",
+      "entity_id": "name:7cef50b38d997b4b"
+    },
+    {
+      "name": "passport_number",
+      "value": "XXXXXX41",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX41",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 1.0,
+      "required": true,
+      "kind": "passport",
+      "entity_id": null
+    },
+    {
+      "name": "date_of_birth",
+      "value": "21/11/1997",
+      "source_page": 1,
+      "source_span": "Date of Birth : 21/11/1997",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 1.0,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "date_of_issue",
+      "value": "17/05/2014",
+      "source_page": 1,
+      "source_span": "Date of Issue : 17/05/2014",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 1.0,
+      "required": false,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "date_of_expiry",
+      "value": "14/05/2024",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 14/05/2024",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "fail",
+      "validation_message": "date 2024-05-14 is in the past (expired)",
+      "confidence": 0.6,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "place_of_issue",
+      "value": "Kakinada",
+      "source_page": 1,
+      "source_span": "Place of Issue : Kakinada",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'text'",
+      "confidence": 0.9,
+      "required": false,
+      "kind": "text",
+      "entity_id": null
+    }
+  ],
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 479,
+      "used_ocr": false,
+      "ocr_confidence": null,
+      "image_path": "data/pages/kyc_passport_003/page_001.jpg",
+      "script": "Latin",
+      "language": "en",
+      "ocr_engine": null
+    }
+  ],
+  "document_confidence": 0.91,
+  "requires_review": true,
+  "review_reasons": [
+    "date_of_expiry: date 2024-05-14 is in the past (expired)"
+  ],
+  "aadhaar_checksum_valid": null,
+  "mode": "ollama",
+  "model": "gemma3:4b",
+  "prompt_version": "extract_v1@1",
+  "git_sha": "dfe76cd",
+  "latency_s": 0.05,
+  "model_latency_s": 52.972,
+  "prompt_tokens": 820,
+  "completion_tokens": 416,
+  "cache_hit": true,
+  "errors": [],
+  "_label": {
+    "doc_type": "kyc_passport",
+    "is_scanned": false,
+    "defects": [
+      "expired_document"
+    ],
+    "customer_id": "CUST0020"
+  }
+}

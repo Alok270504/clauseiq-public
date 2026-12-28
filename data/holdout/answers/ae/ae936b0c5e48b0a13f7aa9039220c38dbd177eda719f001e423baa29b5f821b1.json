@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"AMARA CHANA\",\n    \"source_page\": 1,\n    \"source_span\": \"Surname : CHANA\\nGiven Name(s) : AMARA\",\n    \"confidence\": 1.0\n  },\n  \"passport_number\": {\n    \"value\": \"XXXXXX49\",\n    \"source_page\": 1,\n    \"source_span\": \"Passport No. : XXXXXX49\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"27/09/2002\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 27/09/2002\",\n    \"confidence\": 1.0\n  },\n  \"date_of_issue\": {\n    \"value\": \"25/06/2023\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Issue : 25/06/2023\",\n    \"confidence\": 1.0\n  },\n  \"date_of_expiry\": {\n    \"value\": \"22/06/2033\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Expiry : 22/06/2033\",\n    \"confidence\": 1.0\n  },\n  \"place_of_issue\": {\n    \"value\": \"Jodhpur\",\n    \"source_page\": 1,\n    \"source_span\": \"Place of Issue : Jodhpur\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "AMARA CHANA",
+      "source_page": 1,
+      "source_span": "Surname : CHANA\nGiven Name(s) : AMARA",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX49",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX49",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "27/09/2002",
+      "source_page": 1,
+      "source_span": "Date of Birth : 27/09/2002",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "25/06/2023",
+      "source_page": 1,
+      "source_span": "Date of Issue : 25/06/2023",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "22/06/2033",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 22/06/2033",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": "Jodhpur",
+      "source_page": 1,
+      "source_span": "Place of Issue : Jodhpur",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 816,
+  "completion_tokens": 410,
+  "latency_s": 60.774341208001715,
+  "_cached_at": "2026-12-25T20:33:09"
+}

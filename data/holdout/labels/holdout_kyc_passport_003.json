@@ -1,0 +1,25 @@
+{
+  "doc_id": "holdout_kyc_passport_003",
+  "doc_type": "kyc_passport",
+  "source_file": "holdout_kyc_passport_003.pdf",
+  "customer_id": "CUST0015",
+  "reference_name": "Veer Gupta",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Veer Gupta",
+    "passport_number": "XXXXXX15",
+    "date_of_birth": "24/07/1989",
+    "date_of_issue": "27/05/2021",
+    "date_of_expiry": "25/05/2031",
+    "place_of_issue": "Vellore"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "capitals",
+    "passport_layout": "Surname, then Given Name(s)",
+    "empty_fields": {}
+  }
+}

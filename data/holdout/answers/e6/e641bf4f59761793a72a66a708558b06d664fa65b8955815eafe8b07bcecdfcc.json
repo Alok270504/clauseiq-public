@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Yuvraj Rachit Shroff\",\n    \"source_page\": 1,\n    \"source_span\": \"Consumer Name : Yuvraj Rachit Shroff\",\n    \"confidence\": 1.0\n  },\n  \"address\": {\n    \"value\": \"14A, Chaudhuri Marg, Asansol, Telangana - 319351\",\n    \"source_page\": 1,\n    \"source_span\": \"Service Address\\n14A, Chaudhuri Marg, Asansol, Telangana - 319351\",\n    \"confidence\": 1.0\n  },\n  \"bill_date\": {\n    \"value\": \"13/08/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Bill Date : 13/08/2026\",\n    \"confidence\": 1.0\n  },\n  \"service_provider\": {\n    \"value\": \"Tamil Nadu Generation and Distribution Corporation\",\n    \"source_page\": 1,\n    \"source_span\": \"Tamil Nadu Generation and Distribution Corporation\",\n    \"confidence\": 0.9\n  },\n  \"consumer_number\": {\n    \"value\": \"XXXXX9668\",\n    \"source_page\": 1,\n    \"source_span\": \"Consumer Number : XXXXX9668\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Yuvraj Rachit Shroff",
+      "source_page": 1,
+      "source_span": "Consumer Name : Yuvraj Rachit Shroff",
+      "confidence": 1.0
+    },
+    "address": {
+      "value": "14A, Chaudhuri Marg, Asansol, Telangana - 319351",
+      "source_page": 1,
+      "source_span": "Service Address\n14A, Chaudhuri Marg, Asansol, Telangana - 319351",
+      "confidence": 1.0
+    },
+    "bill_date": {
+      "value": "13/08/2026",
+      "source_page": 1,
+      "source_span": "Bill Date : 13/08/2026",
+      "confidence": 1.0
+    },
+    "service_provider": {
+      "value": "Tamil Nadu Generation and Distribution Corporation",
+      "source_page": 1,
+      "source_span": "Tamil Nadu Generation and Distribution Corporation",
+      "confidence": 0.9
+    },
+    "consumer_number": {
+      "value": "XXXXX9668",
+      "source_page": 1,
+      "source_span": "Consumer Number : XXXXX9668",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 807,
+  "completion_tokens": 351,
+  "latency_s": 45.579804792003415,
+  "_cached_at": "2026-12-25T20:19:43"
+}

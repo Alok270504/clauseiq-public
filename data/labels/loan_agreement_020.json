@@ -1,0 +1,25 @@
+{
+  "doc_id": "loan_agreement_020",
+  "doc_type": "loan_agreement",
+  "source_file": "loan_agreement_020.pdf",
+  "customer_id": "CUST0004",
+  "reference_name": "Libni Bassi",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [
+    "invalid_ifsc"
+  ],
+  "fields": {
+    "borrower_name": "Libni Bassi",
+    "co_applicant_name": "Baghyawati Kade",
+    "loan_account_number": "XXXXXXX4303",
+    "principal_amount": "Rs. 2,50,000",
+    "annual_interest_rate": "13.09% per annum",
+    "tenure_months": "24 months",
+    "emi_amount": "Rs. 11,896",
+    "sanction_date": "02/10/2025",
+    "bank_name": "Punjab National Bank",
+    "ifsc_code": "PUNB3ECBPMB"
+  },
+  "signals": {}
+}

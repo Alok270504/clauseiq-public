@@ -1,0 +1,513 @@
+{
+  "seed": 20261225,
+  "as_of_date": "2026-10-05",
+  "total_documents": 70,
+  "total_pages": 90,
+  "by_doc_type": {
+    "kyc_pan": 6,
+    "kyc_aadhaar": 6,
+    "kyc_passport": 14,
+    "kyc_address_proof": 4,
+    "loan_agreement": 20,
+    "insurance_claim": 20
+  },
+  "scanned_documents": 18,
+  "defective_documents": 21,
+  "defects_by_type": {
+    "emi_mismatch": 3,
+    "expired_document": 3,
+    "future_dated": 2,
+    "invalid_aadhaar_checksum": 3,
+    "invalid_ifsc": 3,
+    "invalid_pan": 3,
+    "missing_required_field": 2,
+    "name_mismatch": 2
+  },
+  "empty_fields_by_wording": {
+    "Nil": 4,
+    "Not declared, Not applicable and similar": 5,
+    "blank": 4,
+    "a dash": 4,
+    "N/A": 5,
+    "None": 4,
+    "wording the rule does not cover": 6
+  },
+  "passports_by_layout": {
+    "Surname, then Given Name(s)": 8,
+    "SURNAME, GIVEN on one line": 3,
+    "Last Name, then First Name": 2,
+    "Given Names, then Surname": 1
+  },
+  "names_by_shape": {
+    "two words": 28,
+    "apostrophe or hyphen": 6,
+    "single name": 6,
+    "three words": 14,
+    "two-word surname": 8,
+    "initials": 8
+  },
+  "documents": [
+    {
+      "doc_id": "holdout_kyc_pan_001",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": [
+        "invalid_pan"
+      ]
+    },
+    {
+      "doc_id": "holdout_kyc_pan_002",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_pan_003",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_pan_004",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "invalid_pan"
+      ]
+    },
+    {
+      "doc_id": "holdout_kyc_pan_005",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_pan_006",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": [
+        "invalid_pan"
+      ]
+    },
+    {
+      "doc_id": "holdout_kyc_aadhaar_001",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_aadhaar_002",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "invalid_aadhaar_checksum"
+      ]
+    },
+    {
+      "doc_id": "holdout_kyc_aadhaar_003",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_aadhaar_004",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "invalid_aadhaar_checksum"
+      ]
+    },
+    {
+      "doc_id": "holdout_kyc_aadhaar_005",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": [
+        "invalid_aadhaar_checksum"
+      ]
+    },
+    {
+      "doc_id": "holdout_kyc_aadhaar_006",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_passport_001",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "expired_document"
+      ]
+    },
+    {
+      "doc_id": "holdout_kyc_passport_002",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_passport_003",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_passport_004",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_passport_005",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_passport_006",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_passport_007",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_passport_008",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_passport_009",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_passport_010",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_passport_011",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_passport_012",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_passport_013",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "expired_document"
+      ]
+    },
+    {
+      "doc_id": "holdout_kyc_passport_014",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "missing_required_field"
+      ]
+    },
+    {
+      "doc_id": "holdout_kyc_address_proof_001",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_address_proof_002",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_address_proof_003",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_kyc_address_proof_004",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "expired_document"
+      ]
+    },
+    {
+      "doc_id": "holdout_loan_agreement_001",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_loan_agreement_002",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_loan_agreement_003",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_loan_agreement_004",
+      "is_scanned": true,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_loan_agreement_005",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_loan_agreement_006",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_loan_agreement_007",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": [
+        "invalid_ifsc"
+      ]
+    },
+    {
+      "doc_id": "holdout_loan_agreement_008",
+      "is_scanned": true,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_loan_agreement_009",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": [
+        "invalid_ifsc"
+      ]
+    },
+    {
+      "doc_id": "holdout_loan_agreement_010",
+      "is_scanned": true,
+      "n_pages": 2,
+      "defects": [
+        "name_mismatch"
+      ]
+    },
+    {
+      "doc_id": "holdout_loan_agreement_011",
+      "is_scanned": true,
+      "n_pages": 2,
+      "defects": [
+        "emi_mismatch"
+      ]
+    },
+    {
+      "doc_id": "holdout_loan_agreement_012",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_loan_agreement_013",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": [
+        "invalid_ifsc"
+      ]
+    },
+    {
+      "doc_id": "holdout_loan_agreement_014",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": [
+        "future_dated"
+      ]
+    },
+    {
+      "doc_id": "holdout_loan_agreement_015",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_loan_agreement_016",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_loan_agreement_017",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": [
+        "emi_mismatch"
+      ]
+    },
+    {
+      "doc_id": "holdout_loan_agreement_018",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": [
+        "emi_mismatch"
+      ]
+    },
+    {
+      "doc_id": "holdout_loan_agreement_019",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_loan_agreement_020",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_001",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_002",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_003",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_004",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "future_dated"
+      ]
+    },
+    {
+      "doc_id": "holdout_insurance_claim_005",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_006",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_007",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_008",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_009",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_010",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_011",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_012",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_013",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_014",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "name_mismatch"
+      ]
+    },
+    {
+      "doc_id": "holdout_insurance_claim_015",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_016",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_017",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_018",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_019",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "holdout_insurance_claim_020",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": [
+        "missing_required_field"
+      ]
+    }
+  ]
+}

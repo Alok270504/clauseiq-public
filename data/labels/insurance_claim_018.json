@@ -1,0 +1,23 @@
+{
+  "doc_id": "insurance_claim_018",
+  "doc_type": "insurance_claim",
+  "source_file": "insurance_claim_018.pdf",
+  "customer_id": "CUST0022",
+  "reference_name": "Neelima Kalla",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Neelima Kalla",
+    "policy_number": "POL/96/5521644",
+    "claim_number": "CLM2026704238",
+    "claim_amount": "Rs. 45,300",
+    "sum_insured": "Rs. 2,00,000",
+    "incident_date": "29/04/2026",
+    "claim_date": "19/05/2026",
+    "nominee_name": null,
+    "hospital_or_garage": "Sunrise Multispeciality Hospital",
+    "ifsc_code": "CNRB015F4W0"
+  },
+  "signals": {}
+}

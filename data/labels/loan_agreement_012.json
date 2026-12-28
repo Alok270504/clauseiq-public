@@ -1,0 +1,25 @@
+{
+  "doc_id": "loan_agreement_012",
+  "doc_type": "loan_agreement",
+  "source_file": "loan_agreement_012.pdf",
+  "customer_id": "CUST0019",
+  "reference_name": "Ikshita Yadav",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [
+    "name_mismatch"
+  ],
+  "fields": {
+    "borrower_name": "Krisha Pingle",
+    "co_applicant_name": null,
+    "loan_account_number": "XXXXXXX2710",
+    "principal_amount": "Rs. 18,00,000",
+    "annual_interest_rate": "13.84% per annum",
+    "tenure_months": "240 months",
+    "emi_amount": "Rs. 22,175",
+    "sanction_date": "03/01/2026",
+    "bank_name": "Bank of Baroda",
+    "ifsc_code": "BARB0SOXLTA"
+  },
+  "signals": {}
+}

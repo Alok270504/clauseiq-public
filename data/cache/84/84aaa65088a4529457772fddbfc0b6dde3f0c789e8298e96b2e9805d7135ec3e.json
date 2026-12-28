@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"NEELIMA KALLA\",\n    \"source_page\": 1,\n    \"source_span\": \"Surname : KALLA\\nGiven Name(s) : NEELIMA\",\n    \"confidence\": 1.0\n  },\n  \"passport_number\": {\n    \"value\": \"XXXXXX82\",\n    \"source_page\": 1,\n    \"source_span\": \"Passport No. : XXXXXX82\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"04/04/2004\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 04/04/2004\",\n    \"confidence\": 1.0\n  },\n  \"date_of_issue\": {\n    \"value\": \"04/03/2025\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Issue : 04/03/2025\",\n    \"confidence\": 1.0\n  },\n  \"date_of_expiry\": {\n    \"value\": \"02/03/2035\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Expiry : 02/03/2035\",\n    \"confidence\": 1.0\n  },\n  \"place_of_issue\": {\n    \"value\": \"Howrah\",\n    \"source_page\": 1,\n    \"source_span\": \"Place of Issue : Howrah\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "NEELIMA KALLA",
+      "source_page": 1,
+      "source_span": "Surname : KALLA\nGiven Name(s) : NEELIMA",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX82",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX82",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "04/04/2004",
+      "source_page": 1,
+      "source_span": "Date of Birth : 04/04/2004",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "04/03/2025",
+      "source_page": 1,
+      "source_span": "Date of Issue : 04/03/2025",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "02/03/2035",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 02/03/2035",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": "Howrah",
+      "source_page": 1,
+      "source_span": "Place of Issue : Howrah",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 818,
+  "completion_tokens": 414,
+  "latency_s": 50.88782337500015,
+  "_cached_at": "2026-10-05T22:17:23"
+}

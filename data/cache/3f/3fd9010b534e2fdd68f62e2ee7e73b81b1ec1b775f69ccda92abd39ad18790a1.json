@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Bhanumati Karnik\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : Bhanumati Karnik\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"29/12/1960\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 29/12/1960\",\n    \"confidence\": 1.0\n  },\n  \"gender\": {\n    \"value\": \"Female\",\n    \"source_page\": 1,\n    \"source_span\": \"PHOTO Gender : Female\",\n    \"confidence\": 1.0\n  },\n  \"aadhaar_number\": {\n    \"value\": \"XXXX XXXX 8241\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXX XXXX 8241\",\n    \"confidence\": 0.9\n  },\n  \"address\": {\n    \"value\": \"193C, Khanna Circle, Shivpuri, Delhi - 195885\",\n    \"source_page\": 1,\n    \"source_span\": \"Address\\n193C, Khanna Circle, Shivpuri, Delhi - 195885\",\n    \"confidence\": 0.9\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Bhanumati Karnik",
+      "source_page": 1,
+      "source_span": "Name : Bhanumati Karnik",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "29/12/1960",
+      "source_page": 1,
+      "source_span": "Date of Birth : 29/12/1960",
+      "confidence": 1.0
+    },
+    "gender": {
+      "value": "Female",
+      "source_page": 1,
+      "source_span": "PHOTO Gender : Female",
+      "confidence": 1.0
+    },
+    "aadhaar_number": {
+      "value": "XXXX XXXX 8241",
+      "source_page": 1,
+      "source_span": "XXXX XXXX 8241",
+      "confidence": 0.9
+    },
+    "address": {
+      "value": "193C, Khanna Circle, Shivpuri, Delhi - 195885",
+      "source_page": 1,
+      "source_span": "Address\n193C, Khanna Circle, Shivpuri, Delhi - 195885",
+      "confidence": 0.9
+    }
+  },
+  "prompt_tokens": 757,
+  "completion_tokens": 335,
+  "latency_s": 52.61500254200291,
+  "_cached_at": "2026-10-05T21:59:04"
+}

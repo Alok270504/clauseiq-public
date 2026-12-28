@@ -1,0 +1,23 @@
+{
+  "doc_id": "holdout_kyc_pan_002",
+  "doc_type": "kyc_pan",
+  "source_file": "holdout_kyc_pan_002.pdf",
+  "customer_id": "CUST0002",
+  "reference_name": "Jean-Paul Mathew",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "JEAN-PAUL MATHEW",
+    "father_name": "Harrison Maharaj",
+    "date_of_birth": "23/05/1969",
+    "pan_number": "XXXXXX659R"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "apostrophe or hyphen",
+    "name_style": "capitals",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

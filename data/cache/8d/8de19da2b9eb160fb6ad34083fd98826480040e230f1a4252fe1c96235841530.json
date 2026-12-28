@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"insured_name\": {\n    \"value\": \"Ayushman Gala\",\n    \"source_page\": 1,\n    \"source_span\": \"Name of Insured : Ayushman Gala\",\n    \"confidence\": 1.0\n  },\n  \"policy_number\": {\n    \"value\": \"POL/65/6407658\",\n    \"source_page\": 1,\n    \"source_span\": \"Policy Number : POL/65/6407658\",\n    \"confidence\": 1.0\n  },\n  \"claim_number\": {\n    \"value\": \"CLM2026733039\",\n    \"source_page\": 1,\n    \"source_span\": \"Claim Number : CLM2026733039\",\n    \"confidence\": 1.0\n  },\n  \"claim_amount\": {\n    \"value\": \"4,25,600\",\n    \"source_page\": 1,\n    \"source_span\": \"Amount Claimed : Rs. 4,25,600\",\n    \"confidence\": 1.0\n  },\n  \"sum_insured\": {\n    \"value\": \"10,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sum Insured : Rs. 10,00,000\",\n    \"confidence\": 1.0\n  },\n  \"incident_date\": {\n    \"value\": \"03/06/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Incident : 03/06/2026\",\n    \"confidence\": 1.0\n  },\n  \"claim_date\": {\n    \"value\": \"07/06/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Claim Intimation : 07/06/2026\",\n    \"confidence\": 1.0\n  },\n  \"nominee_name\": {\n    \"value\": \"Irya Ray\",\n    \"source_page\": 1,\n    \"source_span\": \"Nominee : Irya Ray\",\n    \"confidence\": 1.0\n  },\n  \"hospital_or_garage\": {\n    \"value\": \"Prime Car Care\",\n    \"source_page\": 1,\n    \"source_span\": \"Repairing Garage : Prime Car Care\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"ICIC08OJRJE\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : ICIC08OJRJE\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "insured_name": {
+      "value": "Ayushman Gala",
+      "source_page": 1,
+      "source_span": "Name of Insured : Ayushman Gala",
+      "confidence": 1.0
+    },
+    "policy_number": {
+      "value": "POL/65/6407658",
+      "source_page": 1,
+      "source_span": "Policy Number : POL/65/6407658",
+      "confidence": 1.0
+    },
+    "claim_number": {
+      "value": "CLM2026733039",
+      "source_page": 1,
+      "source_span": "Claim Number : CLM2026733039",
+      "confidence": 1.0
+    },
+    "claim_amount": {
+      "value": "4,25,600",
+      "source_page": 1,
+      "source_span": "Amount Claimed : Rs. 4,25,600",
+      "confidence": 1.0
+    },
+    "sum_insured": {
+      "value": "10,00,000",
+      "source_page": 1,
+      "source_span": "Sum Insured : Rs. 10,00,000",
+      "confidence": 1.0
+    },
+    "incident_date": {
+      "value": "03/06/2026",
+      "source_page": 1,
+      "source_span": "Date of Incident : 03/06/2026",
+      "confidence": 1.0
+    },
+    "claim_date": {
+      "value": "07/06/2026",
+      "source_page": 1,
+      "source_span": "Date of Claim Intimation : 07/06/2026",
+      "confidence": 1.0
+    },
+    "nominee_name": {
+      "value": "Irya Ray",
+      "source_page": 1,
+      "source_span": "Nominee : Irya Ray",
+      "confidence": 1.0
+    },
+    "hospital_or_garage": {
+      "value": "Prime Car Care",
+      "source_page": 1,
+      "source_span": "Repairing Garage : Prime Car Care",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "ICIC08OJRJE",
+      "source_page": 1,
+      "source_span": "IFSC Code : ICIC08OJRJE",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1052,
+  "completion_tokens": 669,
+  "latency_s": 117.27428249999866,
+  "_cached_at": "2026-10-05T21:46:12"
+}

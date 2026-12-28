@@ -1,0 +1,27 @@
+{
+  "doc_id": "holdout_kyc_passport_013",
+  "doc_type": "kyc_passport",
+  "source_file": "holdout_kyc_passport_013.pdf",
+  "customer_id": "CUST0025",
+  "reference_name": "Shivani Chahal",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "expired_document"
+  ],
+  "fields": {
+    "full_name": "Shivani Chahal",
+    "passport_number": "XXXXXX91",
+    "date_of_birth": "08/08/1981",
+    "date_of_issue": "21/06/2015",
+    "date_of_expiry": "18/06/2025",
+    "place_of_issue": "Patna"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "capitals",
+    "passport_layout": "Surname, then Given Name(s)",
+    "empty_fields": {}
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Shaurya Virk\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : Shaurya Virk\",\n    \"confidence\": 1.0\n  },\n  \"father_name\": {\n    \"value\": \"Veer Dhar\",\n    \"source_page\": 1,\n    \"source_span\": \"Father's Name : Veer Dhar\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"22/03/1989\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 22/03/1989\",\n    \"confidence\": 1.0\n  },\n  \"pan_number\": {\n    \"value\": \"XXXXXX651T\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXXXX651T\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Shaurya Virk",
+      "source_page": 1,
+      "source_span": "Name : Shaurya Virk",
+      "confidence": 1.0
+    },
+    "father_name": {
+      "value": "Veer Dhar",
+      "source_page": 1,
+      "source_span": "Father's Name : Veer Dhar",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "22/03/1989",
+      "source_page": 1,
+      "source_span": "Date of Birth : 22/03/1989",
+      "confidence": 1.0
+    },
+    "pan_number": {
+      "value": "XXXXXX651T",
+      "source_page": 1,
+      "source_span": "XXXXXX651T",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 753,
+  "completion_tokens": 251,
+  "latency_s": 79.63789562500097,
+  "_cached_at": "2026-10-05T22:12:21"
+}

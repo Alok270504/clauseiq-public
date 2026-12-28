@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"VEER GUPTA\",\n    \"source_page\": 1,\n    \"source_span\": \"Surname : GUPTA\",\n    \"confidence\": 1.0\n  },\n  \"passport_number\": {\n    \"value\": \"XXXXXX15\",\n    \"source_page\": 1,\n    \"source_span\": \"Passport No. : XXXXXX15\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"24/07/1989\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 24/07/1989\",\n    \"confidence\": 1.0\n  },\n  \"date_of_issue\": {\n    \"value\": \"27/05/2021\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Issue : 27/05/2021\",\n    \"confidence\": 1.0\n  },\n  \"date_of_expiry\": {\n    \"value\": \"25/05/2031\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Expiry : 25/05/2031\",\n    \"confidence\": 1.0\n  },\n  \"place_of_issue\": {\n    \"value\": \"Vellore\",\n    \"source_page\": 1,\n    \"source_span\": \"Place of Issue : Vellore\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "VEER GUPTA",
+      "source_page": 1,
+      "source_span": "Surname : GUPTA",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX15",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX15",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "24/07/1989",
+      "source_page": 1,
+      "source_span": "Date of Birth : 24/07/1989",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "27/05/2021",
+      "source_page": 1,
+      "source_span": "Date of Issue : 27/05/2021",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "25/05/2031",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 25/05/2031",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": "Vellore",
+      "source_page": 1,
+      "source_span": "Place of Issue : Vellore",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 817,
+  "completion_tokens": 403,
+  "latency_s": 54.535254750000604,
+  "_cached_at": "2026-12-25T20:27:44"
+}

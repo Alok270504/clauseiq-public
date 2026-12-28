@@ -1,0 +1,23 @@
+{
+  "doc_id": "loan_agreement_011",
+  "doc_type": "loan_agreement",
+  "source_file": "loan_agreement_011.pdf",
+  "customer_id": "CUST0018",
+  "reference_name": "Tripti Sibal",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Tripti Sibal",
+    "co_applicant_name": "Kevin Palla",
+    "loan_account_number": "XXXXXXX8856",
+    "principal_amount": "Rs. 25,00,000",
+    "annual_interest_rate": "14.03% per annum",
+    "tenure_months": "180 months",
+    "emi_amount": "Rs. 33,344",
+    "sanction_date": "13/03/2025",
+    "bank_name": "Bank of Baroda",
+    "ifsc_code": "BARB0452BFS"
+  },
+  "signals": {}
+}

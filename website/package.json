@@ -1,0 +1,30 @@
+{
+  "name": "clauseiq-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "data": "../.venv/bin/python scripts/build_data.py",
+    "build": "node scripts/set-aside.mjs && tsc --noEmit && vite build && vite build --ssr src/prerender.tsx --outDir .build && node scripts/prerender.mjs",
+    "test": "vitest run",
+    "start": "wrangler dev --name clauseiq-local --ip 127.0.0.1 --port 8787"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/eczar": "^6.0.0",
+    "@fontsource-variable/source-sans-3": "^6.0.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "lighthouse": "^12.8.2",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^4.1.12",
+    "wrangler": "^4.86.0"
+  }
+}

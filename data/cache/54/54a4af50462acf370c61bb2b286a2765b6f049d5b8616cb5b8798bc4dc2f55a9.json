@@ -1,0 +1,69 @@
+{
+  "text": "{\"borrower_name\": {\"value\": \"Ayushman Gala\", \"source_page\": 1, \"source_span\": \"Borrowernamedbelow(hereinafter'the Borrower Name\\n:Ayushman Gala\", \"confidence\": 1.0}, \"co_applicant_name\": {\"value\": \"Abhiram Mistry\", \"source_page\": 1, \"source_span\": \"Co-Applicant Name\\n:Abhiram Mistry\", \"confidence\": 1.0}, \"loan_account_number\": {\"value\": \"XXXXXXX1746\", \"source_page\": 1, \"source_span\": \"Loan Account Number\\n：XXXXXXX1746\", \"confidence\": 1.0}, \"principal_amount\": {\"value\": \"Rs.2,50,000\", \"source_page\": 1, \"source_span\": \"Sanctioned Principal\\n：Rs.2,50,000\", \"confidence\": 1.0}, \"annual_interest_rate\": {\"value\": \"12.86%\", \"source_page\": 1, \"source_span\": \"Rateof Interest\\n:12.86%per annum\", \"confidence\": 1.0}, \"tenure_months\": {\"value\": \"60\", \"source_page\": 1, \"source_span\": \"Tenure\\n：60months\", \"confidence\": 1.0}, \"emi_amount\": {\"value\": \"Rs.5,670\", \"source_page\": 1, \"source_span\": \"Equated Monthly Instalment\\n：Rs.5,670\", \"confidence\": 1.0}, \"sanction_date\": {\"value\": \"21/12/2025\", \"source_page\": 1, \"source_span\": \"Dateof Sanction\\n：21/12/2025\", \"confidence\": 1.0}, \"bank_name\": {\"value\": \"ICICI Bank\", \"source_page\": 1, \"source_span\": \"ICICI BANK\", \"confidence\": 1.0}, \"ifsc_code\": {\"value\": \"ICIC08OJRJE\", \"source_page\": 1, \"source_span\": \"IFSC Code\\n：ICIC08OJRJE\", \"confidence\": 1.0}}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Ayushman Gala",
+      "source_page": 1,
+      "source_span": "Borrowernamedbelow(hereinafter'the Borrower Name\n:Ayushman Gala",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "Abhiram Mistry",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name\n:Abhiram Mistry",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX1746",
+      "source_page": 1,
+      "source_span": "Loan Account Number\n：XXXXXXX1746",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "Rs.2,50,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal\n：Rs.2,50,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "12.86%",
+      "source_page": 1,
+      "source_span": "Rateof Interest\n:12.86%per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "60",
+      "source_page": 1,
+      "source_span": "Tenure\n：60months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "Rs.5,670",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment\n：Rs.5,670",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "21/12/2025",
+      "source_page": 1,
+      "source_span": "Dateof Sanction\n：21/12/2025",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "ICICI Bank",
+      "source_page": 1,
+      "source_span": "ICICI BANK",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "ICIC08OJRJE",
+      "source_page": 1,
+      "source_span": "IFSC Code\n：ICIC08OJRJE",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1251,
+  "completion_tokens": 536,
+  "latency_s": 91.227757749999,
+  "_cached_at": "2026-10-06T07:49:10"
+}

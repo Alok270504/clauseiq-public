@@ -1,0 +1,8 @@
+{
+  "text": "No, an insurer cannot extend its deadline by requesting further documents sequentially [irdai-10-claim-timelines, page 1, chunk 2]. The excerpts state that an insurer cannot extend its deadline indefinitely by requesting further documents in sequence [irdai-10-claim-timelines, page 1, chunk 2]. Furthermore, a deficiency should be raised once, completely rather than in sequence [irdai-12-health-claim-documents, page 2, chunk 3].",
+  "parsed": null,
+  "prompt_tokens": 971,
+  "completion_tokens": 106,
+  "latency_s": 24.017087625019485,
+  "_cached_at": "2026-10-11T22:24:49"
+}

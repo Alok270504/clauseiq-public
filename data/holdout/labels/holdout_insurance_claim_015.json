@@ -1,0 +1,35 @@
+{
+  "doc_id": "holdout_insurance_claim_015",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_015.pdf",
+  "customer_id": "CUST0065",
+  "reference_name": "Ayush Sen Sharma",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "AYUSH SEN SHARMA",
+    "policy_number": "POL/77/7157984",
+    "claim_number": "CLM2026424726",
+    "claim_amount": "Rs. 1,10,600",
+    "sum_insured": "Rs. 2,00,000",
+    "incident_date": "31/07/2026",
+    "claim_date": "05/08/2026",
+    "nominee_name": null,
+    "hospital_or_garage": "Prime Car Care",
+    "ifsc_code": "UTIB0HQ66XA"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two-word surname",
+    "name_style": "capitals",
+    "passport_layout": null,
+    "empty_fields": {
+      "nominee_name": {
+        "printed": null,
+        "wording": "blank",
+        "from_defect": false
+      }
+    }
+  }
+}

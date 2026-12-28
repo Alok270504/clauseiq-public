@@ -1,0 +1,8 @@
+{
+  "text": "A claim repudiation must state the grounds, with reference to the policy terms relied on [irdai-10-claim-timelines, page 1, chunk 3]. A rejection that does not identify its basis is not a reasoned decision and cannot be meaningfully appealed [irdai-10-claim-timelines, page 1, chunk 3].",
+  "parsed": null,
+  "prompt_tokens": 997,
+  "completion_tokens": 76,
+  "latency_s": 20.650996457989095,
+  "_cached_at": "2026-10-11T22:25:10"
+}

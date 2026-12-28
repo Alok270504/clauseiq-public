@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"insured_name\": {\n    \"value\": \"LADLI ANIRUDH SARAF\",\n    \"source_page\": 1,\n    \"source_span\": \"Name of Insured : LADLI ANIRUDH SARAF\",\n    \"confidence\": 1.0\n  },\n  \"policy_number\": {\n    \"value\": \"POL/83/5274319\",\n    \"source_page\": 1,\n    \"source_span\": \"Policy Number : POL/83/5274319\",\n    \"confidence\": 1.0\n  },\n  \"claim_number\": {\n    \"value\": \"CLM2026321404\",\n    \"source_page\": 1,\n    \"source_span\": \"Claim Number : CLM2026321404\",\n    \"confidence\": 1.0\n  },\n  \"claim_amount\": {\n    \"value\": \"66,100\",\n    \"source_page\": 1,\n    \"source_span\": \"Amount Claimed : Rs. 66,100\",\n    \"confidence\": 1.0\n  },\n  \"sum_insured\": {\n    \"value\": \"2,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sum Insured : Rs. 2,00,000\",\n    \"confidence\": 1.0\n  },\n  \"incident_date\": {\n    \"value\": \"14/07/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Incident : 14/07/2026\",\n    \"confidence\": 1.0\n  },\n  \"claim_date\": {\n    \"value\": \"28/07/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Claim Intimation : 28/07/2026\",\n    \"confidence\": 1.0\n  },\n  \"nominee_name\": {\n    \"value\": \"N/A\",\n    \"source_page\": 1,\n    \"source_span\": \"Nominee : N/A\",\n    \"confidence\": 1.0\n  },\n  \"hospital_or_garage\": {\n    \"value\": \"No treatment taken\",\n    \"source_page\": 1,\n    \"source_span\": \"Repairing Garage : No treatment taken\",\n    \"confidence\": 0.9\n  },\n  \"ifsc_code\": {\n    \"value\": \"CNRB0MXKDLP\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : CNRB0MXKDLP\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "insured_name": {
+      "value": "LADLI ANIRUDH SARAF",
+      "source_page": 1,
+      "source_span": "Name of Insured : LADLI ANIRUDH SARAF",
+      "confidence": 1.0
+    },
+    "policy_number": {
+      "value": "POL/83/5274319",
+      "source_page": 1,
+      "source_span": "Policy Number : POL/83/5274319",
+      "confidence": 1.0
+    },
+    "claim_number": {
+      "value": "CLM2026321404",
+      "source_page": 1,
+      "source_span": "Claim Number : CLM2026321404",
+      "confidence": 1.0
+    },
+    "claim_amount": {
+      "value": "66,100",
+      "source_page": 1,
+      "source_span": "Amount Claimed : Rs. 66,100",
+      "confidence": 1.0
+    },
+    "sum_insured": {
+      "value": "2,00,000",
+      "source_page": 1,
+      "source_span": "Sum Insured : Rs. 2,00,000",
+      "confidence": 1.0
+    },
+    "incident_date": {
+      "value": "14/07/2026",
+      "source_page": 1,
+      "source_span": "Date of Incident : 14/07/2026",
+      "confidence": 1.0
+    },
+    "claim_date": {
+      "value": "28/07/2026",
+      "source_page": 1,
+      "source_span": "Date of Claim Intimation : 28/07/2026",
+      "confidence": 1.0
+    },
+    "nominee_name": {
+      "value": "N/A",
+      "source_page": 1,
+      "source_span": "Nominee : N/A",
+      "confidence": 1.0
+    },
+    "hospital_or_garage": {
+      "value": "No treatment taken",
+      "source_page": 1,
+      "source_span": "Repairing Garage : No treatment taken",
+      "confidence": 0.9
+    },
+    "ifsc_code": {
+      "value": "CNRB0MXKDLP",
+      "source_page": 1,
+      "source_span": "IFSC Code : CNRB0MXKDLP",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1051,
+  "completion_tokens": 672,
+  "latency_s": 83.63723512500292,
+  "_cached_at": "2026-12-25T19:54:25"
+}

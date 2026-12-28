@@ -1,0 +1,33 @@
+{
+  "doc_id": "holdout_kyc_passport_014",
+  "doc_type": "kyc_passport",
+  "source_file": "holdout_kyc_passport_014.pdf",
+  "customer_id": "CUST0026",
+  "reference_name": "Chandani Dev Burman",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "missing_required_field"
+  ],
+  "fields": {
+    "full_name": "Chandani Dev Burman",
+    "passport_number": "XXXXXX20",
+    "date_of_birth": "07/12/1958",
+    "date_of_issue": "09/06/2024",
+    "date_of_expiry": "07/06/2034",
+    "place_of_issue": null
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two-word surname",
+    "name_style": "capitals",
+    "passport_layout": "Given Names, then Surname",
+    "empty_fields": {
+      "place_of_issue": {
+        "printed": null,
+        "wording": "blank",
+        "from_defect": true
+      }
+    }
+  }
+}

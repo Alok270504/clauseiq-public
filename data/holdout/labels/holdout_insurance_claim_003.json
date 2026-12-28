@@ -1,0 +1,35 @@
+{
+  "doc_id": "holdout_insurance_claim_003",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_003.pdf",
+  "customer_id": "CUST0053",
+  "reference_name": "Bhavika Chanakya Sabharwal",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "BHAVIKA CHANAKYA SABHARWAL",
+    "policy_number": "POL/94/1613611",
+    "claim_number": "CLM2026641941",
+    "claim_amount": "Rs. 1,48,700",
+    "sum_insured": "Rs. 5,00,000",
+    "incident_date": "05/08/2026",
+    "claim_date": "20/08/2026",
+    "nominee_name": null,
+    "hospital_or_garage": "Nirmal Nursing Home",
+    "ifsc_code": "UTIB0FHPZ0X"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "three words",
+    "name_style": "capitals",
+    "passport_layout": null,
+    "empty_fields": {
+      "nominee_name": {
+        "printed": "NONE",
+        "wording": "None",
+        "from_defect": false
+      }
+    }
+  }
+}

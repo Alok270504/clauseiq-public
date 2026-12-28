@@ -1,0 +1,19 @@
+{
+  "doc_id": "kyc_passport_006",
+  "doc_type": "kyc_passport",
+  "source_file": "kyc_passport_006.pdf",
+  "customer_id": "CUST0023",
+  "reference_name": "Idika Biswas",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Idika Biswas",
+    "passport_number": "XXXXXX37",
+    "date_of_birth": "28/04/1986",
+    "date_of_issue": "17/08/2025",
+    "date_of_expiry": "15/08/2035",
+    "place_of_issue": "Udupi"
+  },
+  "signals": {}
+}

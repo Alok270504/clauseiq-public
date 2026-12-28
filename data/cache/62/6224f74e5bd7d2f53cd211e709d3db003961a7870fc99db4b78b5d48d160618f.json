@@ -1,0 +1,8 @@
+{
+  "text": "A data principal has several rights under the DPDP Act [dpdp-15-rights-and-fiduciaries, page 1, chunk 1]. They can obtain a summary of the data being processed and the processing activities [dpdp-15-rights-and-fiduciaries, page 1, chunk 1]. Furthermore, they may require correction, completion, or updating of inaccurate data [dpdp-15-rights-and-fiduciaries, page 1, chunk 1], erasure of their data [dpdp-15-rights-and-fiduciaries, page 1, chunk 1], and grievance redressal against the fiduciary [dpdp-15-rights-and-fiduciaries, page 1, chunk 2]. The fiduciary must provide a readily available means of making a grievance [dpdp-15-rights-and-fiduciaries, page 1, chunk 2]. Finally, consent must be specific and revocable, and the borrower must be able to require deletion [rbi-lending-09-digital-lending, page 1, chunk 2].",
+  "parsed": null,
+  "prompt_tokens": 1092,
+  "completion_tokens": 243,
+  "latency_s": 47.134241708001355,
+  "_cached_at": "2026-10-11T22:28:11"
+}

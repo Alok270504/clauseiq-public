@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"borrower_name\": {\n    \"value\": \"Rosy D'Silva\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : Rosy D'Silva\",\n    \"confidence\": 1.0\n  },\n  \"co_applicant_name\": {\n    \"value\": \"le Customer ID\",\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name le Customer ID : CUST0038\",\n    \"confidence\": 0.9\n  },\n  \"loan_account_number\": {\n    \"value\": \"XXXXXXX0371\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX0371\",\n    \"confidence\": 1.0\n  },\n  \"principal_amount\": {\n    \"value\": \"Rs. 4,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 4,00,000\",\n    \"confidence\": 1.0\n  },\n  \"annual_interest_rate\": {\n    \"value\": \"10.37%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 10.37% per annum\",\n    \"confidence\": 1.0\n  },\n  \"tenure_months\": {\n    \"value\": \"84\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 84 months\",\n    \"confidence\": 1.0\n  },\n  \"emi_amount\": {\n    \"value\": \"Rs. 6,717\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 6,717\",\n    \"confidence\": 1.0\n  },\n  \"sanction_date\": {\n    \"value\": \"17/05/2025\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 17/05/2025\",\n    \"confidence\": 1.0\n  },\n  \"bank_name\": {\n    \"value\": \"State Bank of India\",\n    \"source_page\": 1,\n    \"source_span\": \"Bank Name : State Bank of India\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"SBINOURXX4Z\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : SBINOURXX4Z\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Rosy D'Silva",
+      "source_page": 1,
+      "source_span": "Borrower Name : Rosy D'Silva",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "le Customer ID",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name le Customer ID : CUST0038",
+      "confidence": 0.9
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX0371",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX0371",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "Rs. 4,00,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 4,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "10.37%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 10.37% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "84",
+      "source_page": 1,
+      "source_span": "Tenure : 84 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "Rs. 6,717",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 6,717",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "17/05/2025",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 17/05/2025",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "State Bank of India",
+      "source_page": 1,
+      "source_span": "Bank Name : State Bank of India",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "SBINOURXX4Z",
+      "source_page": 1,
+      "source_span": "IFSC Code : SBINOURXX4Z",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1249,
+  "completion_tokens": 661,
+  "latency_s": 100.83679549999943,
+  "_cached_at": "2026-12-25T20:50:48"
+}

@@ -1,0 +1,116 @@
+{
+  "doc_id": "kyc_address_proof_002",
+  "source_path": "data/raw/kyc_address_proof_002.pdf",
+  "doc_type": "kyc_address_proof",
+  "doc_type_label": "Address Proof (Utility Bill)",
+  "classified_by": "rules",
+  "classifier_confidence": 0.99,
+  "fields": [
+    {
+      "name": "full_name",
+      "value": "Udyati Oak",
+      "source_page": 1,
+      "source_span": "Consumer Name : Udyati Oak",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": "name matches reference exactly",
+      "confidence": 1.0,
+      "required": true,
+      "kind": "name",
+      "entity_id": "name:ba38ae483a81823e"
+    },
+    {
+      "name": "address",
+      "value": "59, Rai Zila, Secunderabad, Gujarat - 530652",
+      "source_page": 1,
+      "source_span": "Service Address\n59, Rai Zila, Secunderabad, Gujarat - 530652",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'address'",
+      "confidence": 0.9,
+      "required": true,
+      "kind": "address",
+      "entity_id": "address:4ef696f9b46f3ae2"
+    },
+    {
+      "name": "bill_date",
+      "value": "09/02/2026",
+      "source_page": 1,
+      "source_span": "Bill Date : 09/02/2026",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "fail",
+      "validation_message": "document dated 2026-02-09 is 238 days old, beyond the 62 day window for proof of address",
+      "confidence": 0.6,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "service_provider",
+      "value": "Telangana Southern Power Distribution Co. Ltd.",
+      "source_page": 1,
+      "source_span": "Telangana Southern Power Distribution Co. Ltd.",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'text'",
+      "confidence": 0.9,
+      "required": false,
+      "kind": "text",
+      "entity_id": null
+    },
+    {
+      "name": "consumer_number",
+      "value": "XXXXX3666",
+      "source_page": 1,
+      "source_span": "Consumer Number : XXXXX3666",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'account'",
+      "confidence": 0.9,
+      "required": false,
+      "kind": "account",
+      "entity_id": null
+    }
+  ],
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 511,
+      "used_ocr": false,
+      "ocr_confidence": null,
+      "image_path": "data/pages/kyc_address_proof_002/page_001.jpg",
+      "script": "Latin",
+      "language": "en",
+      "ocr_engine": null
+    }
+  ],
+  "document_confidence": 0.85,
+  "requires_review": true,
+  "review_reasons": [
+    "bill_date: document dated 2026-02-09 is 238 days old, beyond the 62 day window for proof of address"
+  ],
+  "aadhaar_checksum_valid": null,
+  "mode": "ollama",
+  "model": "gemma3:4b",
+  "prompt_version": "extract_v1@1",
+  "git_sha": "dfe76cd",
+  "latency_s": 0.049,
+  "model_latency_s": 57.134,
+  "prompt_tokens": 807,
+  "completion_tokens": 349,
+  "cache_hit": true,
+  "errors": [],
+  "_label": {
+    "doc_type": "kyc_address_proof",
+    "is_scanned": false,
+    "defects": [
+      "expired_document"
+    ],
+    "customer_id": "CUST0003"
+  }
+}

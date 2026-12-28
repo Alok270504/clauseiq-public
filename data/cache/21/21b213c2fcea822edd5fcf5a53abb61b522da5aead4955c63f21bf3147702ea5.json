@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Janani Kaul\",\n    \"source_page\": 1,\n    \"source_span\": \"Consumer Name : XXXXX7327\",\n    \"confidence\": 1.0\n  },\n  \"address\": {\n    \"value\": \"207, Sen Ganj, Chennai, Odisha - 672276\",\n    \"source_page\": 1,\n    \"source_span\": \"Service Address\\n207, Sen Ganj, Chennai, Odisha - 672276\",\n    \"confidence\": 1.0\n  },\n  \"bill_date\": {\n    \"value\": \"28/08/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Bill Date : 28/08/2026\",\n    \"confidence\": 1.0\n  },\n  \"service_provider\": {\n    \"value\": \"Tamil Nadu Generation and Distribution Corporation\",\n    \"source_page\": 1,\n    \"source_span\": \"Tamil Nadu Generation and Distribution Corporation\",\n    \"confidence\": 0.9\n  },\n  \"consumer_number\": {\n    \"value\": \"XXXXX7327\",\n    \"source_page\": 1,\n    \"source_span\": \"Consumer Number : XXXXX7327\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Janani Kaul",
+      "source_page": 1,
+      "source_span": "Consumer Name : XXXXX7327",
+      "confidence": 1.0
+    },
+    "address": {
+      "value": "207, Sen Ganj, Chennai, Odisha - 672276",
+      "source_page": 1,
+      "source_span": "Service Address\n207, Sen Ganj, Chennai, Odisha - 672276",
+      "confidence": 1.0
+    },
+    "bill_date": {
+      "value": "28/08/2026",
+      "source_page": 1,
+      "source_span": "Bill Date : 28/08/2026",
+      "confidence": 1.0
+    },
+    "service_provider": {
+      "value": "Tamil Nadu Generation and Distribution Corporation",
+      "source_page": 1,
+      "source_span": "Tamil Nadu Generation and Distribution Corporation",
+      "confidence": 0.9
+    },
+    "consumer_number": {
+      "value": "XXXXX7327",
+      "source_page": 1,
+      "source_span": "Consumer Number : XXXXX7327",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 803,
+  "completion_tokens": 349,
+  "latency_s": 61.77167066699985,
+  "_cached_at": "2026-10-05T22:00:50"
+}

@@ -1,0 +1,28 @@
+{
+  "doc_id": "holdout_kyc_aadhaar_005",
+  "doc_type": "kyc_aadhaar",
+  "source_file": "holdout_kyc_aadhaar_005.pdf",
+  "customer_id": "CUST0011",
+  "reference_name": "Frederick Ekapad Arya",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [
+    "invalid_aadhaar_checksum"
+  ],
+  "fields": {
+    "full_name": "FREDERICK EKAPAD ARYA",
+    "date_of_birth": "11/10/1961",
+    "gender": "Male",
+    "aadhaar_number": "XXXX XXXX 3458",
+    "address": "190C, Ahuja Chowk, Delhi, Karnataka - 795091"
+  },
+  "signals": {
+    "aadhaar_checksum_valid": false
+  },
+  "holdout": {
+    "name_shape": "three words",
+    "name_style": "capitals",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

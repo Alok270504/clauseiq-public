@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"MUTTI\",\n    \"source_page\": 1,\n    \"source_span\": \"Last Name : MUTTI First Name 7 PC.\",\n    \"confidence\": 1.0\n  },\n  \"passport_number\": {\n    \"value\": \"XXXXXX53\",\n    \"source_page\": 1,\n    \"source_span\": \"Passport No. : XXXXXX53\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"15/06/1965\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 15/06/1965\",\n    \"confidence\": 1.0\n  },\n  \"date_of_issue\": {\n    \"value\": \"03/05/2021\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Issue : 03/05/2021\",\n    \"confidence\": 1.0\n  },\n  \"date_of_expiry\": {\n    \"value\": \"01/05/2031\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Expiry : 01/05/2031\",\n    \"confidence\": 1.0\n  },\n  \"place_of_issue\": {\n    \"value\": \"Siliguri\",\n    \"source_page\": 1,\n    \"source_span\": \"Place of Issue : Siliguri\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "MUTTI",
+      "source_page": 1,
+      "source_span": "Last Name : MUTTI First Name 7 PC.",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX53",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX53",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "15/06/1965",
+      "source_page": 1,
+      "source_span": "Date of Birth : 15/06/1965",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "03/05/2021",
+      "source_page": 1,
+      "source_span": "Date of Issue : 03/05/2021",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "01/05/2031",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 01/05/2031",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": "Siliguri",
+      "source_page": 1,
+      "source_span": "Place of Issue : Siliguri",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 800,
+  "completion_tokens": 406,
+  "latency_s": 49.29640633300005,
+  "_cached_at": "2026-12-25T20:28:40"
+}

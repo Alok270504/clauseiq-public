@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"J.P. HAYER\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : J.P. HAYER\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"07/09/1982\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 07/09/1982\",\n    \"confidence\": 1.0\n  },\n  \"gender\": {\n    \"value\": \"Male\",\n    \"source_page\": 1,\n    \"source_span\": \"Gender : Male\",\n    \"confidence\": 1.0\n  },\n  \"aadhaar_number\": {\n    \"value\": \"XXXX XXXX 0695\",\n    \"source_page\": 1,\n    \"source_span\": \"Aadhaar - Aam Aadmi ka Adhikar XXXX XXXX 0695\",\n    \"confidence\": 0.9\n  },\n  \"address\": {\n    \"value\": \"54B, Mutti Ganj, Shimoga, Tamil Nadu - 310436\",\n    \"source_page\": 1,\n    \"source_span\": \"Address 54B, Mutti Ganj, Shimoga, Tamil Nadu - 310436\",\n    \"confidence\": 0.9\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "J.P. HAYER",
+      "source_page": 1,
+      "source_span": "Name : J.P. HAYER",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "07/09/1982",
+      "source_page": 1,
+      "source_span": "Date of Birth : 07/09/1982",
+      "confidence": 1.0
+    },
+    "gender": {
+      "value": "Male",
+      "source_page": 1,
+      "source_span": "Gender : Male",
+      "confidence": 1.0
+    },
+    "aadhaar_number": {
+      "value": "XXXX XXXX 0695",
+      "source_page": 1,
+      "source_span": "Aadhaar - Aam Aadmi ka Adhikar XXXX XXXX 0695",
+      "confidence": 0.9
+    },
+    "address": {
+      "value": "54B, Mutti Ganj, Shimoga, Tamil Nadu - 310436",
+      "source_page": 1,
+      "source_span": "Address 54B, Mutti Ganj, Shimoga, Tamil Nadu - 310436",
+      "confidence": 0.9
+    }
+  },
+  "prompt_tokens": 750,
+  "completion_tokens": 351,
+  "latency_s": 52.730878542002756,
+  "_cached_at": "2026-12-25T20:18:03"
+}

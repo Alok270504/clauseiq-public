@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"EKAVIR CHAKRABORTY\",\n    \"source_page\": 1,\n    \"source_span\": \"Surname : CHAKRABORTY\",\n    \"confidence\": 1.0\n  },\n  \"passport_number\": {\n    \"value\": \"XXXXXX59\",\n    \"source_page\": 1,\n    \"source_span\": \"Passport No. : XXXXXX59\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"14/03/2000\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 14/03/2000\",\n    \"confidence\": 1.0\n  },\n  \"date_of_issue\": {\n    \"value\": \"02/01/2024\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Issue : 02/01/2024\",\n    \"confidence\": 1.0\n  },\n  \"date_of_expiry\": {\n    \"value\": \"30/12/2033\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Expiry : 30/12/2033\",\n    \"confidence\": 1.0\n  },\n  \"place_of_issue\": {\n    \"value\": \"Burhanpur\",\n    \"source_page\": 1,\n    \"source_span\": \"Place of Issue : Burhanpur\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "EKAVIR CHAKRABORTY",
+      "source_page": 1,
+      "source_span": "Surname : CHAKRABORTY",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX59",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX59",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "14/03/2000",
+      "source_page": 1,
+      "source_span": "Date of Birth : 14/03/2000",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "02/01/2024",
+      "source_page": 1,
+      "source_span": "Date of Issue : 02/01/2024",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "30/12/2033",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 30/12/2033",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": "Burhanpur",
+      "source_page": 1,
+      "source_span": "Place of Issue : Burhanpur",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 823,
+  "completion_tokens": 411,
+  "latency_s": 57.23722979199374,
+  "_cached_at": "2026-12-25T20:30:21"
+}

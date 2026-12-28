@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"borrower_name\": {\n    \"value\": \"Nakul Kala\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : Nakul Kala\",\n    \"confidence\": 1.0\n  },\n  \"co_applicant_name\": {\n    \"value\": \"Advika Jayaraman\",\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name : Advika Jayaraman\",\n    \"confidence\": 1.0\n  },\n  \"loan_account_number\": {\n    \"value\": \"XXXXXXX4251\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX4251\",\n    \"confidence\": 1.0\n  },\n  \"principal_amount\": {\n    \"value\": \"25,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 25,00,000\",\n    \"confidence\": 1.0\n  },\n  \"annual_interest_rate\": {\n    \"value\": \"11.26%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 11.26% per annum\",\n    \"confidence\": 1.0\n  },\n  \"tenure_months\": {\n    \"value\": \"60\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 60 months\",\n    \"confidence\": 1.0\n  },\n  \"emi_amount\": {\n    \"value\": \"40,464\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 40,464\",\n    \"confidence\": 1.0\n  },\n  \"sanction_date\": {\n    \"value\": \"11/06/2025\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 11/06/2025\",\n    \"confidence\": 1.0\n  },\n  \"bank_name\": {\n    \"value\": \"HDFC Bank\",\n    \"source_page\": 1,\n    \"source_span\": \"Bank Name : HDFC Bank\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"HDFC0T3UEA3\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : HDFC0T3UEA3\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Nakul Kala",
+      "source_page": 1,
+      "source_span": "Borrower Name : Nakul Kala",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "Advika Jayaraman",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : Advika Jayaraman",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX4251",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX4251",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "25,00,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 25,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "11.26%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 11.26% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "60",
+      "source_page": 1,
+      "source_span": "Tenure : 60 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "40,464",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 40,464",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "11/06/2025",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 11/06/2025",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "HDFC Bank",
+      "source_page": 1,
+      "source_span": "Bank Name : HDFC Bank",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "HDFC0T3UEA3",
+      "source_page": 1,
+      "source_span": "IFSC Code : HDFC0T3UEA3",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1289,
+  "completion_tokens": 653,
+  "latency_s": 119.78517441599979,
+  "_cached_at": "2026-10-05T18:50:47"
+}

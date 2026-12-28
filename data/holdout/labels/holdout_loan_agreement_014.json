@@ -1,0 +1,37 @@
+{
+  "doc_id": "holdout_loan_agreement_014",
+  "doc_type": "loan_agreement",
+  "source_file": "holdout_loan_agreement_014.pdf",
+  "customer_id": "CUST0044",
+  "reference_name": "Unnati Anmol Muni",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [
+    "future_dated"
+  ],
+  "fields": {
+    "borrower_name": "Ms. Unnati Anmol Muni",
+    "co_applicant_name": null,
+    "loan_account_number": "XXXXXXX5461",
+    "principal_amount": "Rs. 12,00,000",
+    "annual_interest_rate": "9.93% per annum",
+    "tenure_months": "84 months",
+    "emi_amount": "Rs. 19,878",
+    "sanction_date": "15/11/2026",
+    "bank_name": "ICICI Bank",
+    "ifsc_code": "ICIC0EKYNT3"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "three words",
+    "name_style": "title",
+    "passport_layout": null,
+    "empty_fields": {
+      "co_applicant_name": {
+        "printed": "NIL",
+        "wording": "Nil",
+        "from_defect": false
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"AARUSH\",\n    \"source_page\": 1,\n    \"source_span\": \"Given Name(s) : AARUSH\",\n    \"confidence\": 1.0\n  },\n  \"passport_number\": {\n    \"value\": \"XXXXXX36\",\n    \"source_page\": 1,\n    \"source_span\": \"Passport No. : XXXXXX36\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"21/08/1985\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 21/08/1985\",\n    \"confidence\": 1.0\n  },\n  \"date_of_issue\": {\n    \"value\": \"21/07/2025\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Issue : 21/07/2025\",\n    \"confidence\": 1.0\n  },\n  \"date_of_expiry\": {\n    \"value\": \"19/07/2035\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Expiry : 19/07/2035\",\n    \"confidence\": 1.0\n  },\n  \"place_of_issue\": {\n    \"value\": \"Nizamabad\",\n    \"source_page\": 1,\n    \"source_span\": \"Place of Issue : Nizamabad\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "AARUSH",
+      "source_page": 1,
+      "source_span": "Given Name(s) : AARUSH",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX36",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX36",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "21/08/1985",
+      "source_page": 1,
+      "source_span": "Date of Birth : 21/08/1985",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "21/07/2025",
+      "source_page": 1,
+      "source_span": "Date of Issue : 21/07/2025",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "19/07/2035",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 19/07/2035",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": "Nizamabad",
+      "source_page": 1,
+      "source_span": "Place of Issue : Nizamabad",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 815,
+  "completion_tokens": 405,
+  "latency_s": 50.3830642920002,
+  "_cached_at": "2026-12-25T20:32:07"
+}

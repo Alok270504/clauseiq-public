@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Libni Bassi\",\n    \"source_page\": 1,\n    \"source_span\": \"Consumer Name : Libni Bassi\",\n    \"confidence\": 1.0\n  },\n  \"address\": {\n    \"value\": \"190B, Sami, Ludhiana, Tamil Nadu - 344054\",\n    \"source_page\": 1,\n    \"source_span\": \"Service Address\\n190B, Sami, Ludhiana, Tamil Nadu - 344054\",\n    \"confidence\": 1.0\n  },\n  \"bill_date\": {\n    \"value\": \"26/09/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Bill Date : 26/09/2026\",\n    \"confidence\": 1.0\n  },\n  \"service_provider\": {\n    \"value\": \"Tamil Nadu Generation and Distribution Corporation\",\n    \"source_page\": 1,\n    \"source_span\": \"Tamil Nadu Generation and Distribution Corporation\",\n    \"confidence\": 0.9\n  },\n  \"consumer_number\": {\n    \"value\": \"XXXXX9578\",\n    \"source_page\": 1,\n    \"source_span\": \"Consumer Number : XXXXX9578\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Libni Bassi",
+      "source_page": 1,
+      "source_span": "Consumer Name : Libni Bassi",
+      "confidence": 1.0
+    },
+    "address": {
+      "value": "190B, Sami, Ludhiana, Tamil Nadu - 344054",
+      "source_page": 1,
+      "source_span": "Service Address\n190B, Sami, Ludhiana, Tamil Nadu - 344054",
+      "confidence": 1.0
+    },
+    "bill_date": {
+      "value": "26/09/2026",
+      "source_page": 1,
+      "source_span": "Bill Date : 26/09/2026",
+      "confidence": 1.0
+    },
+    "service_provider": {
+      "value": "Tamil Nadu Generation and Distribution Corporation",
+      "source_page": 1,
+      "source_span": "Tamil Nadu Generation and Distribution Corporation",
+      "confidence": 0.9
+    },
+    "consumer_number": {
+      "value": "XXXXX9578",
+      "source_page": 1,
+      "source_span": "Consumer Number : XXXXX9578",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 804,
+  "completion_tokens": 345,
+  "latency_s": 47.75512466700093,
+  "_cached_at": "2026-10-05T22:02:36"
+}

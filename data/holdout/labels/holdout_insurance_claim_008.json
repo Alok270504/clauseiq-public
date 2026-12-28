@@ -1,0 +1,29 @@
+{
+  "doc_id": "holdout_insurance_claim_008",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_008.pdf",
+  "customer_id": "CUST0058",
+  "reference_name": "R. Acharya",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "R. Acharya",
+    "policy_number": "POL/88/9036902",
+    "claim_number": "CLM2026432453",
+    "claim_amount": "Rs. 1,23,900",
+    "sum_insured": "Rs. 2,00,000",
+    "incident_date": "17/08/2026",
+    "claim_date": "21/08/2026",
+    "nominee_name": "Tanveer Sharaf",
+    "hospital_or_garage": "Prime Car Care",
+    "ifsc_code": "ICIC0HUJR2B"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "initials",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

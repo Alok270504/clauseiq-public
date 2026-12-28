@@ -1,0 +1,98 @@
+{
+  "documents": 70,
+  "configured": 0.7,
+  "recommended": 0.5,
+  "selection_rule": "highest auto-approval among thresholds that catch every defect",
+  "sweep": [
+    {
+      "threshold": 0.5,
+      "auto_approved": 39,
+      "routed": 31,
+      "pct_auto": 0.5571,
+      "defect_recall": 1.0,
+      "defects_missed": 0,
+      "routing_precision": 0.6774,
+      "false_alarm_rate": 0.2041
+    },
+    {
+      "threshold": 0.55,
+      "auto_approved": 39,
+      "routed": 31,
+      "pct_auto": 0.5571,
+      "defect_recall": 1.0,
+      "defects_missed": 0,
+      "routing_precision": 0.6774,
+      "false_alarm_rate": 0.2041
+    },
+    {
+      "threshold": 0.6,
+      "auto_approved": 39,
+      "routed": 31,
+      "pct_auto": 0.5571,
+      "defect_recall": 1.0,
+      "defects_missed": 0,
+      "routing_precision": 0.6774,
+      "false_alarm_rate": 0.2041
+    },
+    {
+      "threshold": 0.65,
+      "auto_approved": 39,
+      "routed": 31,
+      "pct_auto": 0.5571,
+      "defect_recall": 1.0,
+      "defects_missed": 0,
+      "routing_precision": 0.6774,
+      "false_alarm_rate": 0.2041
+    },
+    {
+      "threshold": 0.7,
+      "auto_approved": 39,
+      "routed": 31,
+      "pct_auto": 0.5571,
+      "defect_recall": 1.0,
+      "defects_missed": 0,
+      "routing_precision": 0.6774,
+      "false_alarm_rate": 0.2041
+    },
+    {
+      "threshold": 0.75,
+      "auto_approved": 39,
+      "routed": 31,
+      "pct_auto": 0.5571,
+      "defect_recall": 1.0,
+      "defects_missed": 0,
+      "routing_precision": 0.6774,
+      "false_alarm_rate": 0.2041
+    },
+    {
+      "threshold": 0.8,
+      "auto_approved": 39,
+      "routed": 31,
+      "pct_auto": 0.5571,
+      "defect_recall": 1.0,
+      "defects_missed": 0,
+      "routing_precision": 0.6774,
+      "false_alarm_rate": 0.2041
+    },
+    {
+      "threshold": 0.85,
+      "auto_approved": 39,
+      "routed": 31,
+      "pct_auto": 0.5571,
+      "defect_recall": 1.0,
+      "defects_missed": 0,
+      "routing_precision": 0.6774,
+      "false_alarm_rate": 0.2041
+    },
+    {
+      "threshold": 0.9,
+      "auto_approved": 39,
+      "routed": 31,
+      "pct_auto": 0.5571,
+      "defect_recall": 1.0,
+      "defects_missed": 0,
+      "routing_precision": 0.6774,
+      "false_alarm_rate": 0.2041
+    }
+  ]
+}

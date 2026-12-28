@@ -1,0 +1,35 @@
+{
+  "doc_id": "holdout_insurance_claim_013",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_013.pdf",
+  "customer_id": "CUST0063",
+  "reference_name": "Atharv Deshpande",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Atharv Deshpande",
+    "policy_number": "POL/20/3490122",
+    "claim_number": "CLM2026824564",
+    "claim_amount": "Rs. 3,39,100",
+    "sum_insured": "Rs. 7,50,000",
+    "incident_date": "03/09/2026",
+    "claim_date": "07/09/2026",
+    "nominee_name": "Hemal Iyengar",
+    "hospital_or_garage": "Sunrise Multispeciality Hospital",
+    "ifsc_code": null
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {
+      "ifsc_code": {
+        "printed": "Not available",
+        "wording": "Not declared, Not applicable and similar",
+        "from_defect": false
+      }
+    }
+  }
+}

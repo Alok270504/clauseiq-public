@@ -1,0 +1,8 @@
+{
+  "text": "A six-month-old utility bill is not acceptable as address proof [rbi-kyc-07-address-proof, page 1, chunk 2]. The recency constraint on utility bills dictates that a bill must not be older than two months from issue [rbi-kyc-07-address-proof, page 1, chunk 2]. Therefore, any bill outside this window becomes stale and deficient [rbi-kyc-07-address-proof, page 1, chunk 2].",
+  "parsed": null,
+  "prompt_tokens": 1087,
+  "completion_tokens": 112,
+  "latency_s": 26.766994499979774,
+  "_cached_at": "2026-10-11T22:21:56"
+}

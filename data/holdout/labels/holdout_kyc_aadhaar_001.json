@@ -1,0 +1,26 @@
+{
+  "doc_id": "holdout_kyc_aadhaar_001",
+  "doc_type": "kyc_aadhaar",
+  "source_file": "holdout_kyc_aadhaar_001.pdf",
+  "customer_id": "CUST0007",
+  "reference_name": "Vasatika",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Vasatika",
+    "date_of_birth": "20/06/1987",
+    "gender": "Female",
+    "aadhaar_number": "XXXX XXXX 9841",
+    "address": "104A, Chander Street, Bikaner, Karnataka - 796786"
+  },
+  "signals": {
+    "aadhaar_checksum_valid": true
+  },
+  "holdout": {
+    "name_shape": "single name",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

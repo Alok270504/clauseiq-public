@@ -1,0 +1,35 @@
+{
+  "doc_id": "holdout_insurance_claim_007",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_007.pdf",
+  "customer_id": "CUST0057",
+  "reference_name": "Anay Randhawa",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Anay Randhawa",
+    "policy_number": "POL/50/5288276",
+    "claim_number": "CLM2026711167",
+    "claim_amount": "Rs. 3,57,100",
+    "sum_insured": "Rs. 10,00,000",
+    "incident_date": "10/09/2026",
+    "claim_date": "03/10/2026",
+    "nominee_name": null,
+    "hospital_or_garage": "Kumar Motors Service Centre",
+    "ifsc_code": "UTIB0L6OGWT"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {
+      "nominee_name": {
+        "printed": "None",
+        "wording": "None",
+        "from_defect": false
+      }
+    }
+  }
+}

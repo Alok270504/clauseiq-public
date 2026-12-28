@@ -1,0 +1,25 @@
+{
+  "doc_id": "holdout_kyc_passport_002",
+  "doc_type": "kyc_passport",
+  "source_file": "holdout_kyc_passport_002.pdf",
+  "customer_id": "CUST0014",
+  "reference_name": "Harsh Dyal",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Harsh Dyal",
+    "passport_number": "XXXXXX74",
+    "date_of_birth": "27/09/1960",
+    "date_of_issue": "22/11/2024",
+    "date_of_expiry": "20/11/2034",
+    "place_of_issue": "Davanagere"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "capitals",
+    "passport_layout": "SURNAME, GIVEN on one line",
+    "empty_fields": {}
+  }
+}

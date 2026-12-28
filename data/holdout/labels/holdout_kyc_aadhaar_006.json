@@ -1,0 +1,26 @@
+{
+  "doc_id": "holdout_kyc_aadhaar_006",
+  "doc_type": "kyc_aadhaar",
+  "source_file": "holdout_kyc_aadhaar_006.pdf",
+  "customer_id": "CUST0012",
+  "reference_name": "J. P. Hayer",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "J. P. HAYER",
+    "date_of_birth": "07/09/1982",
+    "gender": "Male",
+    "aadhaar_number": "XXXX XXXX 0695",
+    "address": "54B, Mutti Ganj, Shimoga, Tamil Nadu - 310436"
+  },
+  "signals": {
+    "aadhaar_checksum_valid": true
+  },
+  "holdout": {
+    "name_shape": "initials",
+    "name_style": "capitals",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

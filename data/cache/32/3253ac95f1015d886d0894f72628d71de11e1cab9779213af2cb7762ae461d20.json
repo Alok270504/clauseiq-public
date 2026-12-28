@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"borrower_name\": {\"value\": \"Ganga Prakash\", \"source_page\": 1, \"source_span\": \":Ganga Prakash\", \"confidence\": 1.0},\n  \"co_applicant_name\": {\"value\": \"Tara Chaudhry\", \"source_page\": 1, \"source_span\": \":Tara Chaudhry\", \"confidence\": 1.0},\n  \"loan_account_number\": {\"value\": \"XXXXXXX1489\", \"source_page\": 2, \"source_span\": \":XXXXXXX1489\", \"confidence\": 1.0},\n  \"principal_amount\": {\"value\": \"Rs.12,00,000\", \"source_page\": 2, \"source_span\": \":Rs.12,00,000\", \"confidence\": 1.0},\n  \"annual_interest_rate\": {\"value\": \"14.26%\", \"source_page\": 2, \"source_span\": \":14.26%perannum\", \"confidence\": 1.0},\n  \"tenure_months\": {\"value\": \"60\", \"source_page\": 2, \"source_span\": \":60 months\", \"confidence\": 1.0},\n  \"emi_amount\": {\"value\": \"Rs.28,084\", \"source_page\": 2, \"source_span\": \":Rs.28,084\", \"confidence\": 1.0},\n  \"sanction_date\": {\"value\": \"18/09/2025\", \"source_page\": 2, \"source_span\": \":18/09/2025\", \"confidence\": 1.0},\n  \"bank_name\": {\"value\": \"Kotak Mahindra Bank\", \"source_page\": 1, \"source_span\": \"Kotak Mahindra Bank\", \"confidence\": 1.0},\n  \"ifsc_code\": {\"value\": \"KKBKOATSN1U\", \"source_page\": 2, \"source_span\": \":KKBKOATSN1U\", \"confidence\": 1.0}\n}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Ganga Prakash",
+      "source_page": 1,
+      "source_span": ":Ganga Prakash",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "Tara Chaudhry",
+      "source_page": 1,
+      "source_span": ":Tara Chaudhry",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX1489",
+      "source_page": 2,
+      "source_span": ":XXXXXXX1489",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "Rs.12,00,000",
+      "source_page": 2,
+      "source_span": ":Rs.12,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "14.26%",
+      "source_page": 2,
+      "source_span": ":14.26%perannum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "60",
+      "source_page": 2,
+      "source_span": ":60 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "Rs.28,084",
+      "source_page": 2,
+      "source_span": ":Rs.28,084",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "18/09/2025",
+      "source_page": 2,
+      "source_span": ":18/09/2025",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "Kotak Mahindra Bank",
+      "source_page": 1,
+      "source_span": "Kotak Mahindra Bank",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "KKBKOATSN1U",
+      "source_page": 2,
+      "source_span": ":KKBKOATSN1U",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1320,
+  "completion_tokens": 500,
+  "latency_s": 71.75231604199871,
+  "_cached_at": "2026-10-05T22:25:12"
+}

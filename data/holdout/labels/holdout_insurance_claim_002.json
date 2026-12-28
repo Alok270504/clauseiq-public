@@ -1,0 +1,35 @@
+{
+  "doc_id": "holdout_insurance_claim_002",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_002.pdf",
+  "customer_id": "CUST0052",
+  "reference_name": "H. D. Verma",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "H. D. Verma",
+    "policy_number": "POL/57/2678080",
+    "claim_number": "CLM2026342716",
+    "claim_amount": "Rs. 1,31,700",
+    "sum_insured": "Rs. 2,00,000",
+    "incident_date": "06/08/2026",
+    "claim_date": "18/08/2026",
+    "nominee_name": null,
+    "hospital_or_garage": "Sunrise Multispeciality Hospital",
+    "ifsc_code": "PUNB077T32X"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "initials",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {
+      "nominee_name": {
+        "printed": "Not available",
+        "wording": "Not declared, Not applicable and similar",
+        "from_defect": false
+      }
+    }
+  }
+}

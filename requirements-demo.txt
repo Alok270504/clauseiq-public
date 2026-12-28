@@ -1,0 +1,32 @@
+# Runtime dependencies for the PUBLIC READ-ONLY DEMO only.
+#
+# Deliberately omits torch, sentence-transformers, ChromaDB, OpenCV and RapidOCR. The
+# demo replays recorded results, so it never embeds a query, never runs OCR and never
+# calls a model. Measured on the development machine, that takes the resident footprint
+# from about 539 MB to about 152 MB, which is the difference between needing a 2 GB
+# instance and fitting a free 512 MB one.
+#
+# The omissions are safe because every ML import in this codebase is inside the function
+# that uses it, not at module level, and `make test` includes a check that the demo's
+# import graph does not reach any of them.
+#
+# Use requirements.txt for local development, where the full pipeline runs.
+
+# --- Core / config ---
+pydantic>=2.7,<3
+pyyaml>=6.0,<7
+python-dotenv>=1.0,<2
+
+# --- API ---
+fastapi>=0.111,<1
+uvicorn[standard]>=0.30,<1
+python-multipart>=0.0.9,<1
+httpx>=0.27,<1
+
+# --- Console ---
+streamlit>=1.35,<2
+pandas>=2.2,<3
+numpy>=1.26,<3
+
+# Pillow only: the console serves pre-rendered page images, it does not rasterize PDFs.
+Pillow>=10.3,<12

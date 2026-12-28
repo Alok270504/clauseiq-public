@@ -1,0 +1,111 @@
+{
+  "doc_id": "holdout_kyc_address_proof_004",
+  "source_path": "data/holdout/raw/holdout_kyc_address_proof_004.pdf",
+  "source_sha256": "a7029757342a48f49d260e3168e1aa09996adbb330300a66bef0be750bb927f2",
+  "doc_type": "kyc_address_proof",
+  "doc_type_label": "Address Proof (Utility Bill)",
+  "classified_by": "rules",
+  "classifier_confidence": 0.99,
+  "fields": [
+    {
+      "name": "full_name",
+      "value": "Shri Tejas Bansal",
+      "source_page": 1,
+      "source_span": "Consumer Name : Shri Tejas Bansal",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": "name matches reference exactly",
+      "confidence": 1.0,
+      "required": true,
+      "kind": "name",
+      "entity_id": "name:1ea449febe37df19"
+    },
+    {
+      "name": "address",
+      "value": "209A, Bhagat Circle, Tumkur, Tamil Nadu - 403184",
+      "source_page": 1,
+      "source_span": "Service Address\n209A, Bhagat Circle, Tumkur, Tamil Nadu - 403184",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'address'",
+      "confidence": 0.9,
+      "required": true,
+      "kind": "address",
+      "entity_id": "address:68d52cf5df38551e"
+    },
+    {
+      "name": "bill_date",
+      "value": "16/07/2025",
+      "source_page": 1,
+      "source_span": "Bill Date : 16/07/2025",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "fail",
+      "validation_message": "document dated 2025-07-16 is 446 days old, beyond the 62 day window for proof of address",
+      "confidence": 0.6,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "service_provider",
+      "value": "Tamil Nadu Generation and Distribution Corporation",
+      "source_page": 1,
+      "source_span": "Tamil Nadu Generation and Distribution Corporation",
+      "llm_confidence": 0.9,
+      "ocr_quality": 1.0,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'text'",
+      "confidence": 0.855,
+      "required": false,
+      "kind": "text",
+      "entity_id": null
+    },
+    {
+      "name": "consumer_number",
+      "value": "XXXXX4588",
+      "source_page": 1,
+      "source_span": "Consumer Number : XXXXX4588",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'account'",
+      "confidence": 0.9,
+      "required": false,
+      "kind": "account",
+      "entity_id": null
+    }
+  ],
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 526,
+      "used_ocr": false,
+      "ocr_confidence": null,
+      "image_path": "holdout/pages/holdout_kyc_address_proof_004/page_001.jpg",
+      "image_status": "clean",
+      "image_note": null,
+      "script": "Latin",
+      "language": "en",
+      "ocr_engine": null
+    }
+  ],
+  "document_confidence": 0.8444,
+  "requires_review": true,
+  "review_reasons": [
+    "bill_date: document dated 2025-07-16 is 446 days old, beyond the 62 day window for proof of address"
+  ],
+  "aadhaar_checksum_valid": null,
+  "mode": "ollama",
+  "model": "gemma3:4b",
+  "prompt_version": "extract_v1@1",
+  "git_sha": "1d071e7",
+  "latency_s": 44.933,
+  "model_latency_s": 43.687,
+  "prompt_tokens": 807,
+  "completion_tokens": 352,
+  "cache_hit": false,
+  "errors": []
+}

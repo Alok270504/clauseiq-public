@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"WALI, PATRICK\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : WALI, PATRICK\",\n    \"confidence\": 1.0\n  },\n  \"passport_number\": {\n    \"value\": \"XXXXXX90\",\n    \"source_page\": 1,\n    \"source_span\": \"Passport No. : XXXXXX90\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"29/08/1972\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 29/08/1972\",\n    \"confidence\": 1.0\n  },\n  \"date_of_issue\": {\n    \"value\": \"16/05/2022\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Issue : 16/05/2022\",\n    \"confidence\": 1.0\n  },\n  \"date_of_expiry\": {\n    \"value\": \"13/05/2032\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Expiry : 13/05/2032\",\n    \"confidence\": 1.0\n  },\n  \"place_of_issue\": {\n    \"value\": \"Bhilai\",\n    \"source_page\": 1,\n    \"source_span\": \"Place of Issue : Bhilai\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "WALI, PATRICK",
+      "source_page": 1,
+      "source_span": "Name : WALI, PATRICK",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX90",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX90",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "29/08/1972",
+      "source_page": 1,
+      "source_span": "Date of Birth : 29/08/1972",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "16/05/2022",
+      "source_page": 1,
+      "source_span": "Date of Issue : 16/05/2022",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "13/05/2032",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 13/05/2032",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": "Bhilai",
+      "source_page": 1,
+      "source_span": "Place of Issue : Bhilai",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 810,
+  "completion_tokens": 405,
+  "latency_s": 60.906428250003955,
+  "_cached_at": "2026-12-25T20:36:26"
+}

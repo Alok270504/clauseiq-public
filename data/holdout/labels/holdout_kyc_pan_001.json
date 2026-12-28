@@ -1,0 +1,31 @@
+{
+  "doc_id": "holdout_kyc_pan_001",
+  "doc_type": "kyc_pan",
+  "source_file": "holdout_kyc_pan_001.pdf",
+  "customer_id": "CUST0001",
+  "reference_name": "Aashi Mody",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [
+    "invalid_pan"
+  ],
+  "fields": {
+    "full_name": "Aashi Mody",
+    "father_name": null,
+    "date_of_birth": "28/05/1994",
+    "pan_number": "XXXXXX953Z"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {
+      "father_name": {
+        "printed": "NIL",
+        "wording": "Nil",
+        "from_defect": false
+      }
+    }
+  }
+}

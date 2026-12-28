@@ -1,0 +1,25 @@
+{
+  "doc_id": "holdout_kyc_passport_004",
+  "doc_type": "kyc_passport",
+  "source_file": "holdout_kyc_passport_004.pdf",
+  "customer_id": "CUST0016",
+  "reference_name": "P. C. Mutti",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "P. C. Mutti",
+    "passport_number": "XXXXXX53",
+    "date_of_birth": "15/06/1965",
+    "date_of_issue": "03/05/2021",
+    "date_of_expiry": "01/05/2031",
+    "place_of_issue": "Siliguri"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "initials",
+    "name_style": "capitals",
+    "passport_layout": "Last Name, then First Name",
+    "empty_fields": {}
+  }
+}

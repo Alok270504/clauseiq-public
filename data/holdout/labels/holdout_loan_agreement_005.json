@@ -1,0 +1,29 @@
+{
+  "doc_id": "holdout_loan_agreement_005",
+  "doc_type": "loan_agreement",
+  "source_file": "holdout_loan_agreement_005.pdf",
+  "customer_id": "CUST0035",
+  "reference_name": "Amrita Palla",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Ms. Amrita Palla",
+    "co_applicant_name": "Tara Kadakia",
+    "loan_account_number": "XXXXXXX9913",
+    "principal_amount": "Rs. 18,00,000",
+    "annual_interest_rate": "10.99% per annum",
+    "tenure_months": "48 months",
+    "emi_amount": "Rs. 46,513",
+    "sanction_date": "30/12/2025",
+    "bank_name": "Punjab National Bank",
+    "ifsc_code": "PUNB0F8KOY9"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "title",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

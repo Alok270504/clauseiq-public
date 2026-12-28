@@ -1,0 +1,8 @@
+{
+  "text": "Customer identification records must be retained for a period measured from the date the business relationship ends or the account is closed [rbi-kyc-05-records-retention, page 1, chunk 1]. A period of five years is commonly applied to both [rbi-kyc-05-records-retention, page 1, chunk 1]. Records must be retrievable in a form that can be produced to the regulator [rbi-kyc-05-records-retention, page 1, chunk 2].",
+  "parsed": null,
+  "prompt_tokens": 1034,
+  "completion_tokens": 118,
+  "latency_s": 27.37579054100206,
+  "_cached_at": "2026-10-11T22:19:24"
+}

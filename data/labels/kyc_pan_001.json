@@ -1,0 +1,17 @@
+{
+  "doc_id": "kyc_pan_001",
+  "doc_type": "kyc_pan",
+  "source_file": "kyc_pan_001.pdf",
+  "customer_id": "CUST0001",
+  "reference_name": "Advik Maharaj",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Advik Maharaj",
+    "father_name": "Charan Chahal",
+    "date_of_birth": "07/07/1969",
+    "pan_number": "XXXXXX935C"
+  },
+  "signals": {}
+}

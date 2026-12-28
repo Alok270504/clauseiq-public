@@ -1,0 +1,26 @@
+{
+  // One Worker on the free plan. Files in dist are served as they are. Only /api/* runs code.
+  // Never add a paid plan or a payment method: on the free plan, going over a limit is an error,
+  // not a bill.
+  "name": "clauseiq",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-04-01",
+  "assets": {
+    "directory": "dist",
+    "binding": "ASSETS",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  // The live feature: Cloudflare's models, and one small counter for the daily limits. The secret
+  // VISITOR_KEY is set with `wrangler secret put`, and in .dev.vars on this machine. Never in git.
+  "ai": { "binding": "AI", "remote": true },
+  "durable_objects": { "bindings": [{ "name": "LEDGER", "class_name": "Ledger" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Ledger"] }],
+  // One public address. Without the second line, every upload would also get an address of its own.
+  "workers_dev": true,
+  "preview_urls": false,
+  // Nothing a visitor does is recorded.
+  "observability": { "enabled": false },
+  "send_metrics": false
+}

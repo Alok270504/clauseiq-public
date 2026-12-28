@@ -1,0 +1,33 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Tanay Teerth Rau\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : Tanay Teerth Rau\",\n    \"confidence\": 1.0\n  },\n  \"father_name\": {\n    \"value\": \"Frado Doshi\",\n    \"source_page\": 1,\n    \"source_span\": \"Father's Name : Frado Doshi\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"18/01/1972\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 18/01/1972\",\n    \"confidence\": 1.0\n  },\n  \"pan_number\": {\n    \"value\": \"XXXXXX529O\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXXXX529O\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Tanay Teerth Rau",
+      "source_page": 1,
+      "source_span": "Name : Tanay Teerth Rau",
+      "confidence": 1.0
+    },
+    "father_name": {
+      "value": "Frado Doshi",
+      "source_page": 1,
+      "source_span": "Father's Name : Frado Doshi",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "18/01/1972",
+      "source_page": 1,
+      "source_span": "Date of Birth : 18/01/1972",
+      "confidence": 1.0
+    },
+    "pan_number": {
+      "value": "XXXXXX529O",
+      "source_page": 1,
+      "source_span": "XXXXXX529O",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 757,
+  "completion_tokens": 258,
+  "latency_s": 34.38739620799606,
+  "_cached_at": "2026-12-25T20:24:20"
+}

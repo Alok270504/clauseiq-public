@@ -1,0 +1,33 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"UDYATI MAHAL\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : UDYATI MAHAL\",\n    \"confidence\": 1.0\n  },\n  \"father_name\": {\n    \"value\": \"Not available\",\n    \"source_page\": 1,\n    \"source_span\": \"Father's Name : Not available\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"16/05/2004\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 16/05/2004\",\n    \"confidence\": 1.0\n  },\n  \"pan_number\": {\n    \"value\": \"XXXXXX709H\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXXXX709H\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "UDYATI MAHAL",
+      "source_page": 1,
+      "source_span": "Name : UDYATI MAHAL",
+      "confidence": 1.0
+    },
+    "father_name": {
+      "value": "Not available",
+      "source_page": 1,
+      "source_span": "Father's Name : Not available",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "16/05/2004",
+      "source_page": 1,
+      "source_span": "Date of Birth : 16/05/2004",
+      "confidence": 1.0
+    },
+    "pan_number": {
+      "value": "XXXXXX709H",
+      "source_page": 1,
+      "source_span": "XXXXXX709H",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 754,
+  "completion_tokens": 252,
+  "latency_s": 33.665209333004896,
+  "_cached_at": "2026-12-25T20:23:45"
+}

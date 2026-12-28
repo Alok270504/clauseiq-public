@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"ADVIK MAHARAJ\",\n    \"source_page\": 1,\n    \"source_span\": \"Given Name(s) : ADVIK\",\n    \"confidence\": 1.0\n  },\n  \"passport_number\": {\n    \"value\": \"XXXXXX00\",\n    \"source_page\": 1,\n    \"source_span\": \"Passport No. : XXXXXX00\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"07/07/1969\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 07/07/1969\",\n    \"confidence\": 1.0\n  },\n  \"date_of_issue\": {\n    \"value\": \"04/12/2021\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Issue : 04/12/2021\",\n    \"confidence\": 1.0\n  },\n  \"date_of_expiry\": {\n    \"value\": \"02/12/2031\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Expiry : 02/12/2031\",\n    \"confidence\": 1.0\n  },\n  \"place_of_issue\": {\n    \"value\": \"Ludhiana\",\n    \"source_page\": 1,\n    \"source_span\": \"Place of Issue : Ludhiana\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "ADVIK MAHARAJ",
+      "source_page": 1,
+      "source_span": "Given Name(s) : ADVIK",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX00",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX00",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "07/07/1969",
+      "source_page": 1,
+      "source_span": "Date of Birth : 07/07/1969",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "04/12/2021",
+      "source_page": 1,
+      "source_span": "Date of Issue : 04/12/2021",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "02/12/2031",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 02/12/2031",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": "Ludhiana",
+      "source_page": 1,
+      "source_span": "Place of Issue : Ludhiana",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 817,
+  "completion_tokens": 407,
+  "latency_s": 66.07610187500177,
+  "_cached_at": "2026-10-05T22:19:29"
+}

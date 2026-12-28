@@ -1,0 +1,116 @@
+{
+  "doc_id": "kyc_aadhaar_007",
+  "source_path": "data/raw/kyc_aadhaar_007.pdf",
+  "doc_type": "kyc_aadhaar",
+  "doc_type_label": "Aadhaar",
+  "classified_by": "rules",
+  "classifier_confidence": 0.9,
+  "fields": [
+    {
+      "name": "full_name",
+      "value": "Bhanumati Karnik",
+      "source_page": 1,
+      "source_span": "Name : Bhanumati Karnik",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": "name matches reference exactly",
+      "confidence": 1.0,
+      "required": true,
+      "kind": "name",
+      "entity_id": "name:fec73f0fd61c778b"
+    },
+    {
+      "name": "date_of_birth",
+      "value": "29/12/1960",
+      "source_page": 1,
+      "source_span": "Date of Birth : 29/12/1960",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 1.0,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "gender",
+      "value": "Female",
+      "source_page": 1,
+      "source_span": "PHOTO Gender : Female",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'text'",
+      "confidence": 0.9,
+      "required": false,
+      "kind": "text",
+      "entity_id": null
+    },
+    {
+      "name": "aadhaar_number",
+      "value": "XXXX XXXX 8241",
+      "source_page": 1,
+      "source_span": "XXXX XXXX 8241",
+      "llm_confidence": 0.9,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": "masked Aadhaar, last 4 digits present",
+      "confidence": 0.955,
+      "required": true,
+      "kind": "aadhaar",
+      "entity_id": null
+    },
+    {
+      "name": "address",
+      "value": "193C, Khanna Circle, Shivpuri, Delhi - 195885",
+      "source_page": 1,
+      "source_span": "Address\n193C, Khanna Circle, Shivpuri, Delhi - 195885",
+      "llm_confidence": 0.9,
+      "ocr_quality": 1.0,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'address'",
+      "confidence": 0.855,
+      "required": false,
+      "kind": "address",
+      "entity_id": "address:5d30d47bb6d42e8c"
+    }
+  ],
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 350,
+      "used_ocr": false,
+      "ocr_confidence": null,
+      "image_path": "data/pages/kyc_aadhaar_007/page_001.jpg",
+      "script": "Latin",
+      "language": "en",
+      "ocr_engine": null
+    }
+  ],
+  "document_confidence": 0.9581,
+  "requires_review": true,
+  "review_reasons": [
+    "the Aadhaar number printed on this document fails its Verhoeff checksum, so it is not a validly formed Aadhaar"
+  ],
+  "aadhaar_checksum_valid": false,
+  "mode": "ollama",
+  "model": "gemma3:4b",
+  "prompt_version": "extract_v1@1",
+  "git_sha": "dfe76cd",
+  "latency_s": 0.055,
+  "model_latency_s": 52.615,
+  "prompt_tokens": 757,
+  "completion_tokens": 335,
+  "cache_hit": true,
+  "errors": [],
+  "_label": {
+    "doc_type": "kyc_aadhaar",
+    "is_scanned": false,
+    "defects": [
+      "invalid_aadhaar_checksum"
+    ],
+    "customer_id": "CUST0016"
+  }
+}

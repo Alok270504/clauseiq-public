@@ -1,0 +1,37 @@
+{
+  "doc_id": "holdout_loan_agreement_009",
+  "doc_type": "loan_agreement",
+  "source_file": "holdout_loan_agreement_009.pdf",
+  "customer_id": "CUST0039",
+  "reference_name": "Jack Suresh",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [
+    "invalid_ifsc"
+  ],
+  "fields": {
+    "borrower_name": "JACK SURESH",
+    "co_applicant_name": null,
+    "loan_account_number": "XXXXXXX8402",
+    "principal_amount": "Rs. 4,00,000",
+    "annual_interest_rate": "13.95% per annum",
+    "tenure_months": "180 months",
+    "emi_amount": "Rs. 5,314",
+    "sanction_date": "20/09/2025",
+    "bank_name": "Bank of Baroda",
+    "ifsc_code": "BARB9RHLDA2"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "capitals",
+    "passport_layout": null,
+    "empty_fields": {
+      "co_applicant_name": {
+        "printed": "None",
+        "wording": "None",
+        "from_defect": false
+      }
+    }
+  }
+}

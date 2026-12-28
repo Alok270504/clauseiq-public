@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"borrower_name\": {\n    \"value\": \"Ria Chandran\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : Ria Chandran\",\n    \"confidence\": 1.0\n  },\n  \"co_applicant_name\": {\n    \"value\": null,\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name :\",\n    \"confidence\": 0.95\n  },\n  \"loan_account_number\": {\n    \"value\": \"XXXXXXX6153\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX6153\",\n    \"confidence\": 1.0\n  },\n  \"principal_amount\": {\n    \"value\": \"7,50,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 7,50,000\",\n    \"confidence\": 1.0\n  },\n  \"annual_interest_rate\": {\n    \"value\": \"10.07%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 10.07% per annum\",\n    \"confidence\": 1.0\n  },\n  \"tenure_months\": {\n    \"value\": \"180\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 180 months\",\n    \"confidence\": 1.0\n  },\n  \"emi_amount\": {\n    \"value\": \"11,733\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 11,733\",\n    \"confidence\": 1.0\n  },\n  \"sanction_date\": {\n    \"value\": \"03/01/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 03/01/2026\",\n    \"confidence\": 1.0\n  },\n  \"bank_name\": {\n    \"value\": \"Bank of Baroda\",\n    \"source_page\": 1,\n    \"source_span\": \"BANK OF BARODA\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"BARB096TEV8\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : BARB096TEV8\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Ria Chandran",
+      "source_page": 1,
+      "source_span": "Borrower Name : Ria Chandran",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": null,
+      "source_page": 1,
+      "source_span": "Co-Applicant Name :",
+      "confidence": 0.95
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX6153",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX6153",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "7,50,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 7,50,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "10.07%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 10.07% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "180",
+      "source_page": 1,
+      "source_span": "Tenure : 180 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "11,733",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 11,733",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "03/01/2026",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 03/01/2026",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "Bank of Baroda",
+      "source_page": 1,
+      "source_span": "BANK OF BARODA",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "BARB096TEV8",
+      "source_page": 1,
+      "source_span": "IFSC Code : BARB096TEV8",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1287,
+  "completion_tokens": 646,
+  "latency_s": 87.9318275419937,
+  "_cached_at": "2026-12-25T21:05:22"
+}

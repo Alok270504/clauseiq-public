@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Gayathri Lanka\",\n    \"source_page\": 1,\n    \"source_span\": \":Gayathri Lanka\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"02/02/1983\",\n    \"source_page\": 1,\n    \"source_span\": \":02/02/1983\",\n    \"confidence\": 1.0\n  },\n  \"gender\": {\n    \"value\": \"Female\",\n    \"source_page\": 1,\n    \"source_span\": \":Female\",\n    \"confidence\": 1.0\n  },\n  \"aadhaar_number\": {\n    \"value\": \"XXXX XXXX 5582\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXX XXXX 5582\",\n    \"confidence\": 0.9\n  },\n  \"address\": {\n    \"value\": \"213C,Muni Ganj,Dindigul,Telangana-607733\",\n    \"source_page\": 1,\n    \"source_span\": \"213C,Muni Ganj,Dindigul,Telangana-607733\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Gayathri Lanka",
+      "source_page": 1,
+      "source_span": ":Gayathri Lanka",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "02/02/1983",
+      "source_page": 1,
+      "source_span": ":02/02/1983",
+      "confidence": 1.0
+    },
+    "gender": {
+      "value": "Female",
+      "source_page": 1,
+      "source_span": ":Female",
+      "confidence": 1.0
+    },
+    "aadhaar_number": {
+      "value": "XXXX XXXX 5582",
+      "source_page": 1,
+      "source_span": "XXXX XXXX 5582",
+      "confidence": 0.9
+    },
+    "address": {
+      "value": "213C,Muni Ganj,Dindigul,Telangana-607733",
+      "source_page": 1,
+      "source_span": "213C,Muni Ganj,Dindigul,Telangana-607733",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 765,
+  "completion_tokens": 327,
+  "latency_s": 42.61587929200323,
+  "_cached_at": "2026-10-05T21:57:18"
+}

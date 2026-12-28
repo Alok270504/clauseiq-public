@@ -1,0 +1,37 @@
+{
+  "doc_id": "holdout_loan_agreement_007",
+  "doc_type": "loan_agreement",
+  "source_file": "holdout_loan_agreement_007.pdf",
+  "customer_id": "CUST0037",
+  "reference_name": "Chandani Memon",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [
+    "invalid_ifsc"
+  ],
+  "fields": {
+    "borrower_name": "Chandani Memon",
+    "co_applicant_name": null,
+    "loan_account_number": "XXXXXXX9409",
+    "principal_amount": "Rs. 12,00,000",
+    "annual_interest_rate": "12.03% per annum",
+    "tenure_months": "240 months",
+    "emi_amount": "Rs. 13,238",
+    "sanction_date": "22/09/2025",
+    "bank_name": "ICICI Bank",
+    "ifsc_code": "ICIC490UF63"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {
+      "co_applicant_name": {
+        "printed": "NA",
+        "wording": "N/A",
+        "from_defect": false
+      }
+    }
+  }
+}

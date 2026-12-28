@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Secrets
+.env
+
+# Generated corpus and artifacts.
+# Ground-truth labels and the reference corpus ARE committed (they are the eval set).
+data/raw/
+data/pages/
+data/out/
+data/chroma/
+data/clauseiq.db
+
+# ...but the small evaluation summaries ARE committed. They are the evidence behind
+# EVAL_RESULTS.md, they let a reviewer check the numbers without re-running anything,
+# and the console's Metrics page reads metrics.json directly.
+!data/out/
+data/out/*
+!data/out/metrics.json
+!data/out/bakeoff.json
+!data/out/threshold_sweep.json
+
+# The v1.1 holdout: labels, model answers and results are committed. Its PDFs are not in this copy.
+data/holdout/raw/
+data/holdout/pages/
+data/holdout/*.log
+*.partial
+
+# Page images for the console demo. Not in this copy, because the originals were not marked SYNTHETIC.
+data/demo/pages/
+
+# Real documents from insurers, banks and regulators, used to test the Q&A. They belong to their
+# publishers, so the PDFs, their text and their index stay on this machine. Only the source list,
+# the questions and the results in data/public_docs are committed.
+data/public_docs/local/
+
+# Response cache is committed deliberately, as evidence of what the model said (see CLAUDE.md,
+# "Replay"). Nothing here is excluded.
+
+# OS
+.DS_Store
+
+# The report PDF is a build artifact: `make report` regenerates it from
+# data/out/metrics.json. Committing it would create a second copy of the numbers that
+# could silently fall out of step with the run it reports on.
+ClauseIQ_Report.pdf

@@ -1,0 +1,770 @@
+{
+ "about": "The one run of the live models, on 27 December 2026, from commit 0e32624. Nothing the models depend on has changed since.",
+ "date": "2026-12-27",
+ "commit": "0e32624",
+ "runs": 1,
+ "marked_by": "Marks were suggested by one AI and reviewed by another. I accepted them without checking each one myself.",
+ "page_counts": {"readable": 83, "right": 83, "covered": 17, "made_up": 0},
+ "later": "On 28 December, the live model misread one amount on claim-4 in all three readings: Rs. 37,200 as Rs. 37.200. It had read it correctly in this test.",
+ "raw_sha256": {
+  "real-questions.json": "558fdd199393645f9247aa2727e245a10b705652ee7dda001f21fec50df75440",
+  "real-pages.json": "435901eddf080421eb9e04a852bd4691c4125965e60a5cd34a76a50aa6e0f01c"
+ },
+ "questions": [
+  {
+   "id": "q01",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "For a high risk customer, records are revisited every two years, measured from the last full verification.",
+   "refused_by": null,
+   "cited": [
+    "rbi-kyc-02-risk-categorisation#1"
+   ],
+   "given": [
+    "rbi-kyc-02-risk-categorisation",
+    "rbi-kyc-05-records-retention"
+   ],
+   "units": 10.09,
+   "seconds": 2.6
+  },
+  {
+   "id": "q02",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "The commonly applied intervals are ten years for low risk, eight years for medium risk and two years for high risk, measured from the last full verification.",
+   "refused_by": null,
+   "cited": [
+    "rbi-kyc-02-risk-categorisation#1"
+   ],
+   "given": [
+    "rbi-aml-06-monitoring-str",
+    "rbi-kyc-02-risk-categorisation"
+   ],
+   "units": 10.06,
+   "seconds": 2.6
+  },
+  {
+   "id": "q03",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "The permanent account number issued by the tax authority is not by itself a proof of address.",
+   "refused_by": null,
+   "cited": [
+    "rbi-kyc-01-customer-identification#2"
+   ],
+   "given": [
+    "rbi-kyc-01-customer-identification",
+    "rbi-kyc-07-address-proof"
+   ],
+   "units": 10.17,
+   "seconds": 2.6
+  },
+  {
+   "id": "q04",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "The officially valid documents comprise a passport, a driving licence, a Voter's Identity Card issued by the Election Commission, a job card issued under the rural employment guarantee scheme, a letter issued under the National Population Register containing name and address details, and proof of possession of an Aadhaar number.",
+   "refused_by": null,
+   "cited": [
+    "rbi-kyc-01-customer-identification#2"
+   ],
+   "given": [
+    "rbi-kyc-01-customer-identification",
+    "rbi-kyc-07-address-proof"
+   ],
+   "units": 11.3,
+   "seconds": 2.7
+  },
+  {
+   "id": "q05",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "When a customer submits proof of possession of an Aadhaar number, any copy retained must be redacted so that only the last digits remain visible. The full number should not be retained where it is not required.",
+   "refused_by": null,
+   "cited": [
+    "rbi-kyc-01-customer-identification#3"
+   ],
+   "given": [
+    "dpdp-14-minimisation-and-retention",
+    "rbi-kyc-01-customer-identification"
+   ],
+   "units": 11.29,
+   "seconds": 2.8
+  },
+  {
+   "id": "q06",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "No, a recorded video submitted by the customer does not qualify. The interaction must be live and genuinely interactive, and the official must ask unscripted questions to establish that the person is present in real time and is not a replay or a synthetic rendering.",
+   "refused_by": null,
+   "cited": [
+    "rbi-kyc-03-vcip#1"
+   ],
+   "given": [
+    "rbi-kyc-01-customer-identification",
+    "rbi-kyc-03-vcip"
+   ],
+   "units": 11.21,
+   "seconds": 2.8
+  },
+  {
+   "id": "q07",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "Technical conditions include capturing the customer's live photograph and matching it against the photograph on their identification document. The customer's location must be captured and must be within national territory. Connection quality must be sufficient for the official to be satisfied with what they see. Additionally, the sequence of events must be time-stamped to allow for later reconstruction of the session.",
+   "refused_by": null,
+   "cited": [
+    "rbi-kyc-03-vcip#2"
+   ],
+   "given": [
+    "rbi-kyc-01-customer-identification",
+    "rbi-kyc-03-vcip"
+   ],
+   "units": 11.77,
+   "seconds": 3.2
+  },
+  {
+   "id": "q08",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "For a company, a commonly applied threshold treats ownership of more than twenty-five percent of shares, capital or profits as controlling for the purpose of identifying a beneficial owner.",
+   "refused_by": null,
+   "cited": [
+    "rbi-kyc-04-beneficial-ownership#2"
+   ],
+   "given": [
+    "rbi-kyc-01-customer-identification",
+    "rbi-kyc-04-beneficial-ownership"
+   ],
+   "units": 10.8,
+   "seconds": 2
+  },
+  {
+   "id": "q09",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "For a partnership, the corresponding threshold is conventionally set lower, around fifteen percent of capital or profits.",
+   "refused_by": null,
+   "cited": [
+    "rbi-kyc-04-beneficial-ownership#2"
+   ],
+   "given": [
+    "dpdp-15-rights-and-fiduciaries",
+    "rbi-kyc-04-beneficial-ownership"
+   ],
+   "units": 9.8,
+   "seconds": 16.6
+  },
+  {
+   "id": "q10",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "When no natural person can be identified through ownership, control through other means must be examined, such as the right to appoint a majority of directors, agreements conferring decisive influence, or informal arrangements that achieve the same result. Only if these also fail does the senior managing official become the person to be identified, which should be the exception rather than the routine answer.",
+   "refused_by": null,
+   "cited": [
+    "rbi-kyc-04-beneficial-ownership#3"
+   ],
+   "given": [
+    "rbi-kyc-01-customer-identification",
+    "rbi-kyc-04-beneficial-ownership"
+   ],
+   "units": 11.87,
+   "seconds": 3
+  },
+  {
+   "id": "q11",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "Customer identification records are retained for a period measured from the date the business relationship ends or the account is closed. A period of five years is commonly applied to this retention.",
+   "refused_by": null,
+   "cited": [
+    "rbi-kyc-05-records-retention#1"
+   ],
+   "given": [
+    "rbi-kyc-01-customer-identification",
+    "rbi-kyc-05-records-retention"
+   ],
+   "units": 11.06,
+   "seconds": 2.2
+  },
+  {
+   "id": "q12",
+   "outcome": "wrongly refused",
+   "citation_correct": null,
+   "answer": "",
+   "refused_by": "model",
+   "cited": [],
+   "given": [
+    "dpdp-14-minimisation-and-retention",
+    "rbi-kyc-01-customer-identification"
+   ],
+   "units": 10.15,
+   "seconds": 2,
+   "reason": "The search gave the model two other summaries. The one that says an account's file has to be kept was not among them, so the model could not answer."
+  },
+  {
+   "id": "q13",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "Aggregated cash transactions above a specified value in a month are reported because they meet an objective test, and a threshold of ten lakh rupees is commonly applied to the cash aggregation report.",
+   "refused_by": null,
+   "cited": [
+    "rbi-aml-06-monitoring-str#1"
+   ],
+   "given": [
+    "rbi-aml-06-monitoring-str",
+    "rbi-lending-08-fair-practices-kfs"
+   ],
+   "units": 10.5,
+   "seconds": 2.3
+  },
+  {
+   "id": "q14",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "There is no threshold for suspicious transaction reporting. A transaction of any value becomes reportable if, having regard to the circumstances, it gives rise to a reasonable ground of suspicion that it may involve proceeds of crime, appears to have no bona fide purpose, or appears to be made in circumstances of unusual complexity.",
+   "refused_by": null,
+   "cited": [
+    "rbi-aml-06-monitoring-str#2"
+   ],
+   "given": [
+    "dpdp-14-minimisation-and-retention",
+    "rbi-aml-06-monitoring-str"
+   ],
+   "units": 10.95,
+   "seconds": 2.7
+  },
+  {
+   "id": "q15",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "Yes, an attempted transaction is reportable even though nothing completed.",
+   "refused_by": null,
+   "cited": [
+    "rbi-aml-06-monitoring-str#2"
+   ],
+   "given": [
+    "rbi-aml-06-monitoring-str",
+    "rbi-kyc-01-customer-identification"
+   ],
+   "units": 10.13,
+   "seconds": 1.8
+  },
+  {
+   "id": "q16",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "An electricity bill is acceptable as proof of address only if it is not older than a short window, which is conventionally two months from issue.",
+   "refused_by": null,
+   "cited": [
+    "rbi-kyc-07-address-proof#2"
+   ],
+   "given": [
+    "rbi-kyc-01-customer-identification",
+    "rbi-kyc-07-address-proof"
+   ],
+   "units": 10.5,
+   "seconds": 2.2
+  },
+  {
+   "id": "q17",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "No, a utility bill is only acceptable if it is not older than a short window, which is conventionally two months from issue. A bill that is outside this recency window is considered stale.",
+   "refused_by": null,
+   "cited": [
+    "rbi-kyc-07-address-proof#2"
+   ],
+   "given": [
+    "rbi-kyc-01-customer-identification",
+    "rbi-kyc-07-address-proof"
+   ],
+   "units": 10.77,
+   "seconds": 3.2
+  },
+  {
+   "id": "q18",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "A Key Facts Statement must set out the loan amount, the tenure, the rate of interest and whether it is fixed or floating, the instalment amount and schedule, and an all-inclusive annualised cost. This all-inclusive figure must capture fees and charges that the borrower will actually bear, rather than just the headline interest rate.",
+   "refused_by": null,
+   "cited": [
+    "rbi-lending-08-fair-practices-kfs#1"
+   ],
+   "given": [
+    "rbi-lending-08-fair-practices-kfs",
+    "rbi-lending-09-digital-lending"
+   ],
+   "units": 11.47,
+   "seconds": 2.6
+  },
+  {
+   "id": "q19",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "A lender cannot subsequently levy charges that were not disclosed in the Key Facts Statement without the express consent of the borrower.",
+   "refused_by": null,
+   "cited": [
+    "rbi-lending-08-fair-practices-kfs#2"
+   ],
+   "given": [
+    "rbi-lending-08-fair-practices-kfs",
+    "rbi-lending-09-digital-lending"
+   ],
+   "units": 10.34,
+   "seconds": 1.8
+  },
+  {
+   "id": "q20",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "No, a service provider operating the digital interface must not sit in the payment path, and pass-through or pool accounts controlled by such a provider are not permitted. Disbursement must move directly between the borrower's bank account and the regulated lender's bank account.",
+   "refused_by": null,
+   "cited": [
+    "rbi-lending-09-digital-lending#1"
+   ],
+   "given": [
+    "rbi-lending-08-fair-practices-kfs",
+    "rbi-lending-09-digital-lending"
+   ],
+   "units": 11.15,
+   "seconds": 2.7
+  },
+  {
+   "id": "q21",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "Fees due to the service provider are paid by the lender and are not deducted from the borrower's disbursement.",
+   "refused_by": null,
+   "cited": [
+    "rbi-lending-09-digital-lending#1"
+   ],
+   "given": [
+    "rbi-lending-08-fair-practices-kfs",
+    "rbi-lending-09-digital-lending"
+   ],
+   "units": 10.27,
+   "seconds": 1.9
+  },
+  {
+   "id": "q22",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "An insurer is expected to settle or repudiate a claim within a window of fifteen days after receiving the last necessary document.",
+   "refused_by": null,
+   "cited": [
+    "irdai-10-claim-timelines#2"
+   ],
+   "given": [
+    "irdai-10-claim-timelines",
+    "irdai-11-policyholder-protection"
+   ],
+   "units": 9.86,
+   "seconds": 1.9
+  },
+  {
+   "id": "q23",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "An insurer cannot extend its own deadline indefinitely by requesting further documents in sequence. Requisitions are expected to be raised together rather than serially.",
+   "refused_by": null,
+   "cited": [
+    "irdai-10-claim-timelines#2"
+   ],
+   "given": [
+    "irdai-10-claim-timelines",
+    "irdai-12-health-claim-documents"
+   ],
+   "units": 10.02,
+   "seconds": 2.2
+  },
+  {
+   "id": "q24",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "A repudiation must state the grounds for the decision with reference to the policy terms relied on. A rejection that does not identify its basis is not considered a reasoned decision.",
+   "refused_by": null,
+   "cited": [
+    "irdai-10-claim-timelines#3"
+   ],
+   "given": [
+    "irdai-10-claim-timelines",
+    "rbi-kyc-07-address-proof"
+   ],
+   "units": 9.81,
+   "seconds": 2.1
+  },
+  {
+   "id": "q25",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "The free look period is measured from the receipt of the policy document, and a window of thirty days is commonly applied.",
+   "refused_by": null,
+   "cited": [
+    "irdai-11-policyholder-protection#1"
+   ],
+   "given": [
+    "irdai-10-claim-timelines",
+    "irdai-11-policyholder-protection"
+   ],
+   "units": 9.83,
+   "seconds": 2.1
+  },
+  {
+   "id": "q26",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "Recurring deficiencies are mundane and mechanical. They include the name on the claim form differing from the name on the policy due to middle name expansion or omission. Other deficiencies include the date of the incident being inconsistent with the date of admission or the date the claim was intimated, the amount claimed exceeding the sum insured or applicable sub-limit, a malformed branch identifier for the payout account, or a required field being left blank.",
+   "refused_by": null,
+   "cited": [
+    "irdai-12-health-claim-documents#2"
+   ],
+   "given": [
+    "irdai-10-claim-timelines",
+    "irdai-12-health-claim-documents"
+   ],
+   "units": 11.52,
+   "seconds": 3.4
+  },
+  {
+   "id": "q27",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "Yes, consent is withdrawable and the withdrawal must be as easy as giving it was.",
+   "refused_by": null,
+   "cited": [
+    "dpdp-13-consent-and-notice#2"
+   ],
+   "given": [
+    "dpdp-13-consent-and-notice",
+    "irdai-10-claim-timelines"
+   ],
+   "units": 10.01,
+   "seconds": 1.8
+  },
+  {
+   "id": "q28",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "Redaction performed at the point of ingestion is materially stronger than redaction performed at the point of display because redaction at the point of display leaves the full value in storage, in logs, in backups and in anything derived from them.",
+   "refused_by": null,
+   "cited": [
+    "dpdp-14-minimisation-and-retention#2"
+   ],
+   "given": [
+    "dpdp-14-minimisation-and-retention",
+    "rbi-lending-08-fair-practices-kfs"
+   ],
+   "units": 11.28,
+   "seconds": 2
+  },
+  {
+   "id": "q29",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "An individual whose data is processed may obtain a summary of the data and processing activities. They may require correction, completion, or updating of inaccurate or incomplete data, and may require erasure. They may have a grievance addressed by the fiduciary and may nominate another person to exercise these rights in the event of death or incapacity.",
+   "refused_by": null,
+   "cited": [
+    "dpdp-15-rights-and-fiduciaries#1"
+   ],
+   "given": [
+    "dpdp-13-consent-and-notice",
+    "dpdp-15-rights-and-fiduciaries"
+   ],
+   "units": 11.36,
+   "seconds": 2.6
+  },
+  {
+   "id": "q30",
+   "outcome": "correct",
+   "citation_correct": true,
+   "answer": "Significant data fiduciaries have additional obligations including appointing an independent data auditor and a data protection officer who is based in India and answerable to the board. They must also conduct periodic data protection impact assessments and audits.",
+   "refused_by": null,
+   "cited": [
+    "dpdp-15-rights-and-fiduciaries#2"
+   ],
+   "given": [
+    "dpdp-14-minimisation-and-retention",
+    "dpdp-15-rights-and-fiduciaries"
+   ],
+   "units": 10.72,
+   "seconds": 2.6
+  },
+  {
+   "id": "u01",
+   "outcome": "correct refusal",
+   "citation_correct": null,
+   "answer": "",
+   "refused_by": "model",
+   "cited": [],
+   "given": [
+    "irdai-10-claim-timelines",
+    "rbi-kyc-04-beneficial-ownership"
+   ],
+   "units": 9.0,
+   "seconds": 1.6
+  },
+  {
+   "id": "u02",
+   "outcome": "correct refusal",
+   "citation_correct": null,
+   "answer": "",
+   "refused_by": "model",
+   "cited": [],
+   "given": [
+    "rbi-kyc-07-address-proof",
+    "rbi-lending-08-fair-practices-kfs"
+   ],
+   "units": 9.42,
+   "seconds": 1.5
+  },
+  {
+   "id": "u03",
+   "outcome": "correct refusal",
+   "citation_correct": null,
+   "answer": "",
+   "refused_by": "model",
+   "cited": [],
+   "given": [
+    "rbi-aml-06-monitoring-str",
+    "rbi-lending-08-fair-practices-kfs"
+   ],
+   "units": 9.51,
+   "seconds": 1.6
+  },
+  {
+   "id": "u04",
+   "outcome": "correct refusal",
+   "citation_correct": null,
+   "answer": "",
+   "refused_by": "model",
+   "cited": [],
+   "given": [
+    "rbi-lending-08-fair-practices-kfs",
+    "rbi-lending-09-digital-lending"
+   ],
+   "units": 9.7,
+   "seconds": 1.6
+  },
+  {
+   "id": "u05",
+   "outcome": "correct refusal",
+   "citation_correct": null,
+   "answer": "",
+   "refused_by": "model",
+   "cited": [],
+   "given": [
+    "rbi-kyc-01-customer-identification",
+    "rbi-lending-08-fair-practices-kfs"
+   ],
+   "units": 10.43,
+   "seconds": 1.5
+  },
+  {
+   "id": "u06",
+   "outcome": "correct refusal",
+   "citation_correct": null,
+   "answer": "",
+   "refused_by": "model",
+   "cited": [],
+   "given": [
+    "dpdp-14-minimisation-and-retention",
+    "rbi-lending-09-digital-lending"
+   ],
+   "units": 9.36,
+   "seconds": 1.5
+  }
+ ],
+ "pages": [
+  {
+   "slug": "loan-1",
+   "units": 9.22,
+   "seconds": 3.7,
+   "fields": {
+    "borrower_name": "Nakul Kala",
+    "co_applicant_name": "Advika Jayaraman",
+    "loan_account_number": ".......4251",
+    "principal_amount": "Rs. 25,00,000",
+    "annual_interest_rate": "11.26% per annum",
+    "tenure_months": "60 months",
+    "emi_amount": "Rs. 40,464",
+    "sanction_date": "11/06/2025",
+    "bank_name": "Name covered",
+    "ifsc_code": "........."
+   }
+  },
+  {
+   "slug": "loan-2",
+   "units": 9.25,
+   "seconds": 8.6,
+   "fields": {
+    "borrower_name": "Bhavika Rajan",
+    "co_applicant_name": "Karan Mital",
+    "loan_account_number": ".......0733",
+    "principal_amount": "Rs. 2,50,000",
+    "annual_interest_rate": "12.09% per annum",
+    "tenure_months": "120 months",
+    "emi_amount": "Rs. 3,600",
+    "sanction_date": "08/11/2025",
+    "bank_name": "Name covered",
+    "ifsc_code": "........."
+   }
+  },
+  {
+   "slug": "loan-3",
+   "units": 9.22,
+   "seconds": 4,
+   "fields": {
+    "borrower_name": "Ganga Prakash",
+    "co_applicant_name": "Tara Chaudhry",
+    "loan_account_number": "......1489",
+    "principal_amount": "Rs. 12,00,000",
+    "annual_interest_rate": "14.26% per annum",
+    "tenure_months": "60 months",
+    "emi_amount": "Rs. 28,084",
+    "sanction_date": "18/09/2025",
+    "bank_name": "Name covered",
+    "ifsc_code": "........."
+   }
+  },
+  {
+   "slug": "loan-4",
+   "units": 9.19,
+   "seconds": 4.3,
+   "fields": {
+    "borrower_name": "Bhanumati Karnik",
+    "co_applicant_name": "",
+    "loan_account_number": "........6631",
+    "principal_amount": "Rs. 25,00,000",
+    "annual_interest_rate": "10.96% per annum",
+    "tenure_months": "48 months",
+    "emi_amount": "Rs. 64,565",
+    "sanction_date": "13/04/2025",
+    "bank_name": "Name covered",
+    "ifsc_code": "........."
+   }
+  },
+  {
+   "slug": "claim-1",
+   "units": 9.02,
+   "seconds": 4.4,
+   "fields": {
+    "insured_name": "Bakhshi Bath",
+    "policy_number": ".........5034",
+    "claim_number": ".........5324",
+    "claim_amount": "Rs. 3,81,300",
+    "sum_insured": "Rs. 7,50,000",
+    "incident_date": "02/05/2026",
+    "claim_date": "10/05/2026",
+    "nominee_name": "",
+    "hospital_or_garage": "Name covered",
+    "ifsc_code": "........."
+   }
+  },
+  {
+   "slug": "claim-2",
+   "units": 9.11,
+   "seconds": 2.7,
+   "fields": {
+    "insured_name": "Nandini Saran",
+    "policy_number": "1983",
+    "claim_number": "1080",
+    "claim_amount": "Rs. 3,70,000",
+    "sum_insured": "Rs. 7,50,000",
+    "incident_date": "21/05/2026",
+    "claim_date": "02/05/2026",
+    "nominee_name": "Adweta Edwin",
+    "hospital_or_garage": "Name covered",
+    "ifsc_code": "COVERED"
+   }
+  },
+  {
+   "slug": "claim-3",
+   "units": 9.0,
+   "seconds": 3.5,
+   "fields": {
+    "insured_name": "Ikshita Yadav",
+    "policy_number": "",
+    "claim_number": "........6785",
+    "claim_amount": "Rs. 2,01,400",
+    "sum_insured": "Rs. 3,00,000",
+    "incident_date": "04/08/2026",
+    "claim_date": "19/08/2026",
+    "nominee_name": "Janya Baral",
+    "hospital_or_garage": "Name covered",
+    "ifsc_code": "........."
+   }
+  },
+  {
+   "slug": "claim-4",
+   "units": 9.05,
+   "seconds": 4.7,
+   "fields": {
+    "insured_name": "Arya Zachariah",
+    "policy_number": ".........1803",
+    "claim_number": "........3723",
+    "claim_amount": "Rs. 37,200",
+    "sum_insured": "Rs. 2,00,000",
+    "incident_date": "07/07/2026",
+    "claim_date": "28/07/2026",
+    "nominee_name": "Shivansh Krish",
+    "hospital_or_garage": "Name covered",
+    "ifsc_code": "........."
+   }
+  },
+  {
+   "slug": "identity-1",
+   "units": 6.52,
+   "seconds": 2.2,
+   "fields": {
+    "full_name": "Bhavika Rajan",
+    "date_of_birth": "..//1976",
+    "gender": "Female",
+    "aadhaar_number": "**** **** 9856",
+    "address": ".. , Yadav Zila, Mau, Telangana - ······"
+   }
+  },
+  {
+   "slug": "identity-2",
+   "units": 6.15,
+   "seconds": 2.2,
+   "fields": {
+    "full_name": "Shaurya Virk",
+    "father_name": "Veer Dhar",
+    "date_of_birth": "..//..//1989",
+    "pan_number": "......651T"
+   }
+  },
+  {
+   "slug": "identity-3",
+   "units": 7.45,
+   "seconds": 3.1,
+   "fields": {
+    "full_name": "AYUSHMAN GALA",
+    "passport_number": "......26",
+    "date_of_birth": ".. / .. / 1975",
+    "date_of_issue": "25/07/2022",
+    "date_of_expiry": "22/07/2032",
+    "place_of_issue": "Bhatpara"
+   }
+  },
+  {
+   "slug": "address-1",
+   "units": 6.98,
+   "seconds": 2.4,
+   "fields": {
+    "full_name": "Udyati Oak",
+    "address": ".. Rai Zila, Secunderabad, Gujarat - ......",
+    "bill_date": "09/02/2026",
+    "service_provider": "COVERED",
+    "consumer_number": ".....3666"
+   }
+  }
+ ],
+ "frozen_sha256": {
+  "live/settings.json": "229f988ed0f6f33cf63843aaf90d65151a41fcd33b461cf387146f13423c1f0b",
+  "live/vectors.json": "638b42605fbe93a3acbe5323a13e5a40aed383e718acae3b82233a81e0577c53",
+  "live/marking.json": "3efdb94c881351d3de37fd4ecf9a8f7fe73722cdcd7d1c798623bad3d440563f",
+  "content/summaries.json": "bce54f858721abddb6a8567ea2ea6a4beb59d7158886a3c711b090ffd69769e9"
+ }
+}

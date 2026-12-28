@@ -1,0 +1,11 @@
+.venv/
+.git/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/raw/
+data/pages/
+data/out/
+data/chroma/
+data/clauseiq.db
+.env

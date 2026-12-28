@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"insured_name\": {\n    \"value\": \"AYUSH SEN SHARMA\",\n    \"source_page\": 1,\n    \"source_span\": \"Name of Insured : AYUSH SEN SHARMA\",\n    \"confidence\": 1.0\n  },\n  \"policy_number\": {\n    \"value\": \"POL/77/7157984\",\n    \"source_page\": 1,\n    \"source_span\": \"Policy Number : POL/77/7157984\",\n    \"confidence\": 1.0\n  },\n  \"claim_number\": {\n    \"value\": \"CLM2026424726\",\n    \"source_page\": 1,\n    \"source_span\": \"Claim Number : CLM2026424726\",\n    \"confidence\": 1.0\n  },\n  \"claim_amount\": {\n    \"value\": \"1,10,600\",\n    \"source_page\": 1,\n    \"source_span\": \"Amount Claimed : Rs. 1,10,600\",\n    \"confidence\": 1.0\n  },\n  \"sum_insured\": {\n    \"value\": \"2,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sum Insured : Rs. 2,00,000\",\n    \"confidence\": 1.0\n  },\n  \"incident_date\": {\n    \"value\": \"31/07/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Incident : 31/07/2026\",\n    \"confidence\": 1.0\n  },\n  \"claim_date\": {\n    \"value\": \"05/08/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Claim Intimation : 05/08/2026\",\n    \"confidence\": 1.0\n  },\n  \"nominee_name\": {\n    \"value\": null,\n    \"source_page\": 1,\n    \"source_span\": \"Nominee :\",\n    \"confidence\": 0.9\n  },\n  \"hospital_or_garage\": {\n    \"value\": \"Prime Car Care\",\n    \"source_page\": 1,\n    \"source_span\": \"Repairing Garage : Prime Car Care\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"UTIB0HQ66XA\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : UTIB0HQ66XA\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "insured_name": {
+      "value": "AYUSH SEN SHARMA",
+      "source_page": 1,
+      "source_span": "Name of Insured : AYUSH SEN SHARMA",
+      "confidence": 1.0
+    },
+    "policy_number": {
+      "value": "POL/77/7157984",
+      "source_page": 1,
+      "source_span": "Policy Number : POL/77/7157984",
+      "confidence": 1.0
+    },
+    "claim_number": {
+      "value": "CLM2026424726",
+      "source_page": 1,
+      "source_span": "Claim Number : CLM2026424726",
+      "confidence": 1.0
+    },
+    "claim_amount": {
+      "value": "1,10,600",
+      "source_page": 1,
+      "source_span": "Amount Claimed : Rs. 1,10,600",
+      "confidence": 1.0
+    },
+    "sum_insured": {
+      "value": "2,00,000",
+      "source_page": 1,
+      "source_span": "Sum Insured : Rs. 2,00,000",
+      "confidence": 1.0
+    },
+    "incident_date": {
+      "value": "31/07/2026",
+      "source_page": 1,
+      "source_span": "Date of Incident : 31/07/2026",
+      "confidence": 1.0
+    },
+    "claim_date": {
+      "value": "05/08/2026",
+      "source_page": 1,
+      "source_span": "Date of Claim Intimation : 05/08/2026",
+      "confidence": 1.0
+    },
+    "nominee_name": {
+      "value": null,
+      "source_page": 1,
+      "source_span": "Nominee :",
+      "confidence": 0.9
+    },
+    "hospital_or_garage": {
+      "value": "Prime Car Care",
+      "source_page": 1,
+      "source_span": "Repairing Garage : Prime Car Care",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "UTIB0HQ66XA",
+      "source_page": 1,
+      "source_span": "IFSC Code : UTIB0HQ66XA",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1047,
+  "completion_tokens": 665,
+  "latency_s": 89.8126241659993,
+  "_cached_at": "2026-12-25T20:06:24"
+}

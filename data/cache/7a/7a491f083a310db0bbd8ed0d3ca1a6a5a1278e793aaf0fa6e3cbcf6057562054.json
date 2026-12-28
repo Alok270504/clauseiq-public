@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"insured_name\": {\n    \"value\": \"Tanish Rastogi\",\n    \"source_page\": 1,\n    \"source_span\": \"Name of Insured : Tanish Rastogi\",\n    \"confidence\": 1.0\n  },\n  \"policy_number\": {\n    \"value\": \"POL/69/7358385\",\n    \"source_page\": 1,\n    \"source_span\": \"Policy Number : POL/69/7358385\",\n    \"confidence\": 1.0\n  },\n  \"claim_number\": {\n    \"value\": \"CLM2026452737\",\n    \"source_page\": 1,\n    \"source_span\": \"Claim Number : CLM2026452737\",\n    \"confidence\": 1.0\n  },\n  \"claim_amount\": {\n    \"value\": \"1,83,500\",\n    \"source_page\": 1,\n    \"source_span\": \"Amount Claimed : Rs. 1,83,500\",\n    \"confidence\": 1.0\n  },\n  \"sum_insured\": {\n    \"value\": \"3,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sum Insured : Rs. 3,00,000\",\n    \"confidence\": 1.0\n  },\n  \"incident_date\": {\n    \"value\": \"01/09/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Incident : 01/09/2026\",\n    \"confidence\": 1.0\n  },\n  \"claim_date\": {\n    \"value\": \"11/09/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Claim Intimation : 11/09/2026\",\n    \"confidence\": 1.0\n  },\n  \"nominee_name\": {\n    \"value\": \"Pallavi Malhotra\",\n    \"source_page\": 1,\n    \"source_span\": \"Nominee : Pallavi Malhotra\",\n    \"confidence\": 1.0\n  },\n  \"hospital_or_garage\": {\n    \"value\": \"Kumar Motors Service Centre\",\n    \"source_page\": 1,\n    \"source_span\": \"Repairing Garage : Kumar Motors Service Centre\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"BARB0NQ65QD\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : BARB0NQ65QD\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "insured_name": {
+      "value": "Tanish Rastogi",
+      "source_page": 1,
+      "source_span": "Name of Insured : Tanish Rastogi",
+      "confidence": 1.0
+    },
+    "policy_number": {
+      "value": "POL/69/7358385",
+      "source_page": 1,
+      "source_span": "Policy Number : POL/69/7358385",
+      "confidence": 1.0
+    },
+    "claim_number": {
+      "value": "CLM2026452737",
+      "source_page": 1,
+      "source_span": "Claim Number : CLM2026452737",
+      "confidence": 1.0
+    },
+    "claim_amount": {
+      "value": "1,83,500",
+      "source_page": 1,
+      "source_span": "Amount Claimed : Rs. 1,83,500",
+      "confidence": 1.0
+    },
+    "sum_insured": {
+      "value": "3,00,000",
+      "source_page": 1,
+      "source_span": "Sum Insured : Rs. 3,00,000",
+      "confidence": 1.0
+    },
+    "incident_date": {
+      "value": "01/09/2026",
+      "source_page": 1,
+      "source_span": "Date of Incident : 01/09/2026",
+      "confidence": 1.0
+    },
+    "claim_date": {
+      "value": "11/09/2026",
+      "source_page": 1,
+      "source_span": "Date of Claim Intimation : 11/09/2026",
+      "confidence": 1.0
+    },
+    "nominee_name": {
+      "value": "Pallavi Malhotra",
+      "source_page": 1,
+      "source_span": "Nominee : Pallavi Malhotra",
+      "confidence": 1.0
+    },
+    "hospital_or_garage": {
+      "value": "Kumar Motors Service Centre",
+      "source_page": 1,
+      "source_span": "Repairing Garage : Kumar Motors Service Centre",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "BARB0NQ65QD",
+      "source_page": 1,
+      "source_span": "IFSC Code : BARB0NQ65QD",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1054,
+  "completion_tokens": 671,
+  "latency_s": 272.6648922910099,
+  "_cached_at": "2026-10-11T21:38:52"
+}

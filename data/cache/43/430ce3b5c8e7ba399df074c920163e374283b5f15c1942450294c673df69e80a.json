@@ -1,0 +1,8 @@
+{
+  "text": "Redaction performed at the point of ingestion is stronger than redaction performed at the point of display [dpdp-14-minimisation-and-retention, page 1, chunk 2] because it prevents the full value from being stored in places like logs, backups, and derived data. This contrasts with redaction at display, which leaves the full value in storage [dpdp-14-minimisation-and-retention, page 1, chunk 2].",
+  "parsed": null,
+  "prompt_tokens": 1081,
+  "completion_tokens": 101,
+  "latency_s": 47.09394737498951,
+  "_cached_at": "2026-10-11T22:27:23"
+}

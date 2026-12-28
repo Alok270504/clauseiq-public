@@ -1,0 +1,6 @@
+# Read by every `streamlit run` started from this folder.
+[server]
+# Reachable from this machine only. The console has no login, and shows and approves the same
+# documents as the API. Streamlit would otherwise listen on every network interface. Docker
+# and the hosted demo pass their own --server.address, which wins over this.
+address = "127.0.0.1"

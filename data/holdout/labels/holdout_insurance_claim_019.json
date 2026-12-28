@@ -1,0 +1,35 @@
+{
+  "doc_id": "holdout_insurance_claim_019",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_019.pdf",
+  "customer_id": "CUST0069",
+  "reference_name": "L. G. Dada",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "L. G. Dada",
+    "policy_number": "POL/69/9934170",
+    "claim_number": "CLM2026216142",
+    "claim_amount": "Rs. 1,48,600",
+    "sum_insured": "Rs. 5,00,000",
+    "incident_date": "21/09/2026",
+    "claim_date": "14/10/2026",
+    "nominee_name": null,
+    "hospital_or_garage": "Kumar Motors Service Centre",
+    "ifsc_code": "KKBK0Q1GXMH"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "initials",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {
+      "nominee_name": {
+        "printed": "NIL",
+        "wording": "Nil",
+        "from_defect": false
+      }
+    }
+  }
+}

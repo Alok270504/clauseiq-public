@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"borrower_name\": {\n    \"value\": \"URISHILLA SENGUPTA\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : URISHILLA SENGUPTA\",\n    \"confidence\": 1.0\n  },\n  \"co_applicant_name\": {\n    \"value\": \"Amara Misra\",\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name : Amara Misra\",\n    \"confidence\": 1.0\n  },\n  \"loan_account_number\": {\n    \"value\": \"XXXXXXX7102\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX7102\",\n    \"confidence\": 1.0\n  },\n  \"principal_amount\": {\n    \"value\": \"18,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 18,00,000\",\n    \"confidence\": 1.0\n  },\n  \"annual_interest_rate\": {\n    \"value\": \"8.61%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 8.61% per annum\",\n    \"confidence\": 1.0\n  },\n  \"tenure_months\": {\n    \"value\": \"84\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 84 months\",\n    \"confidence\": 1.0\n  },\n  \"emi_amount\": {\n    \"value\": \"28,605\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 28,605\",\n    \"confidence\": 1.0\n  },\n  \"sanction_date\": {\n    \"value\": \"26/08/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 26/08/2026\",\n    \"confidence\": 1.0\n  },\n  \"bank_name\": {\n    \"value\": \"Axis Bank\",\n    \"source_page\": 1,\n    \"source_span\": \"AXIS BANK\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"UTIB2HHBKI3\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : UTIB2HHBKI3\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "borrower_name": {
+      "value": "URISHILLA SENGUPTA",
+      "source_page": 1,
+      "source_span": "Borrower Name : URISHILLA SENGUPTA",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "Amara Misra",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : Amara Misra",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX7102",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX7102",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "18,00,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 18,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "8.61%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 8.61% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "84",
+      "source_page": 1,
+      "source_span": "Tenure : 84 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "28,605",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 28,605",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "26/08/2026",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 26/08/2026",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "Axis Bank",
+      "source_page": 1,
+      "source_span": "AXIS BANK",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "UTIB2HHBKI3",
+      "source_page": 1,
+      "source_span": "IFSC Code : UTIB2HHBKI3",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1288,
+  "completion_tokens": 653,
+  "latency_s": 97.429143207999,
+  "_cached_at": "2026-12-25T20:59:07"
+}

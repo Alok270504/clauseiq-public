@@ -1,0 +1,368 @@
+# ClauseIQ configuration. Single source of truth for every tunable.
+# Anything a reviewer might ask "why that number?" about lives here, not in code.
+
+project:
+  name: ClauseIQ
+  seed: 42                       # global RNG seed: corpus generation AND inference
+
+paths:
+  raw: data/raw                  # generated PDFs
+  labels: data/labels            # ground-truth JSON, one per document
+  reference: data/reference      # regulation-style summaries for the RAG corpus
+  cache: data/cache              # LLM response cache (committed; enables offline replay)
+  pages: data/pages              # rasterized page images
+  out: data/out                  # extraction results
+  chroma: data/chroma            # vector store
+  db: data/clauseiq.db           # audit log + review queue (SQLite)
+  qa_set: data/qa_set.json       # labelled RAG question set
+  # The test on real public documents. Everything under local/ is ignored by git.
+  public_docs_sources: data/public_docs/sources.json
+  public_docs_pdf: data/public_docs/local/pdf
+  public_docs_ocr: data/public_docs/local/ocr
+  public_docs_tessdata: data/public_docs/local/tessdata
+  public_docs_index: data/public_docs/local/index
+  public_docs_questions: data/public_docs/questions.json
+  public_docs_run: data/public_docs/local/run
+  public_docs_results: data/public_docs/results.json   # marks and counts, committed
+
+demo:
+  # Public read-only demo mode. Off by default; a deployment turns it on with
+  # CLAUSEIQ_DEMO=1 so the same image serves both roles.
+  #
+  # Why this mode exists at all: a public host cannot run the model. gemma3:4b needs
+  # about 3.6 GB resident and the affordable tiers give 512 MB. Rather than deploy a
+  # crippled live pipeline, the demo replays the recorded outputs of a real local run
+  # from data/demo/ and states that plainly on every page. The numbers a visitor sees
+  # are genuine model output, just not produced on demand.
+  enabled: false
+  # Read-only closes two holes that a public URL would otherwise open. Uploads would let
+  # a stranger send a real KYC document containing real personal data to a server you
+  # operate. Reviewer actions would let anyone write into an append-only audit log that
+  # by design cannot be cleaned up.
+  read_only: true
+  pack: data/demo
+
+api:
+  # How the Streamlit console reaches the pipeline.
+  #
+  #   local  - import clauseiq.service and run in-process. One process, nothing to start
+  #            besides Ollama. This is the default because it is the simplest thing that
+  #            works and it has the fewest moving parts to explain.
+  #   remote - call the FastAPI backend over HTTP. Start it with `make api` first.
+  #
+  # Both paths run the same clauseiq.service code, so behaviour is identical and the only
+  # difference is where the work happens. Remote mode exists for the shape a real
+  # deployment needs: several clients, one pipeline, an API other systems can integrate
+  # with. It is slower for page images, which cross the wire.
+  mode: local
+  base_url: http://localhost:8000
+  # Generous on purpose: local inference on a 4B model takes 40 to 180 seconds for a
+  # dense document, and a tight timeout reports a failure for a request that is fine.
+  timeout_s: 900
+  # Uploads up to this size are held in memory only. A larger one passes through an unnamed
+  # temporary file, which the operating system removes as soon as the request ends.
+  upload_memory_mb: 64
+  # Reachable from this machine only. There is no login, so anyone who can connect can read
+  # every document and approve or change them. The console is held to the same address in
+  # .streamlit/config.toml. To serve other machines, put a proxy with a login in front.
+  host: 127.0.0.1
+  port: 8000
+  # A website open in a browser on this machine can still send requests here, so only pages
+  # from these origins are accepted, along with the API's own /docs.
+  allowed_origins:
+    - http://localhost:8501
+    - http://127.0.0.1:8501
+  # Names the API answers to. This stops a website that points its own domain at 127.0.0.1.
+  # `api` is its name inside docker-compose.
+  allowed_hosts: [localhost, 127.0.0.1, "::1", api]
+
+llm:
+  # backend: ollama | mock | anthropic
+  #   ollama    - local inference, the default and the only backend exercised.
+  #   mock       - deterministic stub. Demo/CI only. Does not write EVAL_RESULTS.md by default.
+  #   anthropic  - documented extension point, untested (project is zero-cost).
+  backend: ollama
+  model: gemma3:4b               # set by the Phase 2 bakeoff; see ASSUMPTIONS.md
+  fallback_model: phi3:mini      # used only if the primary model is unavailable
+  temperature: 0.0               # 0 => reproducible eval runs
+  seed: 42
+  num_predict: 1600              # output cap; a full extraction is ~600-900 tokens
+  num_ctx: 8192
+  # Generous on purpose. On an 8 GB machine the model shares memory with embeddings
+  # and the console, and under swap pressure a single extraction can take five minutes.
+  # A 300s timeout produced spurious all-null extractions that looked like model
+  # failures but were really environment failures, which would have understated accuracy
+  # for a reason that has nothing to do with the model.
+  timeout_s: 900
+  cache_enabled: true            # keyed on (doc_hash, prompt_version, model, params)
+
+ingest:
+  # A page is treated as needing OCR when its extractable text layer is thinner
+  # than this. Image-only pages yield ~0 characters.
+  min_chars_for_text_layer: 50
+  raster_dpi: 200                # 200 is the accuracy/speed knee for tesseract on these docs
+  # A larger page is rendered at a lower resolution. An A4 page at 200 dpi is 3.9.
+  max_page_megapixels: 40
+  ocr_lang: eng
+  # Captured for the vernacular-documents moonshot (roadmap item 4).
+  detect_script: true
+
+masking:
+  # How page images, and the copy kept of an uploaded PDF, are made safe to show. The method
+  # is described in src/clauseiq/ingest/masking.py. None of this affects extraction: the
+  # text the model sees comes from a separate OCR call on the untouched page.
+  #
+  # Reads after covering. A second copy of the number can sit under or beside the first one.
+  # If the last read still finds a number, the page is hidden.
+  max_rounds: 3
+  # A line of writing further off level than this is read again at its own angle. OCR copes
+  # with about 8 degrees. Shorter lines are too stubby to measure; twelve digits in 8 point
+  # type are about 160 pixels long.
+  max_level_degrees: 5
+  min_line_px: 100
+  max_turned_angles: 6
+  # Below this, a word may be covered but does not count as having been read.
+  min_word_confidence: 0.60
+  # Between the two, the word stays visible: hiding a badly read name or IFSC code would hide
+  # what the reviewer was asked to look at.
+  min_doubtful_confidence: 0.10
+  # A page where fewer words than this reach min_word_confidence is hidden. Blurred pages came
+  # out at 8 to 12 per cent, and the worst card with half its text in Hindi at 33.
+  min_readable_share: 0.25
+  # How much darker than the paper around it something must be to count as ink.
+  min_ink_contrast: 0.22
+  # Straight lines at least this long are painted out for one extra look, because OCR reads
+  # the boxes on a form and not the digits inside them.
+  min_rule_px: 36
+  # How far apart digits may be and still be one number, in character heights. Without a
+  # limit, neighbouring amounts in a table were taken for a number and painted over.
+  max_space: 1.5                 # one space: about 0.5 in most print, 1.3 in typewriter print
+  max_group_gap: 2.0             # between groups of digits, if the checksum then agrees
+  max_box_gap: 4                 # between single digits, which may sit in boxes
+  max_line_gap: 1.2              # between the lines of a wrapped table cell
+  # QR codes. A cell is dense when black and white alternate in both directions. Two sizes,
+  # because the squares of a large code are wider than a small cell.
+  code_cell_px: [16, 32]
+  code_min_cells: 5
+  # Writing that OCR returned no usable word for, measured in square cells of this size. An
+  # area of at least this many touching cells is covered. When that would be more than this
+  # share of the writing on the page, the whole page is hidden instead.
+  unread_cell_px: 32
+  min_unread_cells: 4
+  max_unread_share: 0.5
+  ocr_timeout_s: 120
+
+classify:
+  # Rules first, LLM only on ambiguity: do not pay a model for what a regex solves.
+  # Minimum keyword-score margin required to accept the rule-based verdict.
+  rule_margin: 2
+  llm_fallback: true
+
+corrections:
+  # Rules applied to the model's answer before it is validated. The method is described in
+  # src/clauseiq/extract/corrections.py. The model's own answer is kept beside the result.
+  #
+  # Wording that only means "nothing here". It is compared with the whole value, ignoring
+  # case, punctuation and brackets, so a name that merely contains one of these is safe.
+  # A * stands for any one word, so "not *" covers "Not declared" and "Not applicable".
+  empty_wording: [n/a, na, "null", "not *"]
+  # The same, but in an amount these can also mean zero. There they are left as printed,
+  # which fails validation, so a person looks. "-" covers any value made only of punctuation.
+  empty_wording_except_amounts: [nil, none, "-"]
+  # Labels printed beside the parts of a name, in the order a full name is written.
+  name_parts:
+    - [given name, first name, forename]
+    - [middle name]
+    - [surname, family name, last name]
+
+validate:
+  # A utility bill is acceptable as proof of address only while it is recent. The
+  # reference summary (rbi-kyc-07-address-proof) states a two-month window, so a bill
+  # older than this fails rather than merely being noted. Without this check the
+  # "stale address proof" defect would be injected into the corpus and detected by
+  # nothing, which would silently flatter the defect-detection rate.
+  address_proof_max_age_days: 62
+  # EMI reconciliation tolerance, as a percentage of the computed instalment. Absorbs
+  # the rounding a lender applies to a published figure without letting a genuinely
+  # wrong instalment through.
+  emi_tolerance_pct: 2.0
+
+scoring:
+  # Field confidence = weighted blend. Weights must sum to 1.0 (asserted at load).
+  weights:
+    llm_confidence: 0.45         # model self-reported; calibration is MEASURED, not assumed
+    validator: 0.40              # rule validators are the most trustworthy signal we have
+    ocr_quality: 0.15
+  # Validator outcome -> score
+  validator_scores:
+    pass: 1.0
+    not_applicable: 0.75         # no rule covers this field; neither evidence for nor against
+    fail: 0.0
+  # Document score = mean of field confidences, with required fields weighted up.
+  required_field_weight: 2.0
+  # Routing threshold.
+  #
+  # MEASURED FINDING: on the current corpus this value is inert. `make threshold-sweep`
+  # shows every value from 0.50 to 0.90 producing an identical auto-approve split,
+  # because 30 of 70 documents are forced to review by a hard rule and the remaining 40
+  # all score between 0.933 and 0.990. The deterministic validators do all the routing
+  # work here. See EVAL_RESULTS.md section 9.
+  #
+  # It is kept as a fallback: it is the only thing that would catch a document where
+  # every validator passes but model confidence or OCR quality was poor. It did not flag
+  # the 11 auto-approved documents with a wrong field, which scored 0.9625 or higher. It was NOT raised
+  # to ~0.95 to make it appear active, because there is no evidence the documents that
+  # would newly flag are defective.
+  review_threshold: 0.70
+  # Any field whose validator FAILED routes the document regardless of score.
+  always_review_on_validator_fail: true
+
+rag:
+  embed_model: sentence-transformers/all-MiniLM-L6-v2
+  rerank_model: cross-encoder/ms-marco-MiniLM-L-6-v2
+  rerank_enabled: true           # set false to save ~200MB RAM on an 8GB machine
+  chunk_chars: 900
+  chunk_overlap: 150
+  # The reference corpus is markdown, which has no pages. A citation is still
+  # [doc, page, chunk], so a page number is derived from the chunk's character offset
+  # at this many characters per page, which is roughly what the same text paginates to
+  # in print. The console highlights the exact chunk, so the citation stays navigable
+  # regardless of how the page maps.
+  chars_per_page: 1200
+  top_k_vector: 8
+  top_k_bm25: 8
+  rrf_k: 60                      # Reciprocal Rank Fusion constant
+  top_k_final: 4                 # chunks passed to the model
+  # Below this evidence score we answer "insufficient evidence" instead of guessing.
+  # The score is bi-encoder cosine similarity (NOT the reranker score; see
+  # rag/retrieve.py evidence_score for why the safety gate does not depend on the
+  # reranker). 0.32 is the midpoint of the gap between 10 on-topic questions (0.46 to
+  # 0.78) and 6 clearly off-topic ones (0.03 to 0.17). That was an easy test: in the
+  # labelled set the three harder unanswerable questions scored 0.325 to 0.427, so they
+  # passed this gate and it was the model that refused them.
+  min_evidence_score: 0.32
+
+public_docs:
+  # Real documents from insurers, lenders and regulators, in an index of their own. Only how
+  # their text is read and split is set here. Search, evidence threshold, prompt and model are
+  # the ones above, unchanged, because those are what is being tested.
+  #
+  # Reading Hindi: words from OCR, figures and English from the PDF. The method and the reasons
+  # are in src/clauseiq/ingest/hindi_text.py.
+  ocr_lang: hin
+  ocr_dpi: 300
+  min_overlap: 0.25              # share of the narrower box for two readings to be one word
+  line_gap_pt: 3.0               # baselines closer than this are one printed line
+  min_ink_contrast: 60           # shades between ink and paper, out of 255, to count as visible
+  # Splitting: each page on its own, in whole printed lines, up to rag.chunk_chars including the
+  # document's name, with up to rag.chunk_overlap repeated. A line that appears on at least this
+  # share of the pages is a header or footer and is dropped. Not applied to very short documents.
+  repeated_line_share: 0.5
+  repeats_min_pages: 4
+
+review:
+  escalation_reasons:
+    - Suspected forgery or tampering
+    - Customer identity mismatch
+    - Document illegible
+    - Regulatory ambiguity, needs compliance sign-off
+    - Other
+
+eval:
+  # Manual-review baseline. These are ESTIMATES, never measured. Stated here so the
+  # assumption is auditable and so EVAL_RESULTS.md can print them inline.
+  baseline:
+    manual_minutes_per_doc: 7.0      # full manual keying + check of one BFSI doc
+    assisted_minutes_per_doc: 2.0    # reviewing pre-filled fields with confidence flags
+    source: >-
+      Analyst estimate for this project, not an industry benchmark and not measured.
+      7 min assumes manual keying of ~12 fields plus a cross-check; 2 min assumes
+      confirming pre-filled fields and correcting flagged ones.
+  # Published list prices, used ONLY to derive a hypothetical hosted cost from
+  # measured token counts. No spend is incurred. USD per 1M tokens.
+  hosted_price_reference:
+    model: claude-opus-5-5
+    input_per_mtok: 4.00
+    output_per_mtok: 20.00
+    note: >-
+      Derived estimate from measured local token counts times published list
+      prices as of 2026-09. ClauseIQ incurred no API spend.
+  calibration_buckets: [0.0, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+
+corpus:
+  # The date the committed corpus is generated "as of". Pinned rather than using the
+  # current date, because the documents carry relative dates (a bill 40 days old, a
+  # passport expiring in six years) and the validators judge staleness and expiry against
+  # a notion of "today". With date.today() the corpus and therefore the evaluation numbers
+  # would drift every day the generator was re-run, which would make the seeded-and-
+  # reproducible claim false. Change this only if you intend to regenerate the corpus,
+  # which invalidates the committed response cache.
+  as_of_date: "2026-10-05"
+  kyc_count: 30
+  loan_count: 20
+  claim_count: 20
+  # Fraction of documents rendered as genuinely image-only pages (no text layer),
+  # so the OCR fallback is really exercised rather than simulated.
+  scanned_fraction: 0.25
+  # Fraction carrying a deliberate defect (missing field, name mismatch,
+  # expired date, EMI that does not reconcile).
+  defect_fraction: 0.30
+
+holdout:
+  # The v1.1 holdout set, which tests the rules under `corrections` on documents they were not
+  # designed on. Nothing in the pipeline reads this section. See scripts/generate_holdout.py.
+  #
+  # The two versions compared, each run from its own commit. The new one was committed before
+  # these documents existed, and has not been changed since.
+  old_version: 1d071e7
+  new_version: 0ca6210
+  folder: data/holdout
+  # Originals sent to the model again first, to see whether it still answers as it did. One of
+  # each kind of error: a reversed name, "Not applicable" and "Not declared".
+  model_check_documents: [kyc_passport_004, loan_agreement_009, insurance_claim_001]
+  seed: 20261225                 # the day it was made; the original corpus uses 42
+  # 14 passports where the original corpus has 7, because only they print a name in parts.
+  documents:
+    kyc_pan: 6
+    kyc_aadhaar: 6
+    kyc_passport: 14
+    kyc_address_proof: 4
+    loan_agreement: 20
+    insurance_claim: 20
+  # One name per document.
+  name_shapes:
+    two words: 28
+    three words: 14
+    two-word surname: 8
+    initials: 8
+    single name: 6
+    apostrophe or hyphen: 6
+  # How the 56 documents other than passports print it. Passports always use capitals.
+  name_styles:
+    plain: 32
+    capitals: 14
+    title: 10
+  passport_layouts:
+    Surname, then Given Name(s): 8
+    Last Name, then First Name: 2
+    Given Names, then Surname: 1
+    SURNAME, GIVEN on one line: 3            # not covered by the rule
+  # Fields left empty, 32 in all, and what they print instead.
+  empty_fields:
+    co_applicant_name: 12
+    nominee_name: 12
+    hospital_or_garage: 3
+    ifsc_code: 3
+    father_name: 2
+  empty_wording:
+    N/A: 5
+    None: 4
+    Nil: 4
+    a dash: 4
+    blank: 4
+    Not declared, Not applicable and similar: 5
+    wording the rule does not cover: 6       # about one in five
+
+logging:
+  level: INFO
+  format: "%(asctime)s %(levelname)-7s %(name)-28s %(message)s"

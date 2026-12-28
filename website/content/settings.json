@@ -1,0 +1,13 @@
+{
+ "model": "gemma3:4b",
+ "embed_model": "all-MiniLM-L6-v2",
+ "weights": {
+  "llm_confidence": 0.45,
+  "validator": 0.4,
+  "ocr_quality": 0.15
+ },
+ "review_threshold": 0.7,
+ "evidence_threshold": 0.32,
+ "excerpts": 4,
+ "mean_seconds": 93.5
+}

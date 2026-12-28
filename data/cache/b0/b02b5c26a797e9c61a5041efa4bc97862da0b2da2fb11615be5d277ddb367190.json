@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Nandini Saran\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : Nandini Saran\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"08/05/1965\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 08/05/1965\",\n    \"confidence\": 1.0\n  },\n  \"gender\": {\n    \"value\": \"Female\",\n    \"source_page\": 1,\n    \"source_span\": \"PHOTO Gender : Female\",\n    \"confidence\": 1.0\n  },\n  \"aadhaar_number\": {\n    \"value\": \"XXXX XXXX 5102\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXX XXXX 5102\",\n    \"confidence\": 0.9\n  },\n  \"address\": {\n    \"value\": \"79A, Tripathi Street, Bihar Sharif, Tamil Nadu - 134814\",\n    \"source_page\": 1,\n    \"source_span\": \"Address\\n79A, Tripathi Street, Bihar Sharif, Tamil Nadu - 134814\",\n    \"confidence\": 0.9\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Nandini Saran",
+      "source_page": 1,
+      "source_span": "Name : Nandini Saran",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "08/05/1965",
+      "source_page": 1,
+      "source_span": "Date of Birth : 08/05/1965",
+      "confidence": 1.0
+    },
+    "gender": {
+      "value": "Female",
+      "source_page": 1,
+      "source_span": "PHOTO Gender : Female",
+      "confidence": 1.0
+    },
+    "aadhaar_number": {
+      "value": "XXXX XXXX 5102",
+      "source_page": 1,
+      "source_span": "XXXX XXXX 5102",
+      "confidence": 0.9
+    },
+    "address": {
+      "value": "79A, Tripathi Street, Bihar Sharif, Tamil Nadu - 134814",
+      "source_page": 1,
+      "source_span": "Address\n79A, Tripathi Street, Bihar Sharif, Tamil Nadu - 134814",
+      "confidence": 0.9
+    }
+  },
+  "prompt_tokens": 755,
+  "completion_tokens": 331,
+  "latency_s": 57.79279058300017,
+  "_cached_at": "2026-10-05T21:55:02"
+}

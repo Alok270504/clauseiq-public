@@ -1,0 +1,19 @@
+{
+  "doc_id": "kyc_pan_003",
+  "doc_type": "kyc_pan",
+  "source_file": "kyc_pan_003.pdf",
+  "customer_id": "CUST0003",
+  "reference_name": "Udyati Oak",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [
+    "invalid_pan"
+  ],
+  "fields": {
+    "full_name": "Udyati Oak",
+    "father_name": "Om Chaudry",
+    "date_of_birth": "05/02/1971",
+    "pan_number": "XXXXOX155G"
+  },
+  "signals": {}
+}

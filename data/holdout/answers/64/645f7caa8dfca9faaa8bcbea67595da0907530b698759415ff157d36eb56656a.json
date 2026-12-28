@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"DYAL, HARSH\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : DYAL, HARSH\",\n    \"confidence\": 1.0\n  },\n  \"passport_number\": {\n    \"value\": \"XXXXXX74\",\n    \"source_page\": 1,\n    \"source_span\": \"Passport No. : XXXXXX74\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"27/09/1960\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 27/09/1960\",\n    \"confidence\": 1.0\n  },\n  \"date_of_issue\": {\n    \"value\": \"22/11/2024\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Issue : 22/11/2024\",\n    \"confidence\": 1.0\n  },\n  \"date_of_expiry\": {\n    \"value\": \"20/11/2034\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Expiry : 20/11/2034\",\n    \"confidence\": 1.0\n  },\n  \"place_of_issue\": {\n    \"value\": \"Davanagere\",\n    \"source_page\": 1,\n    \"source_span\": \"Place of Issue : Davanagere\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "DYAL, HARSH",
+      "source_page": 1,
+      "source_span": "Name : DYAL, HARSH",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX74",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX74",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "27/09/1960",
+      "source_page": 1,
+      "source_span": "Date of Birth : 27/09/1960",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "22/11/2024",
+      "source_page": 1,
+      "source_span": "Date of Issue : 22/11/2024",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "20/11/2034",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 20/11/2034",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": "Davanagere",
+      "source_page": 1,
+      "source_span": "Place of Issue : Davanagere",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 814,
+  "completion_tokens": 408,
+  "latency_s": 50.587957916999585,
+  "_cached_at": "2026-12-25T20:26:48"
+}

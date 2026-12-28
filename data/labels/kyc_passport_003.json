@@ -1,0 +1,21 @@
+{
+  "doc_id": "kyc_passport_003",
+  "doc_type": "kyc_passport",
+  "source_file": "kyc_passport_003.pdf",
+  "customer_id": "CUST0020",
+  "reference_name": "Arya Zachariah",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "expired_document"
+  ],
+  "fields": {
+    "full_name": "Arya Zachariah",
+    "passport_number": "XXXXXX41",
+    "date_of_birth": "21/11/1997",
+    "date_of_issue": "17/05/2014",
+    "date_of_expiry": "14/05/2024",
+    "place_of_issue": "Kakinada"
+  },
+  "signals": {}
+}

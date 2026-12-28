@@ -1,0 +1,102 @@
+{
+  "doc_id": "kyc_pan_009",
+  "source_path": "data/raw/kyc_pan_009.pdf",
+  "doc_type": "kyc_pan",
+  "doc_type_label": "PAN Card",
+  "classified_by": "rules",
+  "classifier_confidence": 0.9,
+  "fields": [
+    {
+      "name": "full_name",
+      "value": "Tanish Rastogi",
+      "source_page": 1,
+      "source_span": "Name : Tanish Rastogi",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": "name matches reference exactly",
+      "confidence": 1.0,
+      "required": true,
+      "kind": "name",
+      "entity_id": "name:5e88a26ad130efe6"
+    },
+    {
+      "name": "father_name",
+      "value": "Yatin Chand",
+      "source_page": 1,
+      "source_span": "Father's Name : Yatin Chand",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "not_applicable",
+      "validation_message": "no reference name to cross-check against",
+      "confidence": 0.9,
+      "required": false,
+      "kind": "name",
+      "entity_id": "name:01fdac221ff509e9"
+    },
+    {
+      "name": "date_of_birth",
+      "value": "19/02/1975",
+      "source_page": 1,
+      "source_span": "Date of Birth : 19/02/1975",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 1.0,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "pan_number",
+      "value": "XXXXXX666A",
+      "source_page": 1,
+      "source_span": "XXXXXX666A",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "fail",
+      "validation_message": "PAN 4th character 'X' is not a known holder type",
+      "confidence": 0.6,
+      "required": true,
+      "kind": "pan",
+      "entity_id": null
+    }
+  ],
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 388,
+      "used_ocr": false,
+      "ocr_confidence": null,
+      "image_path": "data/pages/kyc_pan_009/page_001.jpg",
+      "script": "Latin",
+      "language": "en",
+      "ocr_engine": null
+    }
+  ],
+  "document_confidence": 0.8714,
+  "requires_review": true,
+  "review_reasons": [
+    "pan_number: PAN 4th character 'X' is not a known holder type"
+  ],
+  "aadhaar_checksum_valid": null,
+  "mode": "ollama",
+  "model": "gemma3:4b",
+  "prompt_version": "extract_v1@1",
+  "git_sha": "dfe76cd",
+  "latency_s": 0.048,
+  "model_latency_s": 38.013,
+  "prompt_tokens": 754,
+  "completion_tokens": 252,
+  "cache_hit": true,
+  "errors": [],
+  "_label": {
+    "doc_type": "kyc_pan",
+    "is_scanned": false,
+    "defects": [
+      "invalid_pan"
+    ],
+    "customer_id": "CUST0009"
+  }
+}

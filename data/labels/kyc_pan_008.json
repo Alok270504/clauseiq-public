@@ -1,0 +1,19 @@
+{
+  "doc_id": "kyc_pan_008",
+  "doc_type": "kyc_pan",
+  "source_file": "kyc_pan_008.pdf",
+  "customer_id": "CUST0008",
+  "reference_name": "Nakul Kala",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "name_mismatch"
+  ],
+  "fields": {
+    "full_name": "Shaurya Virk",
+    "father_name": "Veer Dhar",
+    "date_of_birth": "22/03/1989",
+    "pan_number": "XXXXXX651T"
+  },
+  "signals": {}
+}

@@ -1,0 +1,23 @@
+{
+  "doc_id": "insurance_claim_016",
+  "doc_type": "insurance_claim",
+  "source_file": "insurance_claim_016.pdf",
+  "customer_id": "CUST0020",
+  "reference_name": "Arya Zachariah",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Arya Zachariah",
+    "policy_number": "POL/69/6101803",
+    "claim_number": "CLM2026833723",
+    "claim_amount": "Rs. 37,200",
+    "sum_insured": "Rs. 2,00,000",
+    "incident_date": "07/07/2026",
+    "claim_date": "28/07/2026",
+    "nominee_name": "Shivansh Krish",
+    "hospital_or_garage": "Apex Care Hospital",
+    "ifsc_code": "CNRB0O7Y22T"
+  },
+  "signals": {}
+}

@@ -1,0 +1,23 @@
+{
+  "doc_id": "holdout_kyc_pan_003",
+  "doc_type": "kyc_pan",
+  "source_file": "holdout_kyc_pan_003.pdf",
+  "customer_id": "CUST0003",
+  "reference_name": "Ekantika",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Ekantika",
+    "father_name": "Luke Tailor",
+    "date_of_birth": "16/07/1995",
+    "pan_number": "XXXXXX826Q"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "single name",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

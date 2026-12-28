@@ -1,0 +1,23 @@
+{
+  "doc_id": "loan_agreement_019",
+  "doc_type": "loan_agreement",
+  "source_file": "loan_agreement_019.pdf",
+  "customer_id": "CUST0003",
+  "reference_name": "Udyati Oak",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Udyati Oak",
+    "co_applicant_name": null,
+    "loan_account_number": "XXXXXXX1669",
+    "principal_amount": "Rs. 25,00,000",
+    "annual_interest_rate": "14.43% per annum",
+    "tenure_months": "180 months",
+    "emi_amount": "Rs. 34,019",
+    "sanction_date": "10/01/2026",
+    "bank_name": "State Bank of India",
+    "ifsc_code": "SBIN0ZXOI65"
+  },
+  "signals": {}
+}

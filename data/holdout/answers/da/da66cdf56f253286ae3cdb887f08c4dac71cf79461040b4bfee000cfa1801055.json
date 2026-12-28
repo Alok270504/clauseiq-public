@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"borrower_name\": {\n    \"value\": \"Ms. Amara Krish Shan\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : Ms. Amara Krish Shan\",\n    \"confidence\": 1.0\n  },\n  \"co_applicant_name\": {\n    \"value\": \"Jalsa Dixit\",\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name : Jalsa Dixit\",\n    \"confidence\": 1.0\n  },\n  \"loan_account_number\": {\n    \"value\": \"XXXXXXX5919\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX5919\",\n    \"confidence\": 1.0\n  },\n  \"principal_amount\": {\n    \"value\": \"18,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 18,00,000\",\n    \"confidence\": 1.0\n  },\n  \"annual_interest_rate\": {\n    \"value\": \"9.93%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 9.93% per annum\",\n    \"confidence\": 1.0\n  },\n  \"tenure_months\": {\n    \"value\": \"120\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 120 months\",\n    \"confidence\": 1.0\n  },\n  \"emi_amount\": {\n    \"value\": \"23,717\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 23,717\",\n    \"confidence\": 1.0\n  },\n  \"sanction_date\": {\n    \"value\": \"16/09/2025\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 16/09/2025\",\n    \"confidence\": 1.0\n  },\n  \"bank_name\": {\n    \"value\": \"HDFC Bank\",\n    \"source_page\": 1,\n    \"source_span\": \"Bank Name : HDFC Bank\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"HDFC0TQNE46\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : HDFC0TQNE46\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Ms. Amara Krish Shan",
+      "source_page": 1,
+      "source_span": "Borrower Name : Ms. Amara Krish Shan",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "Jalsa Dixit",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : Jalsa Dixit",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX5919",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX5919",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "18,00,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 18,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "9.93%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 9.93% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "120",
+      "source_page": 1,
+      "source_span": "Tenure : 120 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "23,717",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 23,717",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "16/09/2025",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 16/09/2025",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "HDFC Bank",
+      "source_page": 1,
+      "source_span": "Bank Name : HDFC Bank",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "HDFC0TQNE46",
+      "source_page": 1,
+      "source_span": "IFSC Code : HDFC0TQNE46",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1290,
+  "completion_tokens": 655,
+  "latency_s": 89.55540033300349,
+  "_cached_at": "2026-12-25T21:02:16"
+}

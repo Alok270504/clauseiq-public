@@ -1,0 +1,8 @@
+{
+  "text": "No, a PAN card is not acceptable as proof of address [rbi-kyc-01-customer-identification, page 1, chunk 3]. The excerpts state that “the permanent account number issued by the tax authority is used for tax-related identification and is routinely collected, but it is not by itself a proof of address” [rbi-kyc-01-customer-identification, page 1, chunk 3]. Furthermore, a document that merely carries a photograph is not sufficient; it must appear on the list [rbi-kyc-01-customer-identification, page 1, chunk 3].",
+  "parsed": null,
+  "prompt_tokens": 1079,
+  "completion_tokens": 135,
+  "latency_s": 29.343354499986162,
+  "_cached_at": "2026-10-11T22:15:31"
+}

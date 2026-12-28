@@ -1,0 +1,23 @@
+{
+  "doc_id": "loan_agreement_015",
+  "doc_type": "loan_agreement",
+  "source_file": "loan_agreement_015.pdf",
+  "customer_id": "CUST0022",
+  "reference_name": "Neelima Kalla",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Neelima Kalla",
+    "co_applicant_name": "Krish Lalla",
+    "loan_account_number": "XXXXXXX4680",
+    "principal_amount": "Rs. 25,00,000",
+    "annual_interest_rate": "13.96% per annum",
+    "tenure_months": "180 months",
+    "emi_amount": "Rs. 33,226",
+    "sanction_date": "25/05/2025",
+    "bank_name": "Canara Bank",
+    "ifsc_code": "CNRB015F4W0"
+  },
+  "signals": {}
+}

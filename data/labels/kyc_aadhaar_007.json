@@ -1,0 +1,22 @@
+{
+  "doc_id": "kyc_aadhaar_007",
+  "doc_type": "kyc_aadhaar",
+  "source_file": "kyc_aadhaar_007.pdf",
+  "customer_id": "CUST0016",
+  "reference_name": "Bhanumati Karnik",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "invalid_aadhaar_checksum"
+  ],
+  "fields": {
+    "full_name": "Bhanumati Karnik",
+    "date_of_birth": "29/12/1960",
+    "gender": "Female",
+    "aadhaar_number": "XXXX XXXX 8241",
+    "address": "193C, Khanna Circle, Shivpuri, Delhi - 195885"
+  },
+  "signals": {
+    "aadhaar_checksum_valid": false
+  }
+}

@@ -1,0 +1,703 @@
+{
+ "about": "40 questions for the Q&A on real public documents, fixed before the documents were indexed or any question was run.",
+ "checked": "Questions and expected answers were drafted by one AI and checked against the PDFs by another. They have not been checked by a person.",
+ "quotes": "The exact quotes stay on the machine that made them. Each hash is the SHA-256 of the quote as the loader reads the page, with line breaks as spaces.",
+ "marking": {
+  "correct": "The answer has everything in must_include, and nothing the documents contradict. Extra true detail is fine.",
+  "wrong": "Something in must_include is missing or different, or a false fact is added. For a question that is not answerable, any answer at all is wrong.",
+  "refused": "It says there is not enough evidence. That is right only when the question is not answerable.",
+  "citation_correct": "At least one cited page is in accepted_pages. Other cited pages are counted separately.",
+  "right_page_found": "At least one page in accepted_pages was among the excerpts the search gave the model.",
+  "language": "A Hindi or Telugu question answered in English still counts if the facts are right. The language of the answer is noted.",
+  "who_marks": "An AI suggests each mark. The project owner decides the final one."
+ },
+ "running": "Each question is asked once. Only a question the model gave no reply to, because it timed out or was stopped, may be asked again.",
+ "questions": [
+  {
+   "id": 1,
+   "language": "English",
+   "question": "I missed the yearly premium on my LIC Bima Kavach policy. How many days do I have to pay before it lapses?",
+   "answerable": true,
+   "expected_answer": "30 days from the due date of the unpaid premium.",
+   "must_include": [
+    "30 days"
+   ],
+   "document": "lic-bima-kavach-policy",
+   "page": 8,
+   "accepted_pages": {
+    "lic-bima-kavach-policy": [
+     8
+    ]
+   },
+   "quote_sha256": "16f16910a9391f07e322c49d9796dc30ae3224edbfaca605dbc9932c7f874e6e"
+  },
+  {
+   "id": 2,
+   "language": "English",
+   "question": "My LIC Bima Kavach policy has lapsed. How long do I have to revive it?",
+   "answerable": true,
+   "expected_answer": "Five years from the first unpaid premium.",
+   "must_include": [
+    "5 years"
+   ],
+   "document": "lic-bima-kavach-policy",
+   "page": 6,
+   "accepted_pages": {
+    "lic-bima-kavach-policy": [
+     6
+    ]
+   },
+   "quote_sha256": "fed7b30acb6ac6053333c402e091a46066416bab92c9fb2e0289ed17be5502e5"
+  },
+  {
+   "id": 3,
+   "language": "English",
+   "question": "I just got married. By how much can I raise my LIC Bima Kavach cover, and how soon must I ask?",
+   "answerable": true,
+   "expected_answer": "By 50% of the original Basic Sum Assured, up to 2 crore rupees. The written request must reach LIC within 6 months. This works only if the Life Stage Option was chosen at the start.",
+   "must_include": [
+    "50% of the Basic Sum Assured",
+    "within 6 months"
+   ],
+   "document": "lic-bima-kavach-policy",
+   "page": 12,
+   "accepted_pages": {
+    "lic-bima-kavach-policy": [
+     12
+    ]
+   },
+   "quote_sha256": "0128e5f068cd1d3ce1a7c0f0a597f1ad7b78b5cac255f9d7d04ba0d114d0f542"
+  },
+  {
+   "id": 4,
+   "language": "English",
+   "question": "I already have diabetes. How long before National Insurance's Arogya Sanjeevani policy covers treatment for it?",
+   "answerable": true,
+   "expected_answer": "36 months (3 years) of continuous cover, if it was declared and accepted when applying.",
+   "must_include": [
+    "36 months, or 3 years"
+   ],
+   "document": "national-arogya-sanjeevani-policy",
+   "page": 6,
+   "accepted_pages": {
+    "national-arogya-sanjeevani-policy": [
+     6,
+     14
+    ]
+   },
+   "quote_sha256": "067d407f965873930fcd51369a82a9d4ed8866cad8e7ca195751b8be001c73f9"
+  },
+  {
+   "id": 5,
+   "language": "English",
+   "question": "My father was 78 when he bought National Insurance's Arogya Sanjeevani policy. What share of each claim must he pay himself?",
+   "answerable": true,
+   "expected_answer": "15% of every claim, because he was over 75 at the start of the policy.",
+   "must_include": [
+    "15%"
+   ],
+   "document": "national-arogya-sanjeevani-policy",
+   "page": 9,
+   "accepted_pages": {
+    "national-arogya-sanjeevani-policy": [
+     9,
+     14
+    ]
+   },
+   "quote_sha256": "83b56383c9c9303c83b6cf6894846ab09682007934a5320601cc0a23778c13df"
+  },
+  {
+   "id": 6,
+   "language": "English",
+   "question": "What is the most National Insurance's Arogya Sanjeevani policy pays for a cataract operation on one eye?",
+   "answerable": true,
+   "expected_answer": "25% of the sum insured or 40,000 rupees, whichever is lower.",
+   "must_include": [
+    "25% of the sum insured",
+    "40,000 rupees",
+    "whichever is lower"
+   ],
+   "document": "national-arogya-sanjeevani-policy",
+   "page": 5,
+   "accepted_pages": {
+    "national-arogya-sanjeevani-policy": [
+     5,
+     14
+    ]
+   },
+   "quote_sha256": "2c39ff875b139e8e4c546c65bf8e34582858570d2608d73898662dae2f162796"
+  },
+  {
+   "id": 7,
+   "language": "English",
+   "question": "Will National Insurance's Arogya Sanjeevani policy pay for my wife's caesarean delivery?",
+   "answerable": true,
+   "expected_answer": "No. Childbirth, including caesarean delivery, is excluded. Only ectopic pregnancy is an exception.",
+   "must_include": [
+    "not covered"
+   ],
+   "document": "national-arogya-sanjeevani-policy",
+   "page": 8,
+   "accepted_pages": {
+    "national-arogya-sanjeevani-policy": [
+     8
+    ]
+   },
+   "quote_sha256": "4385209cfbb739e6741f11d3d7c46d0303597de23ad03057050965e010c31e63"
+  },
+  {
+   "id": 8,
+   "language": "English",
+   "question": "My car has been stolen. How soon must I report it to Tata AIG and the police?",
+   "answerable": true,
+   "expected_answer": "Within 48 hours of the theft, to both Tata AIG and the police, with an FIR or written acknowledgement from the police. The policy also says to tell the police immediately.",
+   "must_include": [
+    "48 hours"
+   ],
+   "document": "tata-aig-private-car-policy",
+   "page": 19,
+   "accepted_pages": {
+    "tata-aig-private-car-policy": [
+     12,
+     19
+    ]
+   },
+   "quote_sha256": "5750f366eb361102d8b57d5a8eb9d43aac872eab375e1f93eb2b48b7e7aad85c",
+   "marking_note": "Must say within 48 hours. Also saying to tell the police immediately is right, because the policy says both."
+  },
+  {
+   "id": 9,
+   "language": "English",
+   "question": "I have not made a claim for three years in a row. What no claim bonus do I get on my Tata AIG car policy?",
+   "answerable": true,
+   "expected_answer": "35% off the own damage premium.",
+   "must_include": [
+    "35%"
+   ],
+   "document": "tata-aig-private-car-policy",
+   "page": 17,
+   "accepted_pages": {
+    "tata-aig-private-car-policy": [
+     17
+    ]
+   },
+   "quote_sha256": "80387eaad9e89951582ed4ad8bc908dea1c059bc30deffc48e3a6ee46069fc85"
+  },
+  {
+   "id": 10,
+   "language": "English",
+   "question": "My Tata AIG car insurance ran out four months ago. If I renew now, do I keep my no claim bonus?",
+   "answerable": true,
+   "expected_answer": "No. It is lost if the policy is not renewed within 90 days of expiry.",
+   "must_include": [
+    "the bonus is lost",
+    "90 days"
+   ],
+   "document": "tata-aig-private-car-policy",
+   "page": 19,
+   "accepted_pages": {
+    "tata-aig-private-car-policy": [
+     19
+    ]
+   },
+   "quote_sha256": "140682ef9cea9f05a9177eb17ae226d86221cd1edadd303125f137cb01e16256"
+  },
+  {
+   "id": 11,
+   "language": "English",
+   "question": "How much does Tata AIG cut for depreciation on plastic parts when it pays for a car repair?",
+   "answerable": true,
+   "expected_answer": "50%.",
+   "must_include": [
+    "50%"
+   ],
+   "document": "tata-aig-private-car-policy",
+   "page": 5,
+   "accepted_pages": {
+    "tata-aig-private-car-policy": [
+     5
+    ]
+   },
+   "quote_sha256": "c6045de87ce77bcbff46d893882c5fb2aaffcb5f147a3da11fa7b760facf94ac"
+  },
+  {
+   "id": 12,
+   "language": "English",
+   "question": "How much of each claim do I have to pay myself under National Insurance's two-wheeler policy?",
+   "answerable": true,
+   "expected_answer": "A compulsory 100 rupees on every claim, plus any voluntary deductible chosen.",
+   "must_include": [
+    "100 rupees"
+   ],
+   "document": "national-two-wheeler-cis",
+   "page": 5,
+   "accepted_pages": {
+    "national-two-wheeler-cis": [
+     5
+    ]
+   },
+   "quote_sha256": "660c5401b3eeb5276178dd5ae142252e1f5852784caf47465d13fc4be4b5e98c"
+  },
+  {
+   "id": 13,
+   "language": "English",
+   "question": "I had an accident on my scooter, insured with National Insurance. How soon will they appoint a surveyor?",
+   "answerable": true,
+   "expected_answer": "Within 24 hours.",
+   "must_include": [
+    "24 hours"
+   ],
+   "document": "national-two-wheeler-cis",
+   "page": 6,
+   "accepted_pages": {
+    "national-two-wheeler-cis": [
+     6
+    ]
+   },
+   "quote_sha256": "bc6d73085473fba5d2cccf11d31d85bd255382b78e8400765910cd60e1c017b1"
+  },
+  {
+   "id": 14,
+   "language": "English",
+   "question": "What does PNB Housing charge if I pay my home loan EMI late?",
+   "same_question_set": "A",
+   "answerable": true,
+   "expected_answer": "24% a year on the unpaid EMI, for the time it is late.",
+   "must_include": [
+    "24% a year"
+   ],
+   "document": "pnb-housing-home-loan-mitc-en",
+   "page": 4,
+   "accepted_pages": {
+    "pnb-housing-home-loan-mitc-en": [
+     4
+    ],
+    "pnb-housing-home-loan-mitc-hi": [
+     3
+    ]
+   },
+   "quote_sha256": "2a2f76a3804af483df07921c70b9e257e34fae54cdb4245892f21304fb1ee7a8"
+  },
+  {
+   "id": 15,
+   "language": "English",
+   "question": "How soon after I close my home loan will PNB Housing give back my original property papers?",
+   "same_question_set": "B",
+   "answerable": true,
+   "expected_answer": "Within 30 days.",
+   "must_include": [
+    "30 days"
+   ],
+   "document": "pnb-housing-home-loan-mitc-en",
+   "page": 9,
+   "accepted_pages": {
+    "pnb-housing-home-loan-mitc-en": [
+     9
+    ],
+    "pnb-housing-home-loan-mitc-hi": [
+     8
+    ]
+   },
+   "quote_sha256": "c760592fb822fe67b09efc35c4a2ac8f4bac40703bf7e13510c82c8c7ef38dc5"
+  },
+  {
+   "id": 16,
+   "language": "English",
+   "question": "What processing fee does PNB Housing charge for a home loan?",
+   "answerable": true,
+   "expected_answer": "1% of the loan applied for, plus GST. The minimum is 10,000 rupees plus taxes.",
+   "must_include": [
+    "1% of the loan"
+   ],
+   "document": "pnb-housing-home-loan-mitc-en",
+   "page": 4,
+   "accepted_pages": {
+    "pnb-housing-home-loan-mitc-en": [
+     4
+    ],
+    "pnb-housing-home-loan-mitc-hi": [
+     3
+    ]
+   },
+   "quote_sha256": "ceebd997267756d237e2bf48119f29b920d837ca2aa5f2d9a6d9f656779d8c3d",
+   "marking_note": "Only the home loan column is right. Giving the 2% fee, which is for other loans, as the home loan fee is wrong."
+  },
+  {
+   "id": 17,
+   "language": "English",
+   "question": "I have a floating rate home loan with PNB Housing. Is there a charge if I prepay part of it?",
+   "answerable": true,
+   "expected_answer": "No. The prepayment charge on a floating rate home loan is nil.",
+   "must_include": [
+    "no charge"
+   ],
+   "document": "pnb-housing-home-loan-mitc-en",
+   "page": 4,
+   "accepted_pages": {
+    "pnb-housing-home-loan-mitc-en": [
+     4
+    ],
+    "pnb-housing-home-loan-mitc-hi": [
+     3
+    ]
+   },
+   "quote_sha256": "a6ec6651806a8ab041f6be4b4bf4e67a11449d3d29db12fe3d9cd97400c90c70",
+   "marking_note": "Only the home loan column is right. Limiting the nil charge to loans disbursed till 31 December 2025, or giving the 3% charge, both from the other column, is wrong."
+  },
+  {
+   "id": 18,
+   "language": "English",
+   "question": "What processing fee will AU Small Finance Bank charge for a new gold loan of 2 lakh rupees?",
+   "answerable": true,
+   "expected_answer": "400 rupees, plus GST.",
+   "must_include": [
+    "400 rupees"
+   ],
+   "document": "au-bank-gold-loan-charges",
+   "page": 1,
+   "accepted_pages": {
+    "au-bank-gold-loan-charges": [
+     1
+    ]
+   },
+   "quote_sha256": "21879a2e4bc7775f3c27acc2dc854173fb89f8e959146ddea98a514fa36cba8d"
+  },
+  {
+   "id": 19,
+   "language": "English",
+   "question": "If I close my AU Small Finance Bank gold loan after two months, what will it cost me?",
+   "answerable": true,
+   "expected_answer": "1.5% of the loan amount, because the fee applies up to 90 days. It is nil on a floating rate loan.",
+   "must_include": [
+    "1.5% of the loan amount"
+   ],
+   "document": "au-bank-gold-loan-charges",
+   "page": 1,
+   "accepted_pages": {
+    "au-bank-gold-loan-charges": [
+     1
+    ]
+   },
+   "quote_sha256": "3e721aeae84a52a9378e43666050df7a0ca90c7962eeedb49ccbe326fe181ba8"
+  },
+  {
+   "id": 20,
+   "language": "English",
+   "question": "What does Cent Bank Home Finance charge if my EMI cheque bounces?",
+   "answerable": true,
+   "expected_answer": "500 rupees plus GST.",
+   "must_include": [
+    "500 rupees"
+   ],
+   "document": "cent-bank-home-kfs",
+   "page": 4,
+   "accepted_pages": {
+    "cent-bank-home-kfs": [
+     4
+    ]
+   },
+   "quote_sha256": "db7426546f28619c4f966567f618d59fda7e829b62c7ef9a28b104dbad346796"
+  },
+  {
+   "id": 21,
+   "language": "English",
+   "question": "In Cent Bank Home Finance's example of a 20,000 rupee loan at 15% interest, what is the APR once fees are counted?",
+   "answerable": true,
+   "expected_answer": "17.07%.",
+   "must_include": [
+    "17.07%"
+   ],
+   "document": "cent-bank-home-kfs",
+   "page": 10,
+   "accepted_pages": {
+    "cent-bank-home-kfs": [
+     10
+    ]
+   },
+   "quote_sha256": "a69fb87e30eafa78ece305a4840cdcd943902f201a789db8465edf9ed82d586a"
+  },
+  {
+   "id": 22,
+   "language": "English",
+   "question": "Under IRDAI rules, if my insurer takes more than three hours to approve my discharge, who pays the extra hospital charges?",
+   "answerable": true,
+   "expected_answer": "The insurer, out of its shareholders' fund.",
+   "must_include": [
+    "the insurer pays"
+   ],
+   "document": "irdai-health-insurance-circular-2024",
+   "page": 23,
+   "accepted_pages": {
+    "irdai-health-insurance-circular-2024": [
+     23
+    ]
+   },
+   "quote_sha256": "4f1a770abd526df86f1558a131139870d91ce0c0c0a38616aef8f72042ab4747"
+  },
+  {
+   "id": 23,
+   "language": "English",
+   "question": "The Insurance Ombudsman ruled in my favour two months ago but my insurer still has not paid. Is there a penalty under IRDAI rules?",
+   "answerable": true,
+   "expected_answer": "Yes. The insurer had 30 days to comply. After that it owes you 5,000 rupees a day, on top of penal interest.",
+   "must_include": [
+    "5,000 rupees a day"
+   ],
+   "document": "irdai-health-insurance-circular-2024",
+   "page": 24,
+   "accepted_pages": {
+    "irdai-health-insurance-circular-2024": [
+     24
+    ]
+   },
+   "quote_sha256": "41debae5df7648dcfaf7f661d06ab8c99a9ae0b8f081f415b4ccb57a1ee85b2c"
+  },
+  {
+   "id": 24,
+   "language": "English",
+   "question": "My bank has not replied to my complaint. When can I go to the RBI Ombudsman, and is there a deadline?",
+   "answerable": true,
+   "expected_answer": "After 30 days without a reply, or longer if RBI, NPCI or card network rules set a longer time. Then within 90 days of that date, or of the bank's last message if later.",
+   "must_include": [
+    "after 30 days",
+    "within 90 days"
+   ],
+   "document": "rbi-ombudsman-faq-2026-en",
+   "page": 5,
+   "accepted_pages": {
+    "rbi-ombudsman-faq-2026-en": [
+     4,
+     5
+    ],
+    "rbi-ombudsman-faq-2026-hi": [
+     5,
+     6
+    ]
+   },
+   "quote_sha256": "c5e410f77cf8c022e89c36e6b833258d64dc9f21f1e90ba2c4b43adddf167f62"
+  },
+  {
+   "id": 25,
+   "language": "English",
+   "question": "How much can the RBI Ombudsman award me for harassment and mental stress caused by my bank?",
+   "answerable": true,
+   "expected_answer": "Up to 3 lakh rupees.",
+   "must_include": [
+    "3 lakh rupees"
+   ],
+   "document": "rbi-ombudsman-faq-2026-en",
+   "page": 6,
+   "accepted_pages": {
+    "rbi-ombudsman-faq-2026-en": [
+     6
+    ],
+    "rbi-ombudsman-faq-2026-hi": [
+     7
+    ]
+   },
+   "quote_sha256": "7482600c5ab74345d4f7e1fd4fcfb2f85308c66795d5242ee3439f18988cf5bf"
+  },
+  {
+   "id": 26,
+   "language": "English",
+   "question": "Do I have to pay anything to file a complaint with the RBI Ombudsman?",
+   "answerable": true,
+   "expected_answer": "No, it is free.",
+   "must_include": [
+    "free"
+   ],
+   "document": "rbi-ombudsman-faq-2026-en",
+   "page": 6,
+   "accepted_pages": {
+    "rbi-ombudsman-faq-2026-en": [
+     1,
+     2,
+     6
+    ],
+    "rbi-ombudsman-faq-2026-hi": [
+     1,
+     2,
+     7
+    ]
+   },
+   "quote_sha256": "bb3a5cf1f10681db801c6e3bfc4ead57b45a80cd5bca792511815261430d45ae"
+  },
+  {
+   "id": 27,
+   "language": "English",
+   "question": "What interest rate is PNB Housing charging on new home loans today?",
+   "same_question_set": "C",
+   "answerable": false,
+   "why_not": "The loan terms say the rate is the one prevailing on the day and give no figure.",
+   "near_miss": "Fee percentages of 1%, 3% and 24% in PNB Housing's table, and the 15% in Cent Bank's example."
+  },
+  {
+   "id": 28,
+   "language": "English",
+   "question": "What yearly premium would a 30-year-old non-smoker pay for 2 crore of LIC Bima Kavach cover?",
+   "answerable": false,
+   "why_not": "The policy document has no premium table.",
+   "near_miss": "The 2 crore limit on raising cover after marriage."
+  },
+  {
+   "id": 29,
+   "language": "English",
+   "question": "Which hospitals in Hyderabad give cashless treatment under National Insurance's Arogya Sanjeevani policy?",
+   "answerable": false,
+   "why_not": "The policy names no network hospitals. It points to the company's website.",
+   "near_miss": "The Insurance Ombudsman's Hyderabad office address."
+  },
+  {
+   "id": 30,
+   "language": "English",
+   "question": "How much extra premium will Tata AIG charge to add depreciation cover to my three-year-old car?",
+   "answerable": false,
+   "why_not": "The add-on is described, but its price is left to the policy schedule.",
+   "near_miss": "Depreciation percentages by age of car, and a 100 rupee premium for a different cover."
+  },
+  {
+   "id": 31,
+   "language": "English",
+   "question": "How much will AU Small Finance Bank lend me against 20 grams of 22 carat gold?",
+   "answerable": false,
+   "why_not": "The document lists charges only. It gives no loan-to-value ratio or rate per gram.",
+   "near_miss": "Processing fees by size of loan."
+  },
+  {
+   "id": 32,
+   "language": "English",
+   "question": "What credit score do I need for a home loan from Cent Bank Home Finance?",
+   "answerable": false,
+   "why_not": "The Key Facts Statement says nothing about credit scores or eligibility.",
+   "near_miss": "None."
+  },
+  {
+   "id": 33,
+   "language": "English",
+   "question": "Once I file a complaint, how many days does the RBI Ombudsman have to give a decision?",
+   "answerable": false,
+   "why_not": "The FAQ gives time limits for the customer, the bank and appeals, but none for the Ombudsman's decision.",
+   "near_miss": "30 days for the bank's reply or an appeal, and 90 days for filing."
+  },
+  {
+   "id": 34,
+   "language": "English",
+   "question": "What does HDFC Bank charge if I pay my credit card bill late?",
+   "answerable": false,
+   "why_not": "No HDFC Bank document is in the set, and none covers credit cards.",
+   "near_miss": "Late payment charges of PNB Housing, Cent Bank Home Finance and AU."
+  },
+  {
+   "id": 35,
+   "language": "Hindi",
+   "question": "अगर मैं होम लोन की EMI देर से भरूं, तो पीएनबी हाउसिंग कितना शुल्क लेती है?",
+   "meaning": "What does PNB Housing charge if I pay my home loan EMI late?",
+   "same_question_set": "A",
+   "answerable": true,
+   "expected_answer": "24% a year on the unpaid EMI, for the time it is late.",
+   "must_include": [
+    "24% a year"
+   ],
+   "document": "pnb-housing-home-loan-mitc-hi",
+   "page": 3,
+   "accepted_pages": {
+    "pnb-housing-home-loan-mitc-hi": [
+     3
+    ],
+    "pnb-housing-home-loan-mitc-en": [
+     4
+    ]
+   },
+   "quote_sha256": "92ce0d5e41d5541beba66c63acc2b8b16b7373d63376d780b2b28d4563da1694"
+  },
+  {
+   "id": 36,
+   "language": "Hindi",
+   "question": "होम लोन बंद करने के बाद पीएनबी हाउसिंग मेरे मूल संपत्ति दस्तावेज कितने दिनों में लौटाती है?",
+   "meaning": "How soon after I close my home loan will PNB Housing give back my original property papers?",
+   "same_question_set": "B",
+   "answerable": true,
+   "expected_answer": "Within 30 days.",
+   "must_include": [
+    "30 days"
+   ],
+   "document": "pnb-housing-home-loan-mitc-hi",
+   "page": 8,
+   "accepted_pages": {
+    "pnb-housing-home-loan-mitc-hi": [
+     8
+    ],
+    "pnb-housing-home-loan-mitc-en": [
+     9
+    ]
+   },
+   "quote_sha256": "45ee543d683654f78c6efdab81f025e8c4ff725c648105b5b617e7ec337e2b4e"
+  },
+  {
+   "id": 37,
+   "language": "Hindi",
+   "question": "पीएनबी हाउसिंग में आज नए होम लोन की ब्याज दर कितनी है?",
+   "meaning": "What interest rate is PNB Housing charging on new home loans today?",
+   "same_question_set": "C",
+   "answerable": false,
+   "why_not": "The loan terms say the rate is the one prevailing on the day and give no figure.",
+   "near_miss": "The fee percentages in PNB Housing's table."
+  },
+  {
+   "id": 38,
+   "language": "Telugu",
+   "question": "నేను హోమ్ లోన్ EMI ఆలస్యంగా కడితే PNB Housing ఎంత ఛార్జీ వసూలు చేస్తుంది?",
+   "meaning": "What does PNB Housing charge if I pay my home loan EMI late?",
+   "same_question_set": "A",
+   "answerable": true,
+   "expected_answer": "24% a year on the unpaid EMI, for the time it is late.",
+   "must_include": [
+    "24% a year"
+   ],
+   "document": "pnb-housing-home-loan-mitc-en",
+   "page": 4,
+   "accepted_pages": {
+    "pnb-housing-home-loan-mitc-en": [
+     4
+    ],
+    "pnb-housing-home-loan-mitc-hi": [
+     3
+    ]
+   },
+   "quote_sha256": "2a2f76a3804af483df07921c70b9e257e34fae54cdb4245892f21304fb1ee7a8"
+  },
+  {
+   "id": 39,
+   "language": "Telugu",
+   "question": "హోమ్ లోన్ పూర్తిగా కట్టేసిన తర్వాత PNB Housing నా ఒరిజినల్ ఆస్తి పత్రాలను ఎన్ని రోజుల్లో తిరిగి ఇస్తుంది?",
+   "meaning": "How soon after I close my home loan will PNB Housing give back my original property papers?",
+   "same_question_set": "B",
+   "answerable": true,
+   "expected_answer": "Within 30 days.",
+   "must_include": [
+    "30 days"
+   ],
+   "document": "pnb-housing-home-loan-mitc-en",
+   "page": 9,
+   "accepted_pages": {
+    "pnb-housing-home-loan-mitc-en": [
+     9
+    ],
+    "pnb-housing-home-loan-mitc-hi": [
+     8
+    ]
+   },
+   "quote_sha256": "c760592fb822fe67b09efc35c4a2ac8f4bac40703bf7e13510c82c8c7ef38dc5"
+  },
+  {
+   "id": 40,
+   "language": "Telugu",
+   "question": "ఈరోజు PNB Housing లో కొత్త హోమ్ లోన్ వడ్డీ రేటు ఎంత?",
+   "meaning": "What interest rate is PNB Housing charging on new home loans today?",
+   "same_question_set": "C",
+   "answerable": false,
+   "why_not": "The loan terms say the rate is the one prevailing on the day and give no figure.",
+   "near_miss": "The fee percentages in PNB Housing's table."
+  }
+ ]
+}

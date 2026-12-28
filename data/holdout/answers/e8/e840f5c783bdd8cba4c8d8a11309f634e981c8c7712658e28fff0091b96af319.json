@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"borrower_name\": {\n    \"value\": \"Ms. Amrita Palla\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : Ms. Amrita Palla\",\n    \"confidence\": 1.0\n  },\n  \"co_applicant_name\": {\n    \"value\": \"Tara Kadakia\",\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name : Tara Kadakia\",\n    \"confidence\": 1.0\n  },\n  \"loan_account_number\": {\n    \"value\": \"XXXXXXX9913\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX9913\",\n    \"confidence\": 1.0\n  },\n  \"principal_amount\": {\n    \"value\": \"18,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 18,00,000\",\n    \"confidence\": 1.0\n  },\n  \"annual_interest_rate\": {\n    \"value\": \"10.99%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 10.99% per annum\",\n    \"confidence\": 1.0\n  },\n  \"tenure_months\": {\n    \"value\": \"48\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 48 months\",\n    \"confidence\": 1.0\n  },\n  \"emi_amount\": {\n    \"value\": \"46,513\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 46,513\",\n    \"confidence\": 1.0\n  },\n  \"sanction_date\": {\n    \"value\": \"30/12/2025\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 30/12/2025\",\n    \"confidence\": 1.0\n  },\n  \"bank_name\": {\n    \"value\": \"Punjab National Bank\",\n    \"source_page\": 1,\n    \"source_span\": \"PUNJAB NATIONAL BANK\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"PUNB0F8KOY9\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : PUNB0F8KOY9\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Ms. Amrita Palla",
+      "source_page": 1,
+      "source_span": "Borrower Name : Ms. Amrita Palla",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "Tara Kadakia",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : Tara Kadakia",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX9913",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX9913",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "18,00,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 18,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "10.99%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 10.99% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "48",
+      "source_page": 1,
+      "source_span": "Tenure : 48 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "46,513",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 46,513",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "30/12/2025",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 30/12/2025",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "Punjab National Bank",
+      "source_page": 1,
+      "source_span": "PUNJAB NATIONAL BANK",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "PUNB0F8KOY9",
+      "source_page": 1,
+      "source_span": "IFSC Code : PUNB0F8KOY9",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1295,
+  "completion_tokens": 658,
+  "latency_s": 89.43816266600334,
+  "_cached_at": "2026-12-25T20:45:46"
+}

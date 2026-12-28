@@ -1,0 +1,29 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"source_page\": 1,\n    \"source_span\": \"Name : Advik Maharaj\",\n    \"confidence\": 1.0\n  },\n  \"father_name\": {\n    \"source_page\": 1,\n    \"source_span\": \"Father's Name : Charan Chahal\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 07/07/1969\",\n    \"confidence\": 1.0\n  },\n  \"pan_number\": {\n    \"source_page\": 1,\n    \"source_span\": \"XXXXXX935C\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "source_page": 1,
+      "source_span": "Name : Advik Maharaj",
+      "confidence": 1.0
+    },
+    "father_name": {
+      "source_page": 1,
+      "source_span": "Father's Name : Charan Chahal",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "source_page": 1,
+      "source_span": "Date of Birth : 07/07/1969",
+      "confidence": 1.0
+    },
+    "pan_number": {
+      "source_page": 1,
+      "source_span": "XXXXXX935C",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 753,
+  "completion_tokens": 198,
+  "latency_s": 63.88433420799993,
+  "_cached_at": "2026-10-05T18:40:07"
+}

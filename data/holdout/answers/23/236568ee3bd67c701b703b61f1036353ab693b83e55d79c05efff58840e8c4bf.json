@@ -1,0 +1,69 @@
+{
+  "text": "{\"borrower_name\": {\n    \"value\": \"Sathvik Amble\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : Sathvik Amble\",\n    \"confidence\": 1.0\n},\n\"co_applicant_name\": {\n    \"value\": \"Single applicant\",\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name : Single applicant\",\n    \"confidence\": 0.95\n},\n\"loan_account_number\": {\n    \"value\": \"XXXXXXX5095\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX5095\",\n    \"confidence\": 1.0\n},\n\"principal_amount\": {\n    \"value\": \"4,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 4,00,000\",\n    \"confidence\": 1.0\n},\n\"annual_interest_rate\": {\n    \"value\": \"13.36%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 13.36% per annum\",\n    \"confidence\": 1.0\n},\n\"tenure_months\": {\n    \"value\": \"84\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 84 months\",\n    \"confidence\": 1.0\n},\n\"emi_amount\": {\n    \"value\": \"7,355\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 7,355\",\n    \"confidence\": 1.0\n},\n\"sanction_date\": {\n    \"value\": \"25/06/2025\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 25/06/2025\",\n    \"confidence\": 1.0\n},\n\"bank_name\": {\n    \"value\": \"Kotak Mahindra Bank\",\n    \"source_page\": 1,\n    \"source_span\": \"Bank Name : Kotak Mahindra Bank\",\n    \"confidence\": 1.0\n},\n\"ifsc_code\": {\n    \"value\": \"KKBKOLV73PY\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : KKBKOLV73PY\",\n    \"confidence\": 1.0\n}}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Sathvik Amble",
+      "source_page": 1,
+      "source_span": "Borrower Name : Sathvik Amble",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "Single applicant",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : Single applicant",
+      "confidence": 0.95
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX5095",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX5095",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "4,00,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 4,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "13.36%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 13.36% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "84",
+      "source_page": 1,
+      "source_span": "Tenure : 84 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "7,355",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 7,355",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "25/06/2025",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 25/06/2025",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "Kotak Mahindra Bank",
+      "source_page": 1,
+      "source_span": "Bank Name : Kotak Mahindra Bank",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "KKBKOLV73PY",
+      "source_page": 1,
+      "source_span": "IFSC Code : KKBKOLV73PY",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1256,
+  "completion_tokens": 627,
+  "latency_s": 88.9853405419999,
+  "_cached_at": "2026-12-25T20:54:06"
+}

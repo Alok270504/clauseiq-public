@@ -1,0 +1,8 @@
+{
+  "text": "INSUFFICIENT_EVIDENCE\nThe excerpts do not contain information about the maximum permissible interest rate for microfinance lenders, specifically in Bihar.",
+  "parsed": null,
+  "prompt_tokens": 1142,
+  "completion_tokens": 30,
+  "latency_s": 20.430890999996336,
+  "_cached_at": "2026-10-11T22:28:59"
+}

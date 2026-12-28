@@ -1,0 +1,27 @@
+{
+  "about": "Hits of `make privacy` that were looked at and are not Aadhaar numbers. A hit is ignored only while the file, its SHA-256, and the place and count of every hit match this list. Ignored hits are printed on every run. Digits stay masked here too.",
+  "files": [
+    {
+      "file": "data/public_docs/local/ocr/pnb-housing-home-loan-mitc-te/p8.txt",
+      "sha256": "aa0f9e1932002d32025d3be658ae993d6f0bf277a72d4e8a72761a4ef9704613",
+      "hits": 1,
+      "found": [
+        {"where": "line 45", "shown": "XXXX XXXX 0831", "times": 1}
+      ],
+      "reason": "An email address for complaints, printed in English letters. The Telugu OCR misread the letters as digits.",
+      "reviewed_on": "2026-12-26",
+      "reviewed_by": "An AI, against the page image and the text stored in the PDF at the same place."
+    },
+    {
+      "file": "data/public_docs/local/pdf/au-bank-gold-loan-charges.pdf",
+      "sha256": "ba67095770ccdedd3936b265183aa16286847dbac88f4ccf50d987bea0d81e60",
+      "hits": 3,
+      "found": [
+        {"where": "page 1, as shown, 22% across and 37% down", "shown": "XXXX XXXX 0000", "times": 3}
+      ],
+      "reason": "A range of loan sizes in the fee table, two six-digit amounts in rupees joined by a dash. The page is read several ways, so one place counts three times.",
+      "reviewed_on": "2026-12-26",
+      "reviewed_by": "An AI, against the page image and the text stored in the PDF at the same place."
+    }
+  ]
+}

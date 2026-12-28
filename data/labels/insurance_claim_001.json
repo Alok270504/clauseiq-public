@@ -1,0 +1,23 @@
+{
+  "doc_id": "insurance_claim_001",
+  "doc_type": "insurance_claim",
+  "source_file": "insurance_claim_001.pdf",
+  "customer_id": "CUST0005",
+  "reference_name": "Bakhshi Bath",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Bakhshi Bath",
+    "policy_number": "POL/57/3815034",
+    "claim_number": "CLM2026735324",
+    "claim_amount": "Rs. 3,81,300",
+    "sum_insured": "Rs. 7,50,000",
+    "incident_date": "02/05/2026",
+    "claim_date": "10/05/2026",
+    "nominee_name": null,
+    "hospital_or_garage": "Nirmal Nursing Home",
+    "ifsc_code": "HDFC02HPOEV"
+  },
+  "signals": {}
+}

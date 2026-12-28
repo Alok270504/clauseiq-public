@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"borrower_name\": {\n    \"value\": \"Tripti Sibal\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : Tripti Sibal\",\n    \"confidence\": 1.0\n  },\n  \"co_applicant_name\": {\n    \"value\": \"Kevin Palla\",\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name : Kevin Palla\",\n    \"confidence\": 1.0\n  },\n  \"loan_account_number\": {\n    \"value\": \"XXXXXXX8856\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX8856\",\n    \"confidence\": 1.0\n  },\n  \"principal_amount\": {\n    \"value\": \"Rs. 25,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 25,00,000\",\n    \"confidence\": 1.0\n  },\n  \"annual_interest_rate\": {\n    \"value\": \"14.03%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 14.03% per annum\",\n    \"confidence\": 1.0\n  },\n  \"tenure_months\": {\n    \"value\": \"180\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 180 months\",\n    \"confidence\": 1.0\n  },\n  \"emi_amount\": {\n    \"value\": \"Rs. 33,344\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 33,344\",\n    \"confidence\": 1.0\n  },\n  \"sanction_date\": {\n    \"value\": \"13/03/2025\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 13/03/2025\",\n    \"confidence\": 1.0\n  },\n  \"bank_name\": {\n    \"value\": \"Bank of Baroda\",\n    \"source_page\": 1,\n    \"source_span\": \"BANK OF BARODA\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"BARB0452BFS\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : BARB0452BFS\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Tripti Sibal",
+      "source_page": 1,
+      "source_span": "Borrower Name : Tripti Sibal",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "Kevin Palla",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : Kevin Palla",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX8856",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX8856",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "Rs. 25,00,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 25,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "14.03%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 14.03% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "180",
+      "source_page": 1,
+      "source_span": "Tenure : 180 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "Rs. 33,344",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 33,344",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "13/03/2025",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 13/03/2025",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "Bank of Baroda",
+      "source_page": 1,
+      "source_span": "BANK OF BARODA",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "BARB0452BFS",
+      "source_page": 1,
+      "source_span": "IFSC Code : BARB0452BFS",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1293,
+  "completion_tokens": 660,
+  "latency_s": 112.16075191700293,
+  "_cached_at": "2026-10-06T00:35:30"
+}

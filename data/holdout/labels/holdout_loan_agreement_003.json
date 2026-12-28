@@ -1,0 +1,35 @@
+{
+  "doc_id": "holdout_loan_agreement_003",
+  "doc_type": "loan_agreement",
+  "source_file": "holdout_loan_agreement_003.pdf",
+  "customer_id": "CUST0033",
+  "reference_name": "Saksham Dey",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "SAKSHAM DEY",
+    "co_applicant_name": null,
+    "loan_account_number": "XXXXXXX2007",
+    "principal_amount": "Rs. 2,50,000",
+    "annual_interest_rate": "12.72% per annum",
+    "tenure_months": "120 months",
+    "emi_amount": "Rs. 3,692",
+    "sanction_date": "04/02/2026",
+    "bank_name": "ICICI Bank",
+    "ifsc_code": "ICIC07O6YIN"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "capitals",
+    "passport_layout": null,
+    "empty_fields": {
+      "co_applicant_name": {
+        "printed": null,
+        "wording": "blank",
+        "from_defect": false
+      }
+    }
+  }
+}

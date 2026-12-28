@@ -1,0 +1,24 @@
+{
+  "doc_id": "holdout_kyc_address_proof_003",
+  "doc_type": "kyc_address_proof",
+  "source_file": "holdout_kyc_address_proof_003.pdf",
+  "customer_id": "CUST0029",
+  "reference_name": "D. Bains",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "D. Bains",
+    "address": "177, Toor Marg, Malegaon, West Bengal - 543235",
+    "bill_date": "16/08/2026",
+    "service_provider": "Telangana Southern Power Distribution Co. Ltd.",
+    "consumer_number": "XXXXX2101"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "initials",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

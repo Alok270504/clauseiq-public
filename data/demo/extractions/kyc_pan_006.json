@@ -1,0 +1,98 @@
+{
+  "doc_id": "kyc_pan_006",
+  "source_path": "data/raw/kyc_pan_006.pdf",
+  "doc_type": "kyc_pan",
+  "doc_type_label": "PAN Card",
+  "classified_by": "rules",
+  "classifier_confidence": 0.9,
+  "fields": [
+    {
+      "name": "full_name",
+      "value": "Finn Prabhakar",
+      "source_page": 1,
+      "source_span": "Name : Finn Prabhakar",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9044615384615384,
+      "validation_status": "pass",
+      "validation_message": "name matches reference exactly",
+      "confidence": 0.9857,
+      "required": true,
+      "kind": "name",
+      "entity_id": "name:84e776fb3e71a62b"
+    },
+    {
+      "name": "father_name",
+      "value": "Balendra Garg",
+      "source_page": 1,
+      "source_span": "Father's Name : Balendra Garg",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9044615384615384,
+      "validation_status": "not_applicable",
+      "validation_message": "no reference name to cross-check against",
+      "confidence": 0.8857,
+      "required": false,
+      "kind": "name",
+      "entity_id": "name:5475f87c88088950"
+    },
+    {
+      "name": "date_of_birth",
+      "value": "24/10/1974",
+      "source_page": 1,
+      "source_span": "Date of Birth : 24/10/1974",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9044615384615384,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 0.9857,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "pan_number",
+      "value": "XXXXXX355S",
+      "source_page": 1,
+      "source_span": "XXXXXX355S",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9044615384615384,
+      "validation_status": "pass",
+      "validation_message": "valid PAN, holder type Individual",
+      "confidence": 0.9857,
+      "required": true,
+      "kind": "pan",
+      "entity_id": null
+    }
+  ],
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 402,
+      "used_ocr": true,
+      "ocr_confidence": 0.9044615384615384,
+      "image_path": "data/pages/kyc_pan_006/page_001.jpg",
+      "script": "Latin",
+      "language": "en",
+      "ocr_engine": "tesseract"
+    }
+  ],
+  "document_confidence": 0.9714,
+  "requires_review": false,
+  "review_reasons": [],
+  "aadhaar_checksum_valid": null,
+  "mode": "ollama",
+  "model": "gemma3:4b",
+  "prompt_version": "extract_v1@1",
+  "git_sha": "dfe76cd",
+  "latency_s": 1.176,
+  "model_latency_s": 43.106,
+  "prompt_tokens": 748,
+  "completion_tokens": 248,
+  "cache_hit": true,
+  "errors": [],
+  "_label": {
+    "doc_type": "kyc_pan",
+    "is_scanned": true,
+    "defects": [],
+    "customer_id": "CUST0006"
+  }
+}

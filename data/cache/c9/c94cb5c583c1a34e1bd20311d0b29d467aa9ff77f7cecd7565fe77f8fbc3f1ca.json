@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Udyati Oak\",\n    \"source_page\": 1,\n    \"source_span\": \"Consumer Name : Udyati Oak\",\n    \"confidence\": 1.0\n  },\n  \"address\": {\n    \"value\": \"59, Rai Zila, Secunderabad, Gujarat - 530652\",\n    \"source_page\": 1,\n    \"source_span\": \"Service Address\\n59, Rai Zila, Secunderabad, Gujarat - 530652\",\n    \"confidence\": 1.0\n  },\n  \"bill_date\": {\n    \"value\": \"09/02/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Bill Date : 09/02/2026\",\n    \"confidence\": 1.0\n  },\n  \"service_provider\": {\n    \"value\": \"Telangana Southern Power Distribution Co. Ltd.\",\n    \"source_page\": 1,\n    \"source_span\": \"Telangana Southern Power Distribution Co. Ltd.\",\n    \"confidence\": 1.0\n  },\n  \"consumer_number\": {\n    \"value\": \"XXXXX3666\",\n    \"source_page\": 1,\n    \"source_span\": \"Consumer Number : XXXXX3666\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Udyati Oak",
+      "source_page": 1,
+      "source_span": "Consumer Name : Udyati Oak",
+      "confidence": 1.0
+    },
+    "address": {
+      "value": "59, Rai Zila, Secunderabad, Gujarat - 530652",
+      "source_page": 1,
+      "source_span": "Service Address\n59, Rai Zila, Secunderabad, Gujarat - 530652",
+      "confidence": 1.0
+    },
+    "bill_date": {
+      "value": "09/02/2026",
+      "source_page": 1,
+      "source_span": "Bill Date : 09/02/2026",
+      "confidence": 1.0
+    },
+    "service_provider": {
+      "value": "Telangana Southern Power Distribution Co. Ltd.",
+      "source_page": 1,
+      "source_span": "Telangana Southern Power Distribution Co. Ltd.",
+      "confidence": 1.0
+    },
+    "consumer_number": {
+      "value": "XXXXX3666",
+      "source_page": 1,
+      "source_span": "Consumer Number : XXXXX3666",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 807,
+  "completion_tokens": 349,
+  "latency_s": 57.13414995899802,
+  "_cached_at": "2026-10-05T22:01:48"
+}

@@ -1,0 +1,33 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Janani Kaul\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : Janani Kaul\",\n    \"confidence\": 1.0\n  },\n  \"father_name\": {\n    \"value\": \"Hardik Saini\",\n    \"source_page\": 1,\n    \"source_span\": \"Father's Name : Hardik Saini\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"06/01/1982\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 06/01/1982\",\n    \"confidence\": 1.0\n  },\n  \"pan_number\": {\n    \"value\": \"XXXXXX803U\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXXXX803U\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Janani Kaul",
+      "source_page": 1,
+      "source_span": "Name : Janani Kaul",
+      "confidence": 1.0
+    },
+    "father_name": {
+      "value": "Hardik Saini",
+      "source_page": 1,
+      "source_span": "Father's Name : Hardik Saini",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "06/01/1982",
+      "source_page": 1,
+      "source_span": "Date of Birth : 06/01/1982",
+      "confidence": 1.0
+    },
+    "pan_number": {
+      "value": "XXXXXX803U",
+      "source_page": 1,
+      "source_span": "XXXXXX803U",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 746,
+  "completion_tokens": 254,
+  "latency_s": 54.19888816602179,
+  "_cached_at": "2026-10-11T21:58:37"
+}

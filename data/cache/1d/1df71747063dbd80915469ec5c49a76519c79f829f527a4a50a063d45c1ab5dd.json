@@ -1,0 +1,8 @@
+{
+  "text": "The bank must refresh KYC records for a high-risk customer substantially more often than for low or medium-risk customers [rbi-kyc-02-risk-categorisation, page 1, chunk 1]. Specifically, the records are revisited every two years, measured from the last full verification [rbi-kyc-02-risk-categorisation, page 1, chunk 2].",
+  "parsed": null,
+  "prompt_tokens": 1150,
+  "completion_tokens": 86,
+  "latency_s": 31.93315050000092,
+  "_cached_at": "2026-10-11T22:14:19"
+}

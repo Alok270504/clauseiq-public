@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"borrower_name\": {\n    \"value\": \"Aayush Balan\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : Aayush Balan\",\n    \"confidence\": 1.0\n  },\n  \"co_applicant_name\": {\n    \"value\": \"Akshay\",\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name : Akshay\",\n    \"confidence\": 1.0\n  },\n  \"loan_account_number\": {\n    \"value\": \"XXXXXXX8687\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX8687\",\n    \"confidence\": 1.0\n  },\n  \"principal_amount\": {\n    \"value\": \"Rs. 25,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 25,00,000\",\n    \"confidence\": 1.0\n  },\n  \"annual_interest_rate\": {\n    \"value\": \"10.04%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 10.04% per annum\",\n    \"confidence\": 1.0\n  },\n  \"tenure_months\": {\n    \"value\": \"36\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 36 months\",\n    \"confidence\": 1.0\n  },\n  \"emi_amount\": {\n    \"value\": \"Rs. 50,043\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 50,043\",\n    \"confidence\": 1.0\n  },\n  \"sanction_date\": {\n    \"value\": \"21/01/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 21/01/2026\",\n    \"confidence\": 1.0\n  },\n  \"bank_name\": {\n    \"value\": \"Canara Bank\",\n    \"source_page\": 1,\n    \"source_span\": \"CANARA BANK\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"CNRB0L4V2QC\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : CNRB0L4V2QC\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Aayush Balan",
+      "source_page": 1,
+      "source_span": "Borrower Name : Aayush Balan",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "Akshay",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : Akshay",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX8687",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX8687",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "Rs. 25,00,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 25,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "10.04%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 10.04% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "36",
+      "source_page": 1,
+      "source_span": "Tenure : 36 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "Rs. 50,043",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 50,043",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "21/01/2026",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 21/01/2026",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "Canara Bank",
+      "source_page": 1,
+      "source_span": "CANARA BANK",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "CNRB0L4V2QC",
+      "source_page": 1,
+      "source_span": "IFSC Code : CNRB0L4V2QC",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1291,
+  "completion_tokens": 655,
+  "latency_s": 92.36014329099999,
+  "_cached_at": "2026-12-25T21:06:58"
+}

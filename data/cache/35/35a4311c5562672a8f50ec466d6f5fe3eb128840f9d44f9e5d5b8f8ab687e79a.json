@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"borrower_name\": {\n    \"value\": \"Libni Bassi\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : Libni Bassi\",\n    \"confidence\": 1.0\n  },\n  \"co_applicant_name\": {\n    \"value\": \"Baghyawati Kade\",\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name : Baghyawati Kade\",\n    \"confidence\": 1.0\n  },\n  \"loan_account_number\": {\n    \"value\": \"XXXXXXX4303\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX4303\",\n    \"confidence\": 1.0\n  },\n  \"principal_amount\": {\n    \"value\": \"2,50,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 2,50,000\",\n    \"confidence\": 1.0\n  },\n  \"annual_interest_rate\": {\n    \"value\": \"13.09%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 13.09% per annum\",\n    \"confidence\": 1.0\n  },\n  \"tenure_months\": {\n    \"value\": \"24\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 24 months\",\n    \"confidence\": 1.0\n  },\n  \"emi_amount\": {\n    \"value\": \"11,896\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 11,896\",\n    \"confidence\": 1.0\n  },\n  \"sanction_date\": {\n    \"value\": \"02/10/2025\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 02/10/2025\",\n    \"confidence\": 1.0\n  },\n  \"bank_name\": {\n    \"value\": \"Punjab National Bank\",\n    \"source_page\": 1,\n    \"source_span\": \"Punjab National Bank\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"PUNB3ECBPMB\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : PUNB3ECBPMB\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Libni Bassi",
+      "source_page": 1,
+      "source_span": "Borrower Name : Libni Bassi",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "Baghyawati Kade",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : Baghyawati Kade",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX4303",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX4303",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "2,50,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 2,50,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "13.09%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 13.09% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "24",
+      "source_page": 1,
+      "source_span": "Tenure : 24 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "11,896",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 11,896",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "02/10/2025",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 02/10/2025",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "Punjab National Bank",
+      "source_page": 1,
+      "source_span": "Punjab National Bank",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "PUNB3ECBPMB",
+      "source_page": 1,
+      "source_span": "IFSC Code : PUNB3ECBPMB",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1294,
+  "completion_tokens": 651,
+  "latency_s": 81.28521612500117,
+  "_cached_at": "2026-10-06T07:58:04"
+}

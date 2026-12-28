@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"D. Bains\",\n    \"source_page\": 1,\n    \"source_span\": \"Consumer Name : D. Bains\",\n    \"confidence\": 1.0\n  },\n  \"address\": {\n    \"value\": \"177, Toor Marg, Malegaon, West Bengal - 543235\",\n    \"source_page\": 1,\n    \"source_span\": \"Service Address 177, Toor Marg, Malegaon, West Bengal - 543235\",\n    \"confidence\": 1.0\n  },\n  \"bill_date\": {\n    \"value\": \"16/08/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Bill Date : 16/08/2026\",\n    \"confidence\": 1.0\n  },\n  \"service_provider\": {\n    \"value\": \"Telangana Southern Power Distribution Co. Ltd.\",\n    \"source_page\": 1,\n    \"source_span\": \"Telangana Southern Power Distribution Co. Ltd.\",\n    \"confidence\": 1.0\n  },\n  \"consumer_number\": {\n    \"value\": \"XXXXX2101\",\n    \"source_page\": 1,\n    \"source_span\": \"Consumer Number : XXXXX2101\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "D. Bains",
+      "source_page": 1,
+      "source_span": "Consumer Name : D. Bains",
+      "confidence": 1.0
+    },
+    "address": {
+      "value": "177, Toor Marg, Malegaon, West Bengal - 543235",
+      "source_page": 1,
+      "source_span": "Service Address 177, Toor Marg, Malegaon, West Bengal - 543235",
+      "confidence": 1.0
+    },
+    "bill_date": {
+      "value": "16/08/2026",
+      "source_page": 1,
+      "source_span": "Bill Date : 16/08/2026",
+      "confidence": 1.0
+    },
+    "service_provider": {
+      "value": "Telangana Southern Power Distribution Co. Ltd.",
+      "source_page": 1,
+      "source_span": "Telangana Southern Power Distribution Co. Ltd.",
+      "confidence": 1.0
+    },
+    "consumer_number": {
+      "value": "XXXXX2101",
+      "source_page": 1,
+      "source_span": "Consumer Number : XXXXX2101",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 799,
+  "completion_tokens": 352,
+  "latency_s": 49.95848837499943,
+  "_cached_at": "2026-12-25T20:20:39"
+}

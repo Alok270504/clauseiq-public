@@ -1,0 +1,23 @@
+{
+  "doc_id": "insurance_claim_019",
+  "doc_type": "insurance_claim",
+  "source_file": "insurance_claim_019.pdf",
+  "customer_id": "CUST0023",
+  "reference_name": "Idika Biswas",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Idika Biswas",
+    "policy_number": "POL/65/9249789",
+    "claim_number": "CLM2026195674",
+    "claim_amount": "Rs. 3,09,100",
+    "sum_insured": "Rs. 7,50,000",
+    "incident_date": "02/06/2026",
+    "claim_date": "12/06/2026",
+    "nominee_name": null,
+    "hospital_or_garage": "Shree Krishna Medical Centre",
+    "ifsc_code": "HDFC0S25HBP"
+  },
+  "signals": {}
+}

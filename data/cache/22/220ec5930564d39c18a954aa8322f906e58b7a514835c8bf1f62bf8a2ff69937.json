@@ -1,0 +1,8 @@
+{
+  "text": "INSUFFICIENT_EVIDENCE\nThe excerpts do not contain information about capital adequacy ratios for small finance banks.",
+  "parsed": null,
+  "prompt_tokens": 1120,
+  "completion_tokens": 24,
+  "latency_s": 19.195508167002117,
+  "_cached_at": "2026-10-11T22:29:37"
+}

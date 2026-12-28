@@ -1,0 +1,23 @@
+{
+  "doc_id": "loan_agreement_007",
+  "doc_type": "loan_agreement",
+  "source_file": "loan_agreement_007.pdf",
+  "customer_id": "CUST0014",
+  "reference_name": "Gayathri Lanka",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Gayathri Lanka",
+    "co_applicant_name": null,
+    "loan_account_number": "XXXXXXX3669",
+    "principal_amount": "Rs. 12,00,000",
+    "annual_interest_rate": "12.53% per annum",
+    "tenure_months": "120 months",
+    "emi_amount": "Rs. 17,586",
+    "sanction_date": "22/06/2026",
+    "bank_name": "Kotak Mahindra Bank",
+    "ifsc_code": "KKBK0JOYJNE"
+  },
+  "signals": {}
+}

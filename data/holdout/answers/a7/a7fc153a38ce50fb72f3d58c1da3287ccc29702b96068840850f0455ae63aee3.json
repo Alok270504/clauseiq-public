@@ -1,0 +1,69 @@
+{
+  "text": "{\"borrower_name\": {\n    \"value\": \"Ishita Kale\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : Ishita Kale\",\n    \"confidence\": 1.0\n},\n\"co_applicant_name\": {\n    \"value\": \"S. GARG\",\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name : S. GARG\",\n    \"confidence\": 1.0\n},\n\"loan_account_number\": {\n    \"value\": \"XXXXXXX7950\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX7950\",\n    \"confidence\": 1.0\n},\n\"principal_amount\": {\n    \"value\": \"Rs. 18,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Purpose of Loan : Rs. 18,00,000\",\n    \"confidence\": 1.0\n},\n\"annual_interest_rate\": {\n    \"value\": \"12.65%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 12.65% per annum\",\n    \"confidence\": 1.0\n},\n\"tenure_months\": {\n    \"value\": \"48\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 48 months\",\n    \"confidence\": 1.0\n},\n\"emi_amount\": {\n    \"value\": \"Rs. 35,503\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 35,503\",\n    \"confidence\": 1.0\n},\n\"sanction_date\": {\n    \"value\": \"25/07/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 25/07/2026\",\n    \"confidence\": 1.0\n},\n\"bank_name\": {\n    \"value\": \"HDFC Bank\",\n    \"source_page\": 1,\n    \"source_span\": \"Bank Name : HDFC Bank\",\n    \"confidence\": 1.0\n},\n\"ifsc_code\": {\n    \"value\": \"HDFCORW10BM\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : HDFCORW10BM\",\n    \"confidence\": 1.0\n}}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Ishita Kale",
+      "source_page": 1,
+      "source_span": "Borrower Name : Ishita Kale",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "S. GARG",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : S. GARG",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX7950",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX7950",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "Rs. 18,00,000",
+      "source_page": 1,
+      "source_span": "Purpose of Loan : Rs. 18,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "12.65%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 12.65% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "48",
+      "source_page": 1,
+      "source_span": "Tenure : 48 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "Rs. 35,503",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 35,503",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "25/07/2026",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 25/07/2026",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "HDFC Bank",
+      "source_page": 1,
+      "source_span": "Bank Name : HDFC Bank",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "HDFCORW10BM",
+      "source_page": 1,
+      "source_span": "IFSC Code : HDFCORW10BM",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1250,
+  "completion_tokens": 632,
+  "latency_s": 89.89558950000355,
+  "_cached_at": "2026-12-25T20:55:51"
+}

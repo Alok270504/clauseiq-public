@@ -1,0 +1,8 @@
+{
+  "text": "Yes, there is a threshold for certain reports. [rbi-aml-06-monitoring-str, page 1, chunk 1] states that aggregated cash transactions above a specified value in a month, and transactions involving forged or counterfeit currency, are reported because they meet an objective test. Furthermore, [rbi-aml-06-monitoring-str, page 1, chunk 2] clarifies that a transaction of any value becomes reportable when it gives rise to a reasonable ground of suspicion.",
+  "parsed": null,
+  "prompt_tokens": 1059,
+  "completion_tokens": 106,
+  "latency_s": 26.364247999998042,
+  "_cached_at": "2026-10-11T22:20:36"
+}

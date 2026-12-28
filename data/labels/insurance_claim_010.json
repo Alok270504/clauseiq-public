@@ -1,0 +1,25 @@
+{
+  "doc_id": "insurance_claim_010",
+  "doc_type": "insurance_claim",
+  "source_file": "insurance_claim_010.pdf",
+  "customer_id": "CUST0014",
+  "reference_name": "Gayathri Lanka",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "future_dated"
+  ],
+  "fields": {
+    "insured_name": "Gayathri Lanka",
+    "policy_number": "POL/71/8389840",
+    "claim_number": "CLM2026457256",
+    "claim_amount": "Rs. 1,46,500",
+    "sum_insured": "Rs. 3,00,000",
+    "incident_date": "21/05/2026",
+    "claim_date": "16/04/2026",
+    "nominee_name": "Faqid Dixit",
+    "hospital_or_garage": "Shree Auto Works",
+    "ifsc_code": "KKBK0JOYJNE"
+  },
+  "signals": {}
+}

@@ -1,0 +1,25 @@
+{
+  "doc_id": "loan_agreement_004",
+  "doc_type": "loan_agreement",
+  "source_file": "loan_agreement_004.pdf",
+  "customer_id": "CUST0011",
+  "reference_name": "Nandini Saran",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [
+    "emi_mismatch"
+  ],
+  "fields": {
+    "borrower_name": "Nandini Saran",
+    "co_applicant_name": "Diya Bora",
+    "loan_account_number": "XXXXXXX0883",
+    "principal_amount": "Rs. 7,50,000",
+    "annual_interest_rate": "14.09% per annum",
+    "tenure_months": "60 months",
+    "emi_amount": "Rs. 25,355",
+    "sanction_date": "08/01/2026",
+    "bank_name": "Bank of Baroda",
+    "ifsc_code": "BARB0G1WU16"
+  },
+  "signals": {}
+}

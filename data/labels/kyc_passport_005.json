@@ -1,0 +1,19 @@
+{
+  "doc_id": "kyc_passport_005",
+  "doc_type": "kyc_passport",
+  "source_file": "kyc_passport_005.pdf",
+  "customer_id": "CUST0022",
+  "reference_name": "Neelima Kalla",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Neelima Kalla",
+    "passport_number": "XXXXXX82",
+    "date_of_birth": "04/04/2004",
+    "date_of_issue": "04/03/2025",
+    "date_of_expiry": "02/03/2035",
+    "place_of_issue": "Howrah"
+  },
+  "signals": {}
+}

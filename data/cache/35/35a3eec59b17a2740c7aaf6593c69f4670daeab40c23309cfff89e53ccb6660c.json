@@ -1,0 +1,8 @@
+{
+  "text": "No, loan disbursement must move directly between the borrower’s bank account and the regulated lender’s bank account [rbi-lending-09-digital-lending, page 1, chunk 1]. A service provider operating the digital interface must not sit in the payment path, and pass-through or pool accounts controlled by such a provider are not permitted [rbi-lending-09-digital-lending, page 1, chunk 1].",
+  "parsed": null,
+  "prompt_tokens": 1169,
+  "completion_tokens": 99,
+  "latency_s": 26.556171292002546,
+  "_cached_at": "2026-10-11T22:23:34"
+}

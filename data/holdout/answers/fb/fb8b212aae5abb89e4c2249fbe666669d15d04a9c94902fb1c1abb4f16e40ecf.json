@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Amol\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : Amol\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"27/09/1984\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 27/09/1984\",\n    \"confidence\": 1.0\n  },\n  \"gender\": {\n    \"value\": \"Male\",\n    \"source_page\": 1,\n    \"source_span\": \"PHOTO Gender : Male\",\n    \"confidence\": 1.0\n  },\n  \"aadhaar_number\": {\n    \"value\": \"XXXX XXXX 0712\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXX XXXX 0712\",\n    \"confidence\": 0.9\n  },\n  \"address\": {\n    \"value\": \"171C, Nath Path, Pondicherry, Telangana - 768443\",\n    \"source_page\": 1,\n    \"source_span\": \"Address\\n171C, Nath Path, Pondicherry, Telangana - 768443\",\n    \"confidence\": 0.8\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Amol",
+      "source_page": 1,
+      "source_span": "Name : Amol",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "27/09/1984",
+      "source_page": 1,
+      "source_span": "Date of Birth : 27/09/1984",
+      "confidence": 1.0
+    },
+    "gender": {
+      "value": "Male",
+      "source_page": 1,
+      "source_span": "PHOTO Gender : Male",
+      "confidence": 1.0
+    },
+    "aadhaar_number": {
+      "value": "XXXX XXXX 0712",
+      "source_page": 1,
+      "source_span": "XXXX XXXX 0712",
+      "confidence": 0.9
+    },
+    "address": {
+      "value": "171C, Nath Path, Pondicherry, Telangana - 768443",
+      "source_page": 1,
+      "source_span": "Address\n171C, Nath Path, Pondicherry, Telangana - 768443",
+      "confidence": 0.8
+    }
+  },
+  "prompt_tokens": 754,
+  "completion_tokens": 328,
+  "latency_s": 40.07766512499802,
+  "_cached_at": "2026-12-25T20:14:45"
+}

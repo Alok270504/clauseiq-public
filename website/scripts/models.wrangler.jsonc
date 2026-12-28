@@ -1,0 +1,7 @@
+{
+  // Only for scripts on this machine: a way to reach Cloudflare's models, with nothing else in it.
+  "name": "clauseiq-scripts",
+  "compatibility_date": "2026-04-01",
+  "ai": { "binding": "AI", "remote": true },
+  "send_metrics": false
+}

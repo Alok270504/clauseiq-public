@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Upkaar Dara\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : Upkaar Dara\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"29/08/1969\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 29/08/1969\",\n    \"confidence\": 1.0\n  },\n  \"gender\": {\n    \"value\": \"Male\",\n    \"source_page\": 1,\n    \"source_span\": \"Gender : Male\",\n    \"confidence\": 1.0\n  },\n  \"aadhaar_number\": {\n    \"value\": \"XXXX XXXX 5620\",\n    \"source_page\": 1,\n    \"source_span\": \"Aadhaar - Aam Aadmi ka Adhikar\",\n    \"confidence\": 0.9\n  },\n  \"address\": {\n    \"value\": \"123, Karpe, Chennai, Gujarat - 423119\",\n    \"source_page\": 1,\n    \"source_span\": \"Address 123, Karpe, Chennai, Gujarat - 423119\",\n    \"confidence\": 0.9\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Upkaar Dara",
+      "source_page": 1,
+      "source_span": "Name : Upkaar Dara",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "29/08/1969",
+      "source_page": 1,
+      "source_span": "Date of Birth : 29/08/1969",
+      "confidence": 1.0
+    },
+    "gender": {
+      "value": "Male",
+      "source_page": 1,
+      "source_span": "Gender : Male",
+      "confidence": 1.0
+    },
+    "aadhaar_number": {
+      "value": "XXXX XXXX 5620",
+      "source_page": 1,
+      "source_span": "Aadhaar - Aam Aadmi ka Adhikar",
+      "confidence": 0.9
+    },
+    "address": {
+      "value": "123, Karpe, Chennai, Gujarat - 423119",
+      "source_page": 1,
+      "source_span": "Address 123, Karpe, Chennai, Gujarat - 423119",
+      "confidence": 0.9
+    }
+  },
+  "prompt_tokens": 743,
+  "completion_tokens": 328,
+  "latency_s": 44.61920233399724,
+  "_cached_at": "2026-10-11T21:55:48"
+}

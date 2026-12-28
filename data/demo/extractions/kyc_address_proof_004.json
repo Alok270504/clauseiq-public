@@ -1,0 +1,112 @@
+{
+  "doc_id": "kyc_address_proof_004",
+  "source_path": "data/raw/kyc_address_proof_004.pdf",
+  "doc_type": "kyc_address_proof",
+  "doc_type_label": "Address Proof (Utility Bill)",
+  "classified_by": "rules",
+  "classifier_confidence": 0.99,
+  "fields": [
+    {
+      "name": "full_name",
+      "value": "Bakhshi Bath",
+      "source_page": 1,
+      "source_span": "Consumer Name : Bakhshi Bath",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9228048780487805,
+      "validation_status": "pass",
+      "validation_message": "name matches reference exactly",
+      "confidence": 0.9884,
+      "required": true,
+      "kind": "name",
+      "entity_id": "name:257eca2e4bc4819d"
+    },
+    {
+      "name": "address",
+      "value": "188C, Rai Zila, Malda, Karnataka - 668583",
+      "source_page": 1,
+      "source_span": "Service Address 188C, Rai Zila, Malda, Karnataka - 668583",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9228048780487805,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'address'",
+      "confidence": 0.8884,
+      "required": true,
+      "kind": "address",
+      "entity_id": "address:34ba3a8cc94962db"
+    },
+    {
+      "name": "bill_date",
+      "value": "06/08/2026",
+      "source_page": 1,
+      "source_span": "Bill Date : 06/08/2026",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9228048780487805,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 0.9884,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "service_provider",
+      "value": "Tamil Nadu Generation and Distribution Corporation",
+      "source_page": 1,
+      "source_span": "Tamil Nadu Generation and Distribution Corporation",
+      "llm_confidence": 0.9,
+      "ocr_quality": 0.9228048780487805,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'text'",
+      "confidence": 0.8434,
+      "required": false,
+      "kind": "text",
+      "entity_id": null
+    },
+    {
+      "name": "consumer_number",
+      "value": "XXXXX3584",
+      "source_page": 1,
+      "source_span": "Consumer Number : XXXXX3584",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9228048780487805,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'account'",
+      "confidence": 0.8884,
+      "required": false,
+      "kind": "account",
+      "entity_id": null
+    }
+  ],
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 511,
+      "used_ocr": true,
+      "ocr_confidence": 0.9228048780487805,
+      "image_path": "data/pages/kyc_address_proof_004/page_001.jpg",
+      "script": "Latin",
+      "language": "en",
+      "ocr_engine": "tesseract"
+    }
+  ],
+  "document_confidence": 0.9328,
+  "requires_review": false,
+  "review_reasons": [],
+  "aadhaar_checksum_valid": null,
+  "mode": "ollama",
+  "model": "gemma3:4b",
+  "prompt_version": "extract_v1@1",
+  "git_sha": "dfe76cd",
+  "latency_s": 1.289,
+  "model_latency_s": 47.577,
+  "prompt_tokens": 792,
+  "completion_tokens": 346,
+  "cache_hit": true,
+  "errors": [],
+  "_label": {
+    "doc_type": "kyc_address_proof",
+    "is_scanned": true,
+    "defects": [],
+    "customer_id": "CUST0005"
+  }
+}

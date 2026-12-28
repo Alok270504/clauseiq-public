@@ -1,0 +1,112 @@
+{
+  "doc_id": "kyc_aadhaar_005",
+  "source_path": "data/raw/kyc_aadhaar_005.pdf",
+  "doc_type": "kyc_aadhaar",
+  "doc_type_label": "Aadhaar",
+  "classified_by": "rules",
+  "classifier_confidence": 0.9,
+  "fields": [
+    {
+      "name": "full_name",
+      "value": "Gayathri Lanka",
+      "source_page": 1,
+      "source_span": "Name : Gayathri Lanka",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.94375,
+      "validation_status": "pass",
+      "validation_message": "name matches reference exactly",
+      "confidence": 0.9916,
+      "required": true,
+      "kind": "name",
+      "entity_id": "name:1b01f356060311e5"
+    },
+    {
+      "name": "date_of_birth",
+      "value": "02/02/1983",
+      "source_page": 1,
+      "source_span": "Date of Birth : 02/02/1983",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.94375,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 0.9916,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "gender",
+      "value": "Female",
+      "source_page": 1,
+      "source_span": "Gender : Female",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.94375,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'text'",
+      "confidence": 0.8916,
+      "required": false,
+      "kind": "text",
+      "entity_id": null
+    },
+    {
+      "name": "aadhaar_number",
+      "value": "XXXX XXXX 5582",
+      "source_page": 1,
+      "source_span": "Aadhaar - XXXX XXXX 5582",
+      "llm_confidence": 0.9,
+      "ocr_quality": 0.94375,
+      "validation_status": "pass",
+      "validation_message": "masked Aadhaar, last 4 digits present",
+      "confidence": 0.9466,
+      "required": true,
+      "kind": "aadhaar",
+      "entity_id": null
+    },
+    {
+      "name": "address",
+      "value": "213C, Muni Ganj, Dindigul, Telangana - 607733",
+      "source_page": 1,
+      "source_span": "Address 213C, Muni Ganj, Dindigul, Telangana - 607733",
+      "llm_confidence": 0.9,
+      "ocr_quality": 0.94375,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'address'",
+      "confidence": 0.8466,
+      "required": false,
+      "kind": "address",
+      "entity_id": "address:b1221babbb8be852"
+    }
+  ],
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 342,
+      "used_ocr": true,
+      "ocr_confidence": 0.94375,
+      "image_path": "data/pages/kyc_aadhaar_005/page_001.jpg",
+      "script": "Latin",
+      "language": "en",
+      "ocr_engine": "tesseract"
+    }
+  ],
+  "document_confidence": 0.9497,
+  "requires_review": false,
+  "review_reasons": [],
+  "aadhaar_checksum_valid": true,
+  "mode": "ollama",
+  "model": "gemma3:4b",
+  "prompt_version": "extract_v1@1",
+  "git_sha": "dfe76cd",
+  "latency_s": 1.061,
+  "model_latency_s": 48.707,
+  "prompt_tokens": 749,
+  "completion_tokens": 341,
+  "cache_hit": true,
+  "errors": [],
+  "_label": {
+    "doc_type": "kyc_aadhaar",
+    "is_scanned": true,
+    "defects": [],
+    "customer_id": "CUST0014"
+  }
+}

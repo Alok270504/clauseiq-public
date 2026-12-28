@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Lopa Kanda\",\n    \"source_page\": 1,\n    \"source_span\": \"Consumer Name : Lopa Kanda\",\n    \"confidence\": 1.0\n  },\n  \"address\": {\n    \"value\": null,\n    \"source_page\": 1,\n    \"source_span\": \"Service Address\\n(address not printed)\",\n    \"confidence\": 1.0\n  },\n  \"bill_date\": {\n    \"value\": \"10/09/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Bill Date : 10/09/2026\",\n    \"confidence\": 1.0\n  },\n  \"service_provider\": {\n    \"value\": \"BSES Rajdhani Power Ltd.\",\n    \"source_page\": 1,\n    \"source_span\": \"BSES Rajdhani Power Ltd.\",\n    \"confidence\": 1.0\n  },\n  \"consumer_number\": {\n    \"value\": \"XXXXX6943\",\n    \"source_page\": 1,\n    \"source_span\": \"Consumer Number : XXXXX6943\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Lopa Kanda",
+      "source_page": 1,
+      "source_span": "Consumer Name : Lopa Kanda",
+      "confidence": 1.0
+    },
+    "address": {
+      "value": null,
+      "source_page": 1,
+      "source_span": "Service Address\n(address not printed)",
+      "confidence": 1.0
+    },
+    "bill_date": {
+      "value": "10/09/2026",
+      "source_page": 1,
+      "source_span": "Bill Date : 10/09/2026",
+      "confidence": 1.0
+    },
+    "service_provider": {
+      "value": "BSES Rajdhani Power Ltd.",
+      "source_page": 1,
+      "source_span": "BSES Rajdhani Power Ltd.",
+      "confidence": 1.0
+    },
+    "consumer_number": {
+      "value": "XXXXX6943",
+      "source_page": 1,
+      "source_span": "Consumer Number : XXXXX6943",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 791,
+  "completion_tokens": 311,
+  "latency_s": 65.98948587500126,
+  "_cached_at": "2026-10-05T22:05:30"
+}

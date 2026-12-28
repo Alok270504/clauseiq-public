@@ -1,0 +1,35 @@
+{
+  "doc_id": "holdout_insurance_claim_001",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_001.pdf",
+  "customer_id": "CUST0051",
+  "reference_name": "Neil D'Mello",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "NEIL D'MELLO",
+    "policy_number": "POL/74/5418091",
+    "claim_number": "CLM2026347841",
+    "claim_amount": "Rs. 1,02,900",
+    "sum_insured": "Rs. 5,00,000",
+    "incident_date": "05/06/2026",
+    "claim_date": "15/06/2026",
+    "nominee_name": null,
+    "hospital_or_garage": "Nirmal Nursing Home",
+    "ifsc_code": "SBIN0P6LBNH"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "apostrophe or hyphen",
+    "name_style": "capitals",
+    "passport_layout": null,
+    "empty_fields": {
+      "nominee_name": {
+        "printed": "Not yet decided",
+        "wording": "wording the rule does not cover",
+        "from_defect": false
+      }
+    }
+  }
+}

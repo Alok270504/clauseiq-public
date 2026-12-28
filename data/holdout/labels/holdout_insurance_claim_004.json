@@ -1,0 +1,37 @@
+{
+  "doc_id": "holdout_insurance_claim_004",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_004.pdf",
+  "customer_id": "CUST0054",
+  "reference_name": "Harita Shenoy",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "future_dated"
+  ],
+  "fields": {
+    "insured_name": "Harita Shenoy",
+    "policy_number": "POL/70/8491073",
+    "claim_number": "CLM2026764062",
+    "claim_amount": "Rs. 2,58,800",
+    "sum_insured": "Rs. 10,00,000",
+    "incident_date": "29/04/2026",
+    "claim_date": "25/03/2026",
+    "nominee_name": "Ms. Kamala Behl",
+    "hospital_or_garage": null,
+    "ifsc_code": "BARB0H5Q92F"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {
+      "hospital_or_garage": {
+        "printed": "N.A.",
+        "wording": "N/A",
+        "from_defect": false
+      }
+    }
+  }
+}

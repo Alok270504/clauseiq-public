@@ -1,0 +1,40 @@
+{
+  "doc_id": "holdout_insurance_claim_006",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_006.pdf",
+  "customer_id": "CUST0056",
+  "reference_name": "Ladli Anirudh Saraf",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "LADLI ANIRUDH SARAF",
+    "policy_number": "POL/83/5274319",
+    "claim_number": "CLM2026321404",
+    "claim_amount": "Rs. 66,100",
+    "sum_insured": "Rs. 2,00,000",
+    "incident_date": "14/07/2026",
+    "claim_date": "28/07/2026",
+    "nominee_name": null,
+    "hospital_or_garage": null,
+    "ifsc_code": "CNRB0MXKDLP"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "three words",
+    "name_style": "capitals",
+    "passport_layout": null,
+    "empty_fields": {
+      "nominee_name": {
+        "printed": "N/A",
+        "wording": "N/A",
+        "from_defect": false
+      },
+      "hospital_or_garage": {
+        "printed": "No treatment taken",
+        "wording": "wording the rule does not cover",
+        "from_defect": false
+      }
+    }
+  }
+}

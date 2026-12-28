@@ -1,0 +1,8 @@
+{
+  "text": "The most common deficiencies in a health insurance claim file are mechanical errors [irdai-12-health-claim-documents, page 1, chunk 2]. These include discrepancies between the claimant’s name and the policy name, inconsistent dates of the incident, claims exceeding the sum insured, and incorrect bank account details. The system can detect these without clinical judgement [irdai-12-health-claim-documents, page 1, chunk 2]. Furthermore, a missing required field can also be a deficiency [irdai-12-health-claim-documents, page 1, chunk 2].",
+  "parsed": null,
+  "prompt_tokens": 1089,
+  "completion_tokens": 128,
+  "latency_s": 28.620906458003446,
+  "_cached_at": "2026-10-11T22:26:03"
+}

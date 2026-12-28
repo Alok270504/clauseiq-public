@@ -1,0 +1,35 @@
+{
+  "doc_id": "holdout_loan_agreement_004",
+  "doc_type": "loan_agreement",
+  "source_file": "holdout_loan_agreement_004.pdf",
+  "customer_id": "CUST0034",
+  "reference_name": "Naveen Dewan",
+  "is_scanned": true,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Naveen Dewan",
+    "co_applicant_name": null,
+    "loan_account_number": "XXXXXXX7321",
+    "principal_amount": "Rs. 4,00,000",
+    "annual_interest_rate": "12.87% per annum",
+    "tenure_months": "48 months",
+    "emi_amount": "Rs. 10,705",
+    "sanction_date": "23/11/2024",
+    "bank_name": "ICICI Bank",
+    "ifsc_code": "ICIC0XHR82X"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {
+      "co_applicant_name": {
+        "printed": "NIL",
+        "wording": "Nil",
+        "from_defect": false
+      }
+    }
+  }
+}

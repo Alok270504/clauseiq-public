@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"IKSHITA SEM\",\n    \"source_page\": 1,\n    \"source_span\": \"Surname : SEM Given Name(s) : IKSHITA\",\n    \"confidence\": 1.0\n  },\n  \"passport_number\": {\n    \"value\": \"XXXXXX18\",\n    \"source_page\": 1,\n    \"source_span\": \"Passport No. : XXXXXX18\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"31/10/1973\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 31/10/1973\",\n    \"confidence\": 1.0\n  },\n  \"date_of_issue\": {\n    \"value\": \"03/08/2025\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Issue : 03/08/2025\",\n    \"confidence\": 1.0\n  },\n  \"date_of_expiry\": {\n    \"value\": \"01/08/2035\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Expiry : 01/08/2035\",\n    \"confidence\": 1.0\n  },\n  \"place_of_issue\": {\n    \"value\": \"Mathura\",\n    \"source_page\": 1,\n    \"source_span\": \"Place of Issue : Mathura\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "IKSHITA SEM",
+      "source_page": 1,
+      "source_span": "Surname : SEM Given Name(s) : IKSHITA",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX18",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX18",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "31/10/1973",
+      "source_page": 1,
+      "source_span": "Date of Birth : 31/10/1973",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "03/08/2025",
+      "source_page": 1,
+      "source_span": "Date of Issue : 03/08/2025",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "01/08/2035",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 01/08/2035",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": "Mathura",
+      "source_page": 1,
+      "source_span": "Place of Issue : Mathura",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 801,
+  "completion_tokens": 408,
+  "latency_s": 68.09476004099997,
+  "_cached_at": "2026-12-25T20:34:25"
+}

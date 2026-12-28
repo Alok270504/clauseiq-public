@@ -1,0 +1,31 @@
+{
+  "doc_id": "holdout_loan_agreement_013",
+  "doc_type": "loan_agreement",
+  "source_file": "holdout_loan_agreement_013.pdf",
+  "customer_id": "CUST0043",
+  "reference_name": "Urishilla Sengupta",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [
+    "invalid_ifsc"
+  ],
+  "fields": {
+    "borrower_name": "URISHILLA SENGUPTA",
+    "co_applicant_name": "Amara Misra",
+    "loan_account_number": "XXXXXXX7102",
+    "principal_amount": "Rs. 18,00,000",
+    "annual_interest_rate": "8.61% per annum",
+    "tenure_months": "84 months",
+    "emi_amount": "Rs. 28,605",
+    "sanction_date": "26/08/2026",
+    "bank_name": "Axis Bank",
+    "ifsc_code": "UTIB2HHBKI3"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "capitals",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

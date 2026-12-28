@@ -1,0 +1,35 @@
+{
+  "doc_id": "holdout_insurance_claim_017",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_017.pdf",
+  "customer_id": "CUST0067",
+  "reference_name": "Andrew Dev Burman",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Shri Andrew Dev Burman",
+    "policy_number": "POL/13/8876342",
+    "claim_number": "CLM2026703691",
+    "claim_amount": "Rs. 4,83,400",
+    "sum_insured": "Rs. 10,00,000",
+    "incident_date": "14/09/2026",
+    "claim_date": "02/10/2026",
+    "nominee_name": "Mr. Rohan Kala",
+    "hospital_or_garage": null,
+    "ifsc_code": "KKBK0CX4KL5"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two-word surname",
+    "name_style": "title",
+    "passport_layout": null,
+    "empty_fields": {
+      "hospital_or_garage": {
+        "printed": "Treated at home",
+        "wording": "wording the rule does not cover",
+        "from_defect": false
+      }
+    }
+  }
+}

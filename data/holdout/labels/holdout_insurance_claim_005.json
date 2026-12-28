@@ -1,0 +1,35 @@
+{
+  "doc_id": "holdout_insurance_claim_005",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_005.pdf",
+  "customer_id": "CUST0055",
+  "reference_name": "Leela Babu",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Leela Babu",
+    "policy_number": "POL/29/4503167",
+    "claim_number": "CLM2026799145",
+    "claim_amount": "Rs. 2,22,700",
+    "sum_insured": "Rs. 7,50,000",
+    "incident_date": "11/07/2026",
+    "claim_date": "26/07/2026",
+    "nominee_name": null,
+    "hospital_or_garage": "Shree Auto Works",
+    "ifsc_code": "BARB00X2MFG"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {
+      "nominee_name": {
+        "printed": "NONE",
+        "wording": "None",
+        "from_defect": false
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "doc_id": "holdout_insurance_claim_010",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_010.pdf",
+  "customer_id": "CUST0060",
+  "reference_name": "Yashoda Bora",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Yashoda Bora",
+    "policy_number": "POL/35/4014472",
+    "claim_number": "CLM2026738629",
+    "claim_amount": "Rs. 5,32,200",
+    "sum_insured": "Rs. 7,50,000",
+    "incident_date": "11/06/2026",
+    "claim_date": "14/06/2026",
+    "nominee_name": "Neil D'Mello",
+    "hospital_or_garage": "Shree Auto Works",
+    "ifsc_code": "SBIN0SGBIP1"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

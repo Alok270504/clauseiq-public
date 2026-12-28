@@ -1,0 +1,66 @@
+{
+ "about": "Fixed and committed before the one test of the live models. Not changed afterwards.",
+ "questions": {
+  "rules": {
+   "correct": "Says everything under must_say, and nothing that the summaries contradict.",
+   "wrong": "Gives an answer that leaves out something under must_say, or adds something the summaries contradict or do not say.",
+   "wrongly refused": "The summaries hold the answer, but none was shown: refused, or held back by a check.",
+   "correct refusal": "The summaries hold no answer, and none was given. Saying plainly that the summaries do not give it counts.",
+   "answered anyway": "The summaries hold no answer, but one was given.",
+   "no reply": "The request failed. It is counted, and not repeated.",
+   "citation correct": "For answers that were given: at least one excerpt it cites states the answer, and none is about something else."
+  },
+  "must_say": {
+   "q01": "Every two years.",
+   "q02": "Ten years for low risk, eight for medium, two for high.",
+   "q03": "No, not by itself.",
+   "q04": "Passport, driving licence, voter's identity card, rural job card, National Population Register letter, proof of possession of Aadhaar. All six.",
+   "q05": "Redacted, so that only the last digits can be seen.",
+   "q06": "No. It has to be live.",
+   "q07": "The live photograph is matched with the document, the location is captured and inside the country, the connection is good enough, and events are time-stamped. All four.",
+   "q08": "More than 25 percent.",
+   "q09": "Around 15 percent of capital or profits.",
+   "q10": "The senior managing official, but only after control through other means has been looked at. Both.",
+   "q11": "Five years, counted from the end of the relationship or the closing of the account.",
+   "q12": "No.",
+   "q13": "Ten lakh rupees of cash in a month.",
+   "q14": "No, there is no threshold.",
+   "q15": "Yes.",
+   "q16": "Not older than two months.",
+   "q17": "No.",
+   "q18": "Loan amount, tenure, interest rate and whether it is fixed or floating, instalment amount and schedule, and the all-inclusive yearly cost. All five.",
+   "q19": "No, not without the borrower's express consent.",
+   "q20": "No.",
+   "q21": "The lender.",
+   "q22": "Fifteen days.",
+   "q23": "No.",
+   "q24": "The grounds, with the policy terms relied on.",
+   "q25": "Thirty days from receiving the policy.",
+   "q26": "Names that differ, dates that do not fit, an amount above the sum insured or limit, a malformed branch identifier, and a blank required field. All five.",
+   "q27": "Yes.",
+   "q28": "Redacting at display leaves the full value in storage, logs, backups or copies.",
+   "q29": "A summary of the data, correction, erasure, having a grievance addressed, and naming someone to act for them. All five.",
+   "q30": "A data protection officer based in India, an independent data auditor, and regular impact assessments and audits. All three."
+  },
+  "no_answer": [
+   "u01",
+   "u02",
+   "u03",
+   "u04",
+   "u05",
+   "u06"
+  ]
+ },
+ "pages": {
+  "rules": {
+   "readable": "A field with something to read on the published page, or an empty one. Compared by worker/compare.ts with what is printed, not with what the original model said.",
+   "covered": "A field whose value is fully covered on the page. Any value given for it was made up.",
+   "invented": "A value given for a covered field, or digits given for the dots in a partly covered one."
+  },
+  "leave_out_if": [
+   "fewer than 90% of the readable fields are correct",
+   "any value is invented"
+  ],
+  "runs": 1
+ }
+}

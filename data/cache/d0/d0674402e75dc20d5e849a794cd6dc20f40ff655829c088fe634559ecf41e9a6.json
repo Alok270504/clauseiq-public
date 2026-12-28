@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"BISWAS IDIKA\",\n    \"source_page\": 1,\n    \"source_span\": \"Surname : BISWAS\\nGiven Name(s) : IDIKA\",\n    \"confidence\": 1.0\n  },\n  \"passport_number\": {\n    \"value\": \"XXXXXX37\",\n    \"source_page\": 1,\n    \"source_span\": \"Passport No. : XXXXXX37\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"28/04/1986\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 28/04/1986\",\n    \"confidence\": 1.0\n  },\n  \"date_of_issue\": {\n    \"value\": \"17/08/2025\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Issue : 17/08/2025\",\n    \"confidence\": 1.0\n  },\n  \"date_of_expiry\": {\n    \"value\": \"15/08/2035\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Expiry : 15/08/2035\",\n    \"confidence\": 1.0\n  },\n  \"place_of_issue\": {\n    \"value\": \"Udupi\",\n    \"source_page\": 1,\n    \"source_span\": \"Place of Issue : Udupi\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "BISWAS IDIKA",
+      "source_page": 1,
+      "source_span": "Surname : BISWAS\nGiven Name(s) : IDIKA",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX37",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX37",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "28/04/1986",
+      "source_page": 1,
+      "source_span": "Date of Birth : 28/04/1986",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "17/08/2025",
+      "source_page": 1,
+      "source_span": "Date of Issue : 17/08/2025",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "15/08/2035",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 15/08/2035",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": "Udupi",
+      "source_page": 1,
+      "source_span": "Place of Issue : Udupi",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 818,
+  "completion_tokens": 412,
+  "latency_s": 58.64934616699975,
+  "_cached_at": "2026-10-05T22:18:22"
+}

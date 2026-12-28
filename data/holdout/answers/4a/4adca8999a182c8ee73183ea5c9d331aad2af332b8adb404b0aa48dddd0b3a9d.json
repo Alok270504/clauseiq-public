@@ -1,0 +1,33 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"JEAN-PAUL MATHEW\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : JEAN-PAUL MATHEW\",\n    \"confidence\": 1.0\n  },\n  \"father_name\": {\n    \"value\": \"Harrison Maharaj\",\n    \"source_page\": 1,\n    \"source_span\": \"Father's Name : Harrison Maharaj\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"23/05/1969\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 23/05/1969\",\n    \"confidence\": 1.0\n  },\n  \"pan_number\": {\n    \"value\": \"XXXXXX659R\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXXXX659R\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "JEAN-PAUL MATHEW",
+      "source_page": 1,
+      "source_span": "Name : JEAN-PAUL MATHEW",
+      "confidence": 1.0
+    },
+    "father_name": {
+      "value": "Harrison Maharaj",
+      "source_page": 1,
+      "source_span": "Father's Name : Harrison Maharaj",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "23/05/1969",
+      "source_page": 1,
+      "source_span": "Date of Birth : 23/05/1969",
+      "confidence": 1.0
+    },
+    "pan_number": {
+      "value": "XXXXXX659R",
+      "source_page": 1,
+      "source_span": "XXXXXX659R",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 755,
+  "completion_tokens": 255,
+  "latency_s": 31.687925541998993,
+  "_cached_at": "2026-12-25T20:22:38"
+}

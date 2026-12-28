@@ -1,0 +1,70 @@
+{
+  "about": "The only files the website may read from the project, and the only files it may publish. Anything not listed here is refused by a test. Files marked read_only are read on the author's Mac to build the pages; they are never copied.",
+  "read": {
+    "results": [
+      "config.yaml",
+      "data/out/metrics.json",
+      "data/holdout/metrics.json",
+      "data/public_docs/results.json",
+      "data/demo/qa_pack.json",
+      "website/live/results.json"
+    ],
+    "summaries": [
+      "data/reference/dpdp-13-consent-and-notice.md",
+      "data/reference/dpdp-14-minimisation-and-retention.md",
+      "data/reference/dpdp-15-rights-and-fiduciaries.md",
+      "data/reference/irdai-10-claim-timelines.md",
+      "data/reference/irdai-11-policyholder-protection.md",
+      "data/reference/irdai-12-health-claim-documents.md",
+      "data/reference/rbi-aml-06-monitoring-str.md",
+      "data/reference/rbi-kyc-01-customer-identification.md",
+      "data/reference/rbi-kyc-02-risk-categorisation.md",
+      "data/reference/rbi-kyc-03-vcip.md",
+      "data/reference/rbi-kyc-04-beneficial-ownership.md",
+      "data/reference/rbi-kyc-05-records-retention.md",
+      "data/reference/rbi-kyc-07-address-proof.md",
+      "data/reference/rbi-lending-08-fair-practices-kfs.md",
+      "data/reference/rbi-lending-09-digital-lending.md"
+    ],
+    "per_document": ["data/demo/extractions/{id}.json"],
+    "per_document_read_only": ["data/raw/{id}.pdf", "data/labels/{id}.json"]
+  },
+  "documents": [
+    {"id": "loan_agreement_001", "slug": "loan-1", "title": "Home loan agreement, instalment wrong"},
+    {"id": "loan_agreement_003", "slug": "loan-2", "title": "Loan agreement, all correct"},
+    {"id": "loan_agreement_005", "slug": "loan-3", "title": "Home loan agreement, scanned"},
+    {"id": "loan_agreement_009", "slug": "loan-4", "title": "Loan agreement, no co-applicant"},
+    {"id": "insurance_claim_001", "slug": "claim-1", "title": "Insurance claim, no nominee"},
+    {"id": "insurance_claim_007", "slug": "claim-2", "title": "Insurance claim, dates in the wrong order"},
+    {"id": "insurance_claim_015", "slug": "claim-3", "title": "Insurance claim, no policy number"},
+    {"id": "insurance_claim_016", "slug": "claim-4", "title": "Insurance claim, all correct"},
+    {"id": "kyc_aadhaar_001", "slug": "identity-1", "title": "Identity form, number fails its checksum"},
+    {"id": "kyc_pan_008", "slug": "identity-2", "title": "Tax form, name does not match"},
+    {"id": "kyc_passport_004", "slug": "identity-3", "title": "Travel form, name in the wrong order"},
+    {"id": "kyc_address_proof_002", "slug": "address-1", "title": "Electricity bill, too old"}
+  ],
+  "publish": {
+    "note": "Paths inside dist. {slug} is a slug above. {hash} is the build's own fingerprint of a file.",
+    "files": [
+      "index.html",
+      "404.html",
+      "documents/index.html",
+      "documents/{slug}/index.html",
+      "ask/index.html",
+      "results/index.html",
+      "how-it-works/index.html",
+      "_headers",
+      "robots.txt",
+      "icon.svg",
+      "licences.txt",
+      "pages/{slug}-1.webp",
+      "pages/{slug}-1-small.webp",
+      "pages/loan-1-1-medium.webp",
+      "assets/client-{hash}.js",
+      "assets/client-{hash}.css",
+      "assets/eczar-latin-wght-normal-{hash}.woff2",
+      "assets/source-sans-3-latin-wght-normal-{hash}.woff2"
+    ],
+    "second_pages": ["loan-1", "loan-2", "loan-3", "loan-4"]
+  }
+}

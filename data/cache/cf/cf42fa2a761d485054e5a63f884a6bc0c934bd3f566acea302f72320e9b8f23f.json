@@ -1,0 +1,8 @@
+{
+  "text": "A copy of an Aadhaar number should be redacted to show only the last digits are visible [rbi-kyc-01-customer-identification, page 1, chunk 3]. The expectation is that the full number is not retained where it is not required, and that any copy retained is redacted. Furthermore, the general obligation is to collect no more personal data than the purpose requires [rbi-kyc-01-customer-identification, page 1, chunk 3].",
+  "parsed": null,
+  "prompt_tokens": 1049,
+  "completion_tokens": 103,
+  "latency_s": 26.222989333997248,
+  "_cached_at": "2026-10-11T22:16:32"
+}

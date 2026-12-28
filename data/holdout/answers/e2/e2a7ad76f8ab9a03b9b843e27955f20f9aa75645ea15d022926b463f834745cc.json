@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"insured_name\": {\n    \"value\": \"BHAVIKA CHANAKYA SABHARWAL\",\n    \"source_page\": 1,\n    \"source_span\": \"Name of Insured : BHAVIKA CHANAKYA SABHARWAL\",\n    \"confidence\": 1.0\n  },\n  \"policy_number\": {\n    \"value\": \"POL/94/1613611\",\n    \"source_page\": 1,\n    \"source_span\": \"Policy Number : POL/94/1613611\",\n    \"confidence\": 1.0\n  },\n  \"claim_number\": {\n    \"value\": \"CLM2026641941\",\n    \"source_page\": 1,\n    \"source_span\": \"Claim Number : CLM2026641941\",\n    \"confidence\": 1.0\n  },\n  \"claim_amount\": {\n    \"value\": \"1,48,700\",\n    \"source_page\": 1,\n    \"source_span\": \"Amount Claimed : Rs. 1,48,700\",\n    \"confidence\": 1.0\n  },\n  \"sum_insured\": {\n    \"value\": \"5,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sum Insured : Rs. 5,00,000\",\n    \"confidence\": 1.0\n  },\n  \"incident_date\": {\n    \"value\": \"05/08/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Incident : 05/08/2026\",\n    \"confidence\": 1.0\n  },\n  \"claim_date\": {\n    \"value\": \"20/08/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Claim Intimation : 20/08/2026\",\n    \"confidence\": 1.0\n  },\n  \"nominee_name\": {\n    \"value\": \"NONE\",\n    \"source_page\": 1,\n    \"source_span\": \"Nominee : NONE\",\n    \"confidence\": 1.0\n  },\n  \"hospital_or_garage\": {\n    \"value\": \"Nirmal Nursing Home\",\n    \"source_page\": 1,\n    \"source_span\": \"Treating Hospital : Nirmal Nursing Home\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"UTIB0FHPZ0X\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : UTIB0FHPZ0X\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "insured_name": {
+      "value": "BHAVIKA CHANAKYA SABHARWAL",
+      "source_page": 1,
+      "source_span": "Name of Insured : BHAVIKA CHANAKYA SABHARWAL",
+      "confidence": 1.0
+    },
+    "policy_number": {
+      "value": "POL/94/1613611",
+      "source_page": 1,
+      "source_span": "Policy Number : POL/94/1613611",
+      "confidence": 1.0
+    },
+    "claim_number": {
+      "value": "CLM2026641941",
+      "source_page": 1,
+      "source_span": "Claim Number : CLM2026641941",
+      "confidence": 1.0
+    },
+    "claim_amount": {
+      "value": "1,48,700",
+      "source_page": 1,
+      "source_span": "Amount Claimed : Rs. 1,48,700",
+      "confidence": 1.0
+    },
+    "sum_insured": {
+      "value": "5,00,000",
+      "source_page": 1,
+      "source_span": "Sum Insured : Rs. 5,00,000",
+      "confidence": 1.0
+    },
+    "incident_date": {
+      "value": "05/08/2026",
+      "source_page": 1,
+      "source_span": "Date of Incident : 05/08/2026",
+      "confidence": 1.0
+    },
+    "claim_date": {
+      "value": "20/08/2026",
+      "source_page": 1,
+      "source_span": "Date of Claim Intimation : 20/08/2026",
+      "confidence": 1.0
+    },
+    "nominee_name": {
+      "value": "NONE",
+      "source_page": 1,
+      "source_span": "Nominee : NONE",
+      "confidence": 1.0
+    },
+    "hospital_or_garage": {
+      "value": "Nirmal Nursing Home",
+      "source_page": 1,
+      "source_span": "Treating Hospital : Nirmal Nursing Home",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "UTIB0FHPZ0X",
+      "source_page": 1,
+      "source_span": "IFSC Code : UTIB0FHPZ0X",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1058,
+  "completion_tokens": 680,
+  "latency_s": 85.053127166997,
+  "_cached_at": "2026-12-25T19:50:22"
+}

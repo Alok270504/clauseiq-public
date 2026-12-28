@@ -1,0 +1,116 @@
+{
+  "doc_id": "kyc_address_proof_006",
+  "source_path": "data/raw/kyc_address_proof_006.pdf",
+  "doc_type": "kyc_address_proof",
+  "doc_type_label": "Address Proof (Utility Bill)",
+  "classified_by": "rules",
+  "classifier_confidence": 0.99,
+  "fields": [
+    {
+      "name": "full_name",
+      "value": "Lopa Kanda",
+      "source_page": 1,
+      "source_span": "Consumer Name : Lopa Kanda",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": "name matches reference exactly",
+      "confidence": 1.0,
+      "required": true,
+      "kind": "name",
+      "entity_id": "name:0aaf0437099a168e"
+    },
+    {
+      "name": "address",
+      "value": null,
+      "source_page": 1,
+      "source_span": "Service Address\n(address not printed)",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "fail",
+      "validation_message": "required field is missing",
+      "confidence": 0.6,
+      "required": true,
+      "kind": "address",
+      "entity_id": null
+    },
+    {
+      "name": "bill_date",
+      "value": "10/09/2026",
+      "source_page": 1,
+      "source_span": "Bill Date : 10/09/2026",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 1.0,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "service_provider",
+      "value": "BSES Rajdhani Power Ltd.",
+      "source_page": 1,
+      "source_span": "BSES Rajdhani Power Ltd.",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'text'",
+      "confidence": 0.9,
+      "required": false,
+      "kind": "text",
+      "entity_id": null
+    },
+    {
+      "name": "consumer_number",
+      "value": "XXXXX6943",
+      "source_page": 1,
+      "source_span": "Consumer Number : XXXXX6943",
+      "llm_confidence": 1.0,
+      "ocr_quality": 1.0,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'account'",
+      "confidence": 0.9,
+      "required": false,
+      "kind": "account",
+      "entity_id": null
+    }
+  ],
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 466,
+      "used_ocr": false,
+      "ocr_confidence": null,
+      "image_path": "data/pages/kyc_address_proof_006/page_001.jpg",
+      "script": "Latin",
+      "language": "en",
+      "ocr_engine": null
+    }
+  ],
+  "document_confidence": 0.875,
+  "requires_review": true,
+  "review_reasons": [
+    "address: required field is missing"
+  ],
+  "aadhaar_checksum_valid": null,
+  "mode": "ollama",
+  "model": "gemma3:4b",
+  "prompt_version": "extract_v1@1",
+  "git_sha": "dfe76cd",
+  "latency_s": 0.134,
+  "model_latency_s": 65.989,
+  "prompt_tokens": 791,
+  "completion_tokens": 311,
+  "cache_hit": true,
+  "errors": [],
+  "_label": {
+    "doc_type": "kyc_address_proof",
+    "is_scanned": false,
+    "defects": [
+      "missing_required_field"
+    ],
+    "customer_id": "CUST0007"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "doc_id": "kyc_aadhaar_006",
+  "doc_type": "kyc_aadhaar",
+  "source_file": "kyc_aadhaar_006.pdf",
+  "customer_id": "CUST0015",
+  "reference_name": "Upkaar Dara",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Upkaar Dara",
+    "date_of_birth": "29/08/1969",
+    "gender": "Male",
+    "aadhaar_number": "XXXX XXXX 5620",
+    "address": "123, Karpe, Chennai, Gujarat - 423119"
+  },
+  "signals": {
+    "aadhaar_checksum_valid": true
+  }
+}

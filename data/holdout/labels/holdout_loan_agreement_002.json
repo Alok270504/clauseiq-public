@@ -1,0 +1,35 @@
+{
+  "doc_id": "holdout_loan_agreement_002",
+  "doc_type": "loan_agreement",
+  "source_file": "holdout_loan_agreement_002.pdf",
+  "customer_id": "CUST0032",
+  "reference_name": "Utkarsh Das Gupta",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Mr. Utkarsh Das Gupta",
+    "co_applicant_name": null,
+    "loan_account_number": "XXXXXXX4488",
+    "principal_amount": "Rs. 18,00,000",
+    "annual_interest_rate": "14.34% per annum",
+    "tenure_months": "24 months",
+    "emi_amount": "Rs. 86,713",
+    "sanction_date": "08/11/2024",
+    "bank_name": "Axis Bank",
+    "ifsc_code": "UTIB0TQHZ2E"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two-word surname",
+    "name_style": "title",
+    "passport_layout": null,
+    "empty_fields": {
+      "co_applicant_name": {
+        "printed": "-",
+        "wording": "a dash",
+        "from_defect": false
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "doc_id": "kyc_pan_005",
+  "doc_type": "kyc_pan",
+  "source_file": "kyc_pan_005.pdf",
+  "customer_id": "CUST0005",
+  "reference_name": "Bakhshi Bath",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "invalid_pan"
+  ],
+  "fields": {
+    "full_name": "Bakhshi Bath",
+    "father_name": "Balveer Kaul",
+    "date_of_birth": "02/07/1989",
+    "pan_number": "XXXXXX787R"
+  },
+  "signals": {}
+}

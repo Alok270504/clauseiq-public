@@ -1,0 +1,19 @@
+{
+  "doc_id": "kyc_passport_007",
+  "doc_type": "kyc_passport",
+  "source_file": "kyc_passport_007.pdf",
+  "customer_id": "CUST0001",
+  "reference_name": "Advik Maharaj",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Advik Maharaj",
+    "passport_number": "XXXXXX00",
+    "date_of_birth": "07/07/1969",
+    "date_of_issue": "04/12/2021",
+    "date_of_expiry": "02/12/2031",
+    "place_of_issue": "Ludhiana"
+  },
+  "signals": {}
+}

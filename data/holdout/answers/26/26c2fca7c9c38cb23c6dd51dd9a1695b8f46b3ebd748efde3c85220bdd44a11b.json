@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\"value\": \"GUNEET MAANAS\", \"source_page\": 1, \"source_span\": \"GUNEET MAANAS \",\"confidence\": 1.0},\n  \"passport_number\": {\"value\": \"XXXXXX13\", \"source_page\": 1, \"source_span\": \"XXXXXX13 \", \"confidence\": 1.0},\n  \"date_of_birth\": {\"value\": \"20/06/2000\", \"source_page\": 1, \"source_span\": \"20/06/2000 \", \"confidence\": 1.0},\n  \"date_of_issue\": {\"value\": \"05/08/2024\", \"source_page\": 1, \"source_span\": \"05/08/2024 \", \"confidence\": 1.0},\n  \"date_of_expiry\": {\"value\": \"03/08/2034\", \"source_page\": 1, \"source_span\": \"03/08/2034 \", \"confidence\": 1.0},\n  \"place_of_issue\": {\"value\": \"Ramagundam\", \"source_page\": 1, \"source_span\": \"Ramagundam \", \"confidence\": 1.0}\n}",
+  "parsed": {
+    "full_name": {
+      "value": "GUNEET MAANAS",
+      "source_page": 1,
+      "source_span": "GUNEET MAANAS ",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX13",
+      "source_page": 1,
+      "source_span": "XXXXXX13 ",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "20/06/2000",
+      "source_page": 1,
+      "source_span": "20/06/2000 ",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "05/08/2024",
+      "source_page": 1,
+      "source_span": "05/08/2024 ",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "03/08/2034",
+      "source_page": 1,
+      "source_span": "03/08/2034 ",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": "Ramagundam",
+      "source_page": 1,
+      "source_span": "Ramagundam ",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 805,
+  "completion_tokens": 319,
+  "latency_s": 36.67430512500141,
+  "_cached_at": "2026-12-25T20:29:23"
+}

@@ -1,0 +1,24 @@
+{
+  "doc_id": "holdout_kyc_address_proof_001",
+  "doc_type": "kyc_address_proof",
+  "source_file": "holdout_kyc_address_proof_001.pdf",
+  "customer_id": "CUST0027",
+  "reference_name": "Amara Luke Shukla",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Smt. Amara Luke Shukla",
+    "address": "208, Apte Nagar, Sri Ganganagar, Delhi - 126928",
+    "bill_date": "05/08/2026",
+    "service_provider": "Tamil Nadu Generation and Distribution Corporation",
+    "consumer_number": "XXXXX5217"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "three words",
+    "name_style": "title",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

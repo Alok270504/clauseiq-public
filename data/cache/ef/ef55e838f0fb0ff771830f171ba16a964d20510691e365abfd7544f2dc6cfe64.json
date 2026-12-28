@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"SIBAL TRIPTI\",\n    \"source_page\": 1,\n    \"source_span\": \"Surname : SIBAL Given Name(s) : TRIPTI\",\n    \"confidence\": 1.0\n  },\n  \"passport_number\": {\n    \"value\": \"XXXXXX66\",\n    \"source_page\": 1,\n    \"source_span\": \"Passport No. : XXXXXX66\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"23/03/1999\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 23/03/1999\",\n    \"confidence\": 1.0\n  },\n  \"date_of_issue\": {\n    \"value\": \"22/04/2023\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Issue : 22/04/2023\",\n    \"confidence\": 1.0\n  },\n  \"date_of_expiry\": {\n    \"value\": \"19/04/2033\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Expiry : 19/04/2033\",\n    \"confidence\": 1.0\n  },\n  \"place_of_issue\": {\n    \"value\": \"Kulti\",\n    \"source_page\": 1,\n    \"source_span\": \"Place of Issue > Kulti\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "SIBAL TRIPTI",
+      "source_page": 1,
+      "source_span": "Surname : SIBAL Given Name(s) : TRIPTI",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX66",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX66",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "23/03/1999",
+      "source_page": 1,
+      "source_span": "Date of Birth : 23/03/1999",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "22/04/2023",
+      "source_page": 1,
+      "source_span": "Date of Issue : 22/04/2023",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "19/04/2033",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 19/04/2033",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": "Kulti",
+      "source_page": 1,
+      "source_span": "Place of Issue > Kulti",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 801,
+  "completion_tokens": 409,
+  "latency_s": 61.929876125010196,
+  "_cached_at": "2026-10-11T22:02:14"
+}

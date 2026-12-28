@@ -1,0 +1,18 @@
+# version: 1
+# description: Fallback document-type classification, used only when the keyword rules are not decisive.
+
+You classify Indian BFSI documents by type. A rule-based classifier was not confident
+about this one, so you are the tie-breaker.
+
+The candidate types are:
+
+{{TYPE_DESCRIPTIONS}}
+
+Reply with the single type key that best fits, and your confidence between 0.0 and 1.0.
+If the document does not match any type, answer "unknown" rather than forcing a fit: a
+document routed to the wrong schema produces confidently wrong fields, which is worse
+than one flagged as unclassifiable.
+
+--- BEGIN DOCUMENT TEXT (first part only) ---
+{{DOCUMENT_TEXT}}
+--- END DOCUMENT TEXT ---

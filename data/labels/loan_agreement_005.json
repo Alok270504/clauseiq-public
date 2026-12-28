@@ -1,0 +1,23 @@
+{
+  "doc_id": "loan_agreement_005",
+  "doc_type": "loan_agreement",
+  "source_file": "loan_agreement_005.pdf",
+  "customer_id": "CUST0012",
+  "reference_name": "Ganga Prakash",
+  "is_scanned": true,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Ganga Prakash",
+    "co_applicant_name": "Tara Chaudhry",
+    "loan_account_number": "XXXXXXX1489",
+    "principal_amount": "Rs. 12,00,000",
+    "annual_interest_rate": "14.26% per annum",
+    "tenure_months": "60 months",
+    "emi_amount": "Rs. 28,084",
+    "sanction_date": "18/09/2025",
+    "bank_name": "Kotak Mahindra Bank",
+    "ifsc_code": "KKBK0ATSN1U"
+  },
+  "signals": {}
+}

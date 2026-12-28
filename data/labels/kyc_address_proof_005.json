@@ -1,0 +1,18 @@
+{
+  "doc_id": "kyc_address_proof_005",
+  "doc_type": "kyc_address_proof",
+  "source_file": "kyc_address_proof_005.pdf",
+  "customer_id": "CUST0006",
+  "reference_name": "Finn Prabhakar",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Finn Prabhakar",
+    "address": "190B, Sami, Ludhiana, Tamil Nadu - 344054",
+    "bill_date": "31/08/2026",
+    "service_provider": "Tamil Nadu Generation and Distribution Corporation",
+    "consumer_number": "XXXXX4941"
+  },
+  "signals": {}
+}

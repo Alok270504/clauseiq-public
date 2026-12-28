@@ -1,0 +1,8 @@
+{
+  "text": "No, closing an account does not permit immediate deletion of the identification file [rbi-kyc-05-records-retention, page 1, chunk 1]. Customer identification records are retained for a period measured from the date the business relationship ends or the account is closed [rbi-kyc-05-records-retention, page 1, chunk 1].",
+  "parsed": null,
+  "prompt_tokens": 926,
+  "completion_tokens": 82,
+  "latency_s": 20.696489124995423,
+  "_cached_at": "2026-10-11T22:19:44"
+}

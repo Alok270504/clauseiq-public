@@ -1,0 +1,111 @@
+{
+  "doc_id": "holdout_kyc_aadhaar_005",
+  "source_path": "data/holdout/raw/holdout_kyc_aadhaar_005.pdf",
+  "source_sha256": "e13e54affc7a2ba9a9863fff885cb155e3c9e799ba0e9b7e41de997cb28f920b",
+  "doc_type": "kyc_aadhaar",
+  "doc_type_label": "Aadhaar",
+  "classified_by": "rules",
+  "classifier_confidence": 0.9,
+  "fields": [
+    {
+      "name": "full_name",
+      "value": "FREDERICK EKAPAD ARYA",
+      "source_page": 1,
+      "source_span": "> 11/10/1961",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9421052631578948,
+      "validation_status": "pass",
+      "validation_message": "name matches reference exactly",
+      "confidence": 0.9913,
+      "required": true,
+      "kind": "name",
+      "entity_id": "name:b41eda31823a0669"
+    },
+    {
+      "name": "date_of_birth",
+      "value": "11/10/1961",
+      "source_page": 1,
+      "source_span": "> 11/10/1961",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9421052631578948,
+      "validation_status": "pass",
+      "validation_message": null,
+      "confidence": 0.9913,
+      "required": true,
+      "kind": "date",
+      "entity_id": null
+    },
+    {
+      "name": "gender",
+      "value": "Male",
+      "source_page": 1,
+      "source_span": "Male XXXX XXXX 3458",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9421052631578948,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'text'",
+      "confidence": 0.8913,
+      "required": false,
+      "kind": "text",
+      "entity_id": null
+    },
+    {
+      "name": "aadhaar_number",
+      "value": "XXXX XXXX 3458",
+      "source_page": 1,
+      "source_span": "Aam Aadmi ka Adhikar",
+      "llm_confidence": 0.9,
+      "ocr_quality": 0.9421052631578948,
+      "validation_status": "pass",
+      "validation_message": "masked Aadhaar, last 4 digits present",
+      "confidence": 0.9463,
+      "required": true,
+      "kind": "aadhaar",
+      "entity_id": null
+    },
+    {
+      "name": "address",
+      "value": "190C, Ahuja Chowk, Delhi, Karnataka - 795091",
+      "source_page": 1,
+      "source_span": "190C, Ahuja Chowk, Delhi, Karnataka - 795091",
+      "llm_confidence": 1.0,
+      "ocr_quality": 0.9421052631578948,
+      "validation_status": "not_applicable",
+      "validation_message": "no rule covers kind 'address'",
+      "confidence": 0.8913,
+      "required": false,
+      "kind": "address",
+      "entity_id": "address:bbd2ab20d8ee11ca"
+    }
+  ],
+  "pages": [
+    {
+      "page_number": 1,
+      "char_count": 346,
+      "used_ocr": true,
+      "ocr_confidence": 0.9421052631578948,
+      "image_path": "holdout/pages/holdout_kyc_aadhaar_005/page_001.jpg",
+      "image_status": "masked",
+      "image_note": null,
+      "script": "Latin",
+      "language": "en",
+      "ocr_engine": "tesseract"
+    }
+  ],
+  "document_confidence": 0.955,
+  "requires_review": true,
+  "review_reasons": [
+    "the Aadhaar number printed on this document fails its Verhoeff checksum, so it is not a validly formed Aadhaar"
+  ],
+  "aadhaar_checksum_valid": false,
+  "mode": "ollama",
+  "model": "gemma3:4b",
+  "prompt_version": "extract_v1@1",
+  "git_sha": "1d071e7",
+  "latency_s": 49.621,
+  "model_latency_s": 41.873,
+  "prompt_tokens": 750,
+  "completion_tokens": 341,
+  "cache_hit": false,
+  "errors": []
+}

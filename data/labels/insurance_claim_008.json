@@ -1,0 +1,23 @@
+{
+  "doc_id": "insurance_claim_008",
+  "doc_type": "insurance_claim",
+  "source_file": "insurance_claim_008.pdf",
+  "customer_id": "CUST0012",
+  "reference_name": "Ganga Prakash",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Ganga Prakash",
+    "policy_number": "POL/68/5545223",
+    "claim_number": "CLM2026421517",
+    "claim_amount": "Rs. 4,19,800",
+    "sum_insured": "Rs. 10,00,000",
+    "incident_date": "07/06/2026",
+    "claim_date": "26/06/2026",
+    "nominee_name": "Prisha Andra",
+    "hospital_or_garage": "Kumar Motors Service Centre",
+    "ifsc_code": "KKBK0ATSN1U"
+  },
+  "signals": {}
+}

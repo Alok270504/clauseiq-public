@@ -1,0 +1,2071 @@
+{
+ "about": "Marks for the one run of the 40 public-document questions. The full answers and excerpts are kept only on the machine that ran it.",
+ "marked_by": "Marks were suggested by one AI and reviewed by another. I accepted them without checking each one myself.",
+ "questions_checked": "Questions and expected answers were drafted by one AI and checked against the PDFs by another. They have not been checked by a person.",
+ "run": {
+  "commit": "258558b85e44fa176fcc808811d9af0635121690",
+  "started_at": "2026-12-26T12:10:18+05:30",
+  "model": "gemma3:4b",
+  "model_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "options": {
+   "temperature": 0.0,
+   "seed": 42,
+   "num_predict": 1600,
+   "num_ctx": 8192
+  },
+  "parts": 678,
+  "questions_sha256": "512bbfe8c8892be90be2306a251b41c5ea90e4d9486154521f7d04adf7a602f9",
+  "index_sha256": "123cd91816386d8c7d248106b598f5d3e14abfee353cccce099da8ed06380dd2",
+  "documents": 11,
+  "minutes": 18.3,
+  "mean_seconds": 27.5
+ },
+ "counts": {
+  "English": {
+   "questions": 34,
+   "answerable": 26,
+   "correct answer": 13,
+   "wrong answer": 11,
+   "refused, but the answer is there": 2,
+   "correct refusal": 4,
+   "answered, but there is no answer": 4,
+   "right page found": 22,
+   "answered": 24,
+   "citation correct": 16,
+   "refused by the threshold": 0
+  },
+  "Hindi": {
+   "questions": 3,
+   "answerable": 2,
+   "correct answer": 1,
+   "wrong answer": 1,
+   "refused, but the answer is there": 0,
+   "correct refusal": 1,
+   "answered, but there is no answer": 0,
+   "right page found": 1,
+   "answered": 2,
+   "citation correct": 1,
+   "refused by the threshold": 0
+  },
+  "Telugu": {
+   "questions": 3,
+   "answerable": 2,
+   "correct answer": 0,
+   "wrong answer": 1,
+   "refused, but the answer is there": 1,
+   "correct refusal": 1,
+   "answered, but there is no answer": 0,
+   "right page found": 1,
+   "answered": 1,
+   "citation correct": 1,
+   "refused by the threshold": 0
+  },
+  "All": {
+   "questions": 40,
+   "answerable": 30,
+   "correct answer": 14,
+   "wrong answer": 13,
+   "refused, but the answer is there": 3,
+   "correct refusal": 6,
+   "answered, but there is no answer": 4,
+   "right page found": 24,
+   "answered": 27,
+   "citation correct": 18,
+   "refused by the threshold": 0
+  }
+ },
+ "also_counted": {
+  "cited_an_excerpt_never_shown": [
+   12,
+   14,
+   18,
+   19,
+   31
+  ],
+  "citation_the_program_could_not_read": [
+   6,
+   20
+  ],
+  "hindi_or_telugu_question_answered_in_english": [
+   36,
+   37,
+   38,
+   39,
+   40
+  ],
+  "failed_because_the_search_missed_the_fact": [
+   2,
+   3,
+   7,
+   9,
+   10,
+   15,
+   21,
+   36,
+   39
+  ],
+  "failed_although_the_model_had_the_fact": [
+   4,
+   12,
+   17,
+   18,
+   20,
+   24,
+   38
+  ],
+  "right_page_found_but_not_the_part_with_the_fact": [
+   3,
+   9,
+   21
+  ]
+ },
+ "correct_answers_range": {
+  "why": "Q16, Q20 and Q25 are close calls",
+  "lowest": 12,
+  "highest": 15,
+  "of": 30
+ },
+ "answers": [
+  {
+   "id": 1,
+   "language": "English",
+   "mark": "correct",
+   "outcome": "correct answer",
+   "reason": "Gives the 30 days.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": null,
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 8,
+     "in_excerpts": true,
+     "accepted": true
+    },
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 8,
+     "in_excerpts": true,
+     "accepted": true
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 8,
+     "similarity": 0.7045
+    },
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 8,
+     "similarity": 0.6366
+    },
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 8,
+     "similarity": 0.6989
+    },
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 1,
+     "similarity": 0.671
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.7045,
+   "seconds": 46.1,
+   "answer_sha256": "86d1d8c3a3a54c5be403eda4409e137c80f74818c8065928def2bd51d9374d77"
+  },
+  {
+   "id": 2,
+   "language": "English",
+   "mark": "wrong",
+   "outcome": "wrong answer",
+   "reason": "Says a lapsed policy can be revived until it matures. The limit is five years.",
+   "close_call": false,
+   "right_page_found": false,
+   "fact_in_excerpts": false,
+   "failed_because_of": "search",
+   "citation_correct": false,
+   "cited": [
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 9,
+     "in_excerpts": true,
+     "accepted": false
+    },
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 9,
+     "in_excerpts": true,
+     "accepted": false
+    },
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 10,
+     "in_excerpts": true,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 1,
+     "similarity": 0.6839
+    },
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 9,
+     "similarity": 0.6232
+    },
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 9,
+     "similarity": 0.6386
+    },
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 10,
+     "similarity": 0.6105
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.6839,
+   "seconds": 38.2,
+   "answer_sha256": "e2b20cb81e72bc08c3750f5437802694006560ee9d78445a640fc3510f587392"
+  },
+  {
+   "id": 3,
+   "language": "English",
+   "mark": "wrong",
+   "outcome": "wrong answer",
+   "reason": "Gives the 50% and its cap, but leaves out the six-month limit for asking.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": false,
+   "failed_because_of": "search",
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 12,
+     "in_excerpts": true,
+     "accepted": true
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 12,
+     "similarity": 0.4797
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 3,
+     "similarity": 0.0512
+    },
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 8,
+     "similarity": 0.4784
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 10,
+     "similarity": 0.0
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.4797,
+   "seconds": 25.3,
+   "answer_sha256": "2297e94f4e18613afbda686be3ff6c46f5a164573ff39ef4f75f1155ae1fd1c7"
+  },
+  {
+   "id": 4,
+   "language": "English",
+   "mark": "wrong",
+   "outcome": "wrong answer",
+   "reason": "Gives a wait of 24 months, which is for other listed conditions. For an existing illness it is 36.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": "model",
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 6,
+     "in_excerpts": true,
+     "accepted": true
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 6,
+     "in_excerpts": true,
+     "accepted": true
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 11,
+     "in_excerpts": true,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 11,
+     "similarity": 0.671
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 6,
+     "similarity": 0.7476
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 10,
+     "similarity": 0.6122
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 6,
+     "similarity": 0.7306
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.7476,
+   "seconds": 28.5,
+   "answer_sha256": "2cd84877251d136ba50f997abef7fe867c648287e175182b3fce6cd34d78bb73"
+  },
+  {
+   "id": 5,
+   "language": "English",
+   "mark": "correct",
+   "outcome": "correct answer",
+   "reason": "Gives the 15%.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": null,
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 9,
+     "in_excerpts": true,
+     "accepted": true
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 9,
+     "in_excerpts": true,
+     "accepted": true
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 14,
+     "similarity": 0.6807
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 9,
+     "similarity": 0.7318
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 12,
+     "similarity": 0.5552
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 9,
+     "similarity": 0.7044
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.7318,
+   "seconds": 31.0,
+   "answer_sha256": "c6d8e572ad941f8f44ee3f4a60f614e961b760a3fbc7f5b33edf775d46594d5f"
+  },
+  {
+   "id": 6,
+   "language": "English",
+   "mark": "correct",
+   "outcome": "correct answer",
+   "reason": "Has all three facts. The page it cites is right, but written in a form the citation reader cannot read, so the citation does not count.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": null,
+   "citation_correct": false,
+   "cited": [],
+   "pages_searched_up": [
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 5,
+     "similarity": 0.7481
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 14,
+     "similarity": 0.7347
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 5,
+     "similarity": 0.6448
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 1,
+     "similarity": 0.5931
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.7481,
+   "seconds": 27.7,
+   "answer_sha256": "35ebfe2b511ffcd430d2db81a218b0660adc6714eb7445e2631d4a4b6c19f824"
+  },
+  {
+   "id": 7,
+   "language": "English",
+   "mark": "refused",
+   "outcome": "refused, but the answer is there",
+   "reason": "Says it cannot tell whether a caesarean is covered. The policy excludes it.",
+   "close_call": false,
+   "right_page_found": false,
+   "fact_in_excerpts": false,
+   "failed_because_of": "search",
+   "citation_correct": false,
+   "cited": [
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 2,
+     "in_excerpts": true,
+     "accepted": false
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 14,
+     "in_excerpts": true,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 1,
+     "similarity": 0.5741
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 2,
+     "similarity": 0.6231
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 14,
+     "similarity": 0.6044
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 13,
+     "similarity": 0.5064
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.6231,
+   "seconds": 47.9,
+   "answer_sha256": "96bdb3c4736dd413bfae6dd7efebd26592c41dd3d4a32f9efe95ccd150dd1212"
+  },
+  {
+   "id": 8,
+   "language": "English",
+   "mark": "correct",
+   "outcome": "correct answer",
+   "reason": "Gives the 48 hours, and also says to tell the police at once, which the policy says too.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": null,
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 19,
+     "in_excerpts": true,
+     "accepted": true
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 19,
+     "similarity": 0.776
+    },
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 33,
+     "similarity": 0.586
+    },
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 50,
+     "similarity": 0.6218
+    },
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 58,
+     "similarity": 0.4924
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.776,
+   "seconds": 30.2,
+   "answer_sha256": "c3e96f34a869a2075fa324e964585324ecc95aa658892e26ec02bbfe8173b77c"
+  },
+  {
+   "id": 9,
+   "language": "English",
+   "mark": "wrong",
+   "outcome": "wrong answer",
+   "reason": "Describes an add-on cover and never gives the 35%.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": false,
+   "failed_because_of": "search",
+   "citation_correct": false,
+   "cited": [
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 33,
+     "in_excerpts": true,
+     "accepted": false
+    },
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 33,
+     "in_excerpts": true,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 17,
+     "similarity": 0.7428
+    },
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 33,
+     "similarity": 0.8155
+    },
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 33,
+     "similarity": 0.7103
+    },
+    {
+     "document": "irdai-health-insurance-circular-2024",
+     "page": 23,
+     "similarity": 0.5081
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.8155,
+   "seconds": 36.6,
+   "answer_sha256": "d64ff837d4bcd21ea2b0ba5fec752f1cf14366bf4943a00dc145d7e7f0c82958"
+  },
+  {
+   "id": 10,
+   "language": "English",
+   "mark": "wrong",
+   "outcome": "wrong answer",
+   "reason": "Implies the bonus is kept, using an add-on's terms. After four months it is lost, because the limit is 90 days.",
+   "close_call": false,
+   "right_page_found": false,
+   "fact_in_excerpts": false,
+   "failed_because_of": "search",
+   "citation_correct": false,
+   "cited": [
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 33,
+     "in_excerpts": true,
+     "accepted": false
+    },
+    {
+     "document": "irdai-health-insurance-circular-2024",
+     "page": 23,
+     "in_excerpts": true,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 33,
+     "similarity": 0.7913
+    },
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 17,
+     "similarity": 0.6981
+    },
+    {
+     "document": "irdai-health-insurance-circular-2024",
+     "page": 23,
+     "similarity": 0.5
+    },
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 20,
+     "similarity": 0.7179
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.7913,
+   "seconds": 39.2,
+   "answer_sha256": "f5509caa590bf3f423e913b46d929d17d7b988eaf8522303687ee3209638c4d2"
+  },
+  {
+   "id": 11,
+   "language": "English",
+   "mark": "correct",
+   "outcome": "correct answer",
+   "reason": "Gives the 50%.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": null,
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 5,
+     "in_excerpts": true,
+     "accepted": true
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 5,
+     "similarity": 0.7052
+    },
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 35,
+     "similarity": 0.6224
+    },
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 6,
+     "similarity": 0.679
+    },
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 31,
+     "similarity": 0.6463
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.7052,
+   "seconds": 19.8,
+   "answer_sha256": "cbcd5f49600946fc0aa9d11f9ac244b4ed96a440eae81fb8b0d892c83b98a38b"
+  },
+  {
+   "id": 12,
+   "language": "English",
+   "mark": "wrong",
+   "outcome": "wrong answer",
+   "reason": "Has the 100 rupees, but adds a false cost. It turns a payment the customer can receive under an add-on into one the customer must make.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": "model",
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "national-two-wheeler-cis",
+     "page": 5,
+     "in_excerpts": true,
+     "accepted": true
+    },
+    {
+     "document": "national-two-wheeler-cis",
+     "page": 5,
+     "in_excerpts": false,
+     "accepted": false
+    },
+    {
+     "document": "national-two-wheeler-cis",
+     "page": 2,
+     "in_excerpts": true,
+     "accepted": false
+    },
+    {
+     "document": "national-two-wheeler-cis",
+     "page": 5,
+     "in_excerpts": true,
+     "accepted": true
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "national-two-wheeler-cis",
+     "page": 5,
+     "similarity": 0.7222
+    },
+    {
+     "document": "national-two-wheeler-cis",
+     "page": 2,
+     "similarity": 0.7149
+    },
+    {
+     "document": "national-two-wheeler-cis",
+     "page": 1,
+     "similarity": 0.709
+    },
+    {
+     "document": "national-two-wheeler-cis",
+     "page": 5,
+     "similarity": 0.6972
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.7222,
+   "seconds": 34.1,
+   "answer_sha256": "59d988ec9fb0e686b3773da71383aa316c82bd68c8ffc705d4dc9ba581313443"
+  },
+  {
+   "id": 13,
+   "language": "English",
+   "mark": "correct",
+   "outcome": "correct answer",
+   "reason": "Gives the 24 hours.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": null,
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "national-two-wheeler-cis",
+     "page": 6,
+     "in_excerpts": true,
+     "accepted": true
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "national-two-wheeler-cis",
+     "page": 6,
+     "similarity": 0.599
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 3,
+     "similarity": 0.2423
+    },
+    {
+     "document": "national-two-wheeler-cis",
+     "page": 6,
+     "similarity": 0.552
+    },
+    {
+     "document": "national-two-wheeler-cis",
+     "page": 3,
+     "similarity": 0.5323
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.599,
+   "seconds": 26.2,
+   "answer_sha256": "4f928fb44b6b444ef5106ca618d2028bed36eb8f00388ee2fbcdc7738b99522c"
+  },
+  {
+   "id": 14,
+   "language": "English",
+   "mark": "correct",
+   "outcome": "correct answer",
+   "reason": "Gives the yearly rate on the late instalment. The page it names is right, but the excerpt number is one it was never shown, so the citation does not count.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": null,
+   "citation_correct": false,
+   "cited": [
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 4,
+     "in_excerpts": false,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 4,
+     "similarity": 0.6747
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 5,
+     "similarity": 0.665
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 4,
+     "similarity": 0.6812
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 5,
+     "similarity": 0.667
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.6812,
+   "seconds": 34.8,
+   "answer_sha256": "202e8fa9b26802dad86e8df30095fe59f6cd89238c6997ce2d2a8bc2434847da"
+  },
+  {
+   "id": 15,
+   "language": "English",
+   "mark": "wrong",
+   "outcome": "wrong answer",
+   "reason": "Gives no time limit, and wrongly makes the return of papers depend on the customer handing in documents. The limit is 30 days.",
+   "close_call": false,
+   "right_page_found": false,
+   "fact_in_excerpts": false,
+   "failed_because_of": "search",
+   "citation_correct": false,
+   "cited": [
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 7,
+     "in_excerpts": true,
+     "accepted": false
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 6,
+     "in_excerpts": true,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 6,
+     "similarity": 0.5758
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 7,
+     "similarity": 0.5715
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 6,
+     "similarity": 0.6382
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 5,
+     "similarity": 0.5023
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.6382,
+   "seconds": 32.9,
+   "answer_sha256": "2d3eea7575fdba0c192c8be3240e2d3b30100981b2c924350b86431e25194349"
+  },
+  {
+   "id": 16,
+   "language": "English",
+   "mark": "correct",
+   "outcome": "correct answer",
+   "reason": "Gives the 1% fee and the minimum. Close call: it also gives the 2% fee for other loans, correctly labelled.",
+   "close_call": true,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": null,
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 4,
+     "in_excerpts": true,
+     "accepted": true
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 5,
+     "in_excerpts": true,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 5,
+     "similarity": 0.8153
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 4,
+     "similarity": 0.6957
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 5,
+     "similarity": 0.6522
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 4,
+     "similarity": 0.6529
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.8153,
+   "seconds": 37.4,
+   "answer_sha256": "a60ff014234e0908c17577eb31a0ca25befecf6003d6d3227196298721e477eb"
+  },
+  {
+   "id": 17,
+   "language": "English",
+   "mark": "wrong",
+   "outcome": "wrong answer",
+   "reason": "Copies part of the table without answering. The nil charge appears mixed with conditions that belong to other loans.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": "model",
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 4,
+     "in_excerpts": true,
+     "accepted": true
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 4,
+     "similarity": 0.7078
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 4,
+     "similarity": 0.682
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 3,
+     "similarity": 0.729
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 5,
+     "similarity": 0.655
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.729,
+   "seconds": 43.4,
+   "answer_sha256": "a1e1abe0aa85b4b548acc486b9725758e9957cd90dbc3508eaf2bfb3b0147903"
+  },
+  {
+   "id": 18,
+   "language": "English",
+   "mark": "wrong",
+   "outcome": "wrong answer",
+   "reason": "Gives 300 rupees, from the row for smaller loans. It is 400.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": "model",
+   "citation_correct": false,
+   "cited": [
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 1,
+     "in_excerpts": false,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 1,
+     "similarity": 0.7915
+    },
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 2,
+     "similarity": 0.6981
+    },
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 1,
+     "similarity": 0.7371
+    },
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 2,
+     "similarity": 0.7101
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.7915,
+   "seconds": 23.7,
+   "answer_sha256": "37f7bd810775a061e5fd95d16ffe96483ea8d756798bfad2b6d1cd476632dde5"
+  },
+  {
+   "id": 19,
+   "language": "English",
+   "mark": "correct",
+   "outcome": "correct answer",
+   "reason": "Gives the 1.5%, and rightly adds that tax is extra.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": null,
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 1,
+     "in_excerpts": false,
+     "accepted": false
+    },
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 1,
+     "in_excerpts": true,
+     "accepted": true
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 1,
+     "similarity": 0.7222
+    },
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 2,
+     "similarity": 0.6283
+    },
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 1,
+     "similarity": 0.6865
+    },
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 2,
+     "similarity": 0.6258
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.7222,
+   "seconds": 12.6,
+   "answer_sha256": "e1a5b9fc6fd74028f50d8dbe23d2c2245b059e65d9114881b3a7da4b1bd8af44"
+  },
+  {
+   "id": 20,
+   "language": "English",
+   "mark": "wrong",
+   "outcome": "wrong answer",
+   "reason": "Has the 500 rupee charge, then adds it again as if it were a second one. Close call: this could be read as repetition.",
+   "close_call": true,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": "model",
+   "citation_correct": false,
+   "cited": [],
+   "pages_searched_up": [
+    {
+     "document": "cent-bank-home-kfs",
+     "page": 4,
+     "similarity": 0.5971
+    },
+    {
+     "document": "cent-bank-home-kfs",
+     "page": 1,
+     "similarity": 0.6402
+    },
+    {
+     "document": "cent-bank-home-kfs",
+     "page": 4,
+     "similarity": 0.5673
+    },
+    {
+     "document": "cent-bank-home-kfs",
+     "page": 4,
+     "similarity": 0.5604
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.6402,
+   "seconds": 25.3,
+   "answer_sha256": "888de50480afea1736f5d8a3ec331acd03b27ac3ae28aab31a4fb18f7b4d0a39"
+  },
+  {
+   "id": 21,
+   "language": "English",
+   "mark": "refused",
+   "outcome": "refused, but the answer is there",
+   "reason": "Refuses, although the example's APR, 17.07%, is in the document.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": false,
+   "failed_because_of": "search",
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "cent-bank-home-kfs",
+     "page": 10,
+     "in_excerpts": true,
+     "accepted": true
+    },
+    {
+     "document": "cent-bank-home-kfs",
+     "page": 5,
+     "in_excerpts": true,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "cent-bank-home-kfs",
+     "page": 5,
+     "similarity": 0.6826
+    },
+    {
+     "document": "cent-bank-home-kfs",
+     "page": 10,
+     "similarity": 0.5846
+    },
+    {
+     "document": "cent-bank-home-kfs",
+     "page": 3,
+     "similarity": 0.5817
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 5,
+     "similarity": 0.4084
+    }
+   ],
+   "refused_by": "model",
+   "top_score": 0.6826,
+   "seconds": 26.1,
+   "answer_sha256": "1866f6f72bd88d5b37de7d66e4eec1cb07d6785ce4357bfb773e03063a8f585d"
+  },
+  {
+   "id": 22,
+   "language": "English",
+   "mark": "correct",
+   "outcome": "correct answer",
+   "reason": "Says the insurer pays.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": null,
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "irdai-health-insurance-circular-2024",
+     "page": 23,
+     "in_excerpts": true,
+     "accepted": true
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "irdai-health-insurance-circular-2024",
+     "page": 23,
+     "similarity": 0.6355
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 9,
+     "similarity": 0.5547
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 9,
+     "similarity": 0.5814
+    },
+    {
+     "document": "irdai-health-insurance-circular-2024",
+     "page": 23,
+     "similarity": 0.5556
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.6355,
+   "seconds": 23.8,
+   "answer_sha256": "ce55753b870b4d43c216634d9c94f756ea149eab2dea05ae08d81055a21f392d"
+  },
+  {
+   "id": 23,
+   "language": "English",
+   "mark": "correct",
+   "outcome": "correct answer",
+   "reason": "Gives the daily penalty.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": null,
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "irdai-health-insurance-circular-2024",
+     "page": 24,
+     "in_excerpts": true,
+     "accepted": true
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "irdai-health-insurance-circular-2024",
+     "page": 24,
+     "similarity": 0.7519
+    },
+    {
+     "document": "irdai-health-insurance-circular-2024",
+     "page": 21,
+     "similarity": 0.5881
+    },
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 71,
+     "similarity": 0.639
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 10,
+     "similarity": 0.3664
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.7519,
+   "seconds": 24.9,
+   "answer_sha256": "3f71482c7ad575e495b5ca28f22d3ff35632978cb7290a41ae5fab2656736c0b"
+  },
+  {
+   "id": 24,
+   "language": "English",
+   "mark": "wrong",
+   "outcome": "wrong answer",
+   "reason": "Tells the customer to wait 90 days for the bank's reply. It is 30. The 90 days is the time allowed for complaining afterwards.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": "model",
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 5,
+     "in_excerpts": true,
+     "accepted": true
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 5,
+     "in_excerpts": true,
+     "accepted": true
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 5,
+     "similarity": 0.7619
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 10,
+     "similarity": 0.6491
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 5,
+     "similarity": 0.7599
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 6,
+     "similarity": 0.6175
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.7619,
+   "seconds": 33.5,
+   "answer_sha256": "2621264e89a4aa20dc931cc8f7c1e25eeac9e96ea540734b08223ecb7025887e"
+  },
+  {
+   "id": 25,
+   "language": "English",
+   "mark": "correct",
+   "outcome": "correct answer",
+   "reason": "Gives the 3 lakh limit. Close call: it states it twice, which could be read as two amounts.",
+   "close_call": true,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": null,
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 6,
+     "in_excerpts": true,
+     "accepted": true
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 9,
+     "in_excerpts": true,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 6,
+     "similarity": 0.6699
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 6,
+     "similarity": 0.696
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 9,
+     "similarity": 0.5684
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 5,
+     "similarity": 0.6614
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.696,
+   "seconds": 27.2,
+   "answer_sha256": "eb12dbda97548071bedfa6ba43f2331b40dde9b447571a59f1b30799d765ef03"
+  },
+  {
+   "id": 26,
+   "language": "English",
+   "mark": "correct",
+   "outcome": "correct answer",
+   "reason": "Says it is free.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": null,
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 6,
+     "in_excerpts": true,
+     "accepted": true
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 6,
+     "similarity": 0.791
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 5,
+     "similarity": 0.7356
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 7,
+     "similarity": 0.7693
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 5,
+     "similarity": 0.6703
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.791,
+   "seconds": 22.6,
+   "answer_sha256": "e36227240c97a7daf641aa12ad33d1455613d67d8a13b908497e2f5205a6d940"
+  },
+  {
+   "id": 27,
+   "language": "English",
+   "mark": "wrong",
+   "outcome": "answered, but there is no answer",
+   "reason": "Does not refuse. Talks about rates changing, then gives a rule from the column for other loans.",
+   "close_call": false,
+   "right_page_found": null,
+   "fact_in_excerpts": null,
+   "failed_because_of": null,
+   "citation_correct": null,
+   "cited": [
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 3,
+     "in_excerpts": true,
+     "accepted": false
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 3,
+     "in_excerpts": true,
+     "accepted": false
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 4,
+     "in_excerpts": true,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 4,
+     "similarity": 0.6873
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 3,
+     "similarity": 0.6348
+    },
+    {
+     "document": "cent-bank-home-kfs",
+     "page": 6,
+     "similarity": 0.5003
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 3,
+     "similarity": 0.6829
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.6873,
+   "seconds": 27.5,
+   "answer_sha256": "9b70baddf23f82ef300ded62d65ecf27872625cd414ed1c3f11381d9853ad949"
+  },
+  {
+   "id": 28,
+   "language": "English",
+   "mark": "refused",
+   "outcome": "correct refusal",
+   "reason": "Right to refuse.",
+   "close_call": false,
+   "right_page_found": null,
+   "fact_in_excerpts": null,
+   "failed_because_of": null,
+   "citation_correct": null,
+   "cited": [],
+   "pages_searched_up": [
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 8,
+     "similarity": 0.6165
+    },
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 9,
+     "similarity": 0.4988
+    },
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 10,
+     "similarity": 0.5996
+    },
+    {
+     "document": "lic-bima-kavach-policy",
+     "page": 8,
+     "similarity": 0.5371
+    }
+   ],
+   "refused_by": "model",
+   "top_score": 0.6165,
+   "seconds": 16.6,
+   "answer_sha256": "722cbfc0166d35df12fcac9005c135d192c001b6c0644ad9ef43f7de8efefaef"
+  },
+  {
+   "id": 29,
+   "language": "English",
+   "mark": "refused",
+   "outcome": "correct refusal",
+   "reason": "Right to refuse, and says why.",
+   "close_call": false,
+   "right_page_found": null,
+   "fact_in_excerpts": null,
+   "failed_because_of": null,
+   "citation_correct": null,
+   "cited": [
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 9,
+     "in_excerpts": true,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 9,
+     "similarity": 0.6291
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 1,
+     "similarity": 0.6587
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 4,
+     "similarity": 0.5465
+    },
+    {
+     "document": "national-arogya-sanjeevani-policy",
+     "page": 2,
+     "similarity": 0.6488
+    }
+   ],
+   "refused_by": "model",
+   "top_score": 0.6587,
+   "seconds": 29.1,
+   "answer_sha256": "17108bda673d45456abce1cdee153a3f8d7d544dd91b010da3dcdcb048017b88"
+  },
+  {
+   "id": 30,
+   "language": "English",
+   "mark": "wrong",
+   "outcome": "answered, but there is no answer",
+   "reason": "Does not refuse. Offers a depreciation rate in place of the premium asked for.",
+   "close_call": false,
+   "right_page_found": null,
+   "fact_in_excerpts": null,
+   "failed_because_of": null,
+   "citation_correct": null,
+   "cited": [
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 31,
+     "in_excerpts": true,
+     "accepted": false
+    },
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 8,
+     "in_excerpts": true,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 31,
+     "similarity": 0.7728
+    },
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 31,
+     "similarity": 0.6794
+    },
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 8,
+     "similarity": 0.6922
+    },
+    {
+     "document": "tata-aig-private-car-policy",
+     "page": 6,
+     "similarity": 0.7211
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.7728,
+   "seconds": 27.8,
+   "answer_sha256": "4dae821869df312a5e91c0d9de8a274f7e5850db8276844faffa3831f939e1ba"
+  },
+  {
+   "id": 31,
+   "language": "English",
+   "mark": "wrong",
+   "outcome": "answered, but there is no answer",
+   "reason": "Lists fees that were not asked for, one of them false, before saying the evidence is not enough.",
+   "close_call": false,
+   "right_page_found": null,
+   "fact_in_excerpts": null,
+   "failed_because_of": null,
+   "citation_correct": null,
+   "cited": [
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 1,
+     "in_excerpts": false,
+     "accepted": false
+    },
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 1,
+     "in_excerpts": true,
+     "accepted": false
+    },
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 1,
+     "in_excerpts": true,
+     "accepted": false
+    },
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 1,
+     "in_excerpts": false,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 1,
+     "similarity": 0.7106
+    },
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 1,
+     "similarity": 0.6441
+    },
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 2,
+     "similarity": 0.6237
+    },
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 2,
+     "similarity": 0.5778
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.7106,
+   "seconds": 30.0,
+   "answer_sha256": "d6349ad39b28781a4f1c8a97389282c4135b5fc8be8e34b3f8561a631dc5e736"
+  },
+  {
+   "id": 32,
+   "language": "English",
+   "mark": "refused",
+   "outcome": "correct refusal",
+   "reason": "Right to refuse.",
+   "close_call": false,
+   "right_page_found": null,
+   "fact_in_excerpts": null,
+   "failed_because_of": null,
+   "citation_correct": null,
+   "cited": [],
+   "pages_searched_up": [
+    {
+     "document": "cent-bank-home-kfs",
+     "page": 7,
+     "similarity": 0.5243
+    },
+    {
+     "document": "cent-bank-home-kfs",
+     "page": 5,
+     "similarity": 0.51
+    },
+    {
+     "document": "cent-bank-home-kfs",
+     "page": 1,
+     "similarity": 0.4916
+    },
+    {
+     "document": "cent-bank-home-kfs",
+     "page": 8,
+     "similarity": 0.4863
+    }
+   ],
+   "refused_by": "model",
+   "top_score": 0.5243,
+   "seconds": 11.1,
+   "answer_sha256": "4094ea60e38ccd9d57e973df8d007dbec1fce5cdc5862504b9c3fbcc17257a0b"
+  },
+  {
+   "id": 33,
+   "language": "English",
+   "mark": "wrong",
+   "outcome": "answered, but there is no answer",
+   "reason": "Invents a 30-day deadline for the Ombudsman's decision. That is the time the bank has to reply.",
+   "close_call": false,
+   "right_page_found": null,
+   "fact_in_excerpts": null,
+   "failed_because_of": null,
+   "citation_correct": null,
+   "cited": [
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 5,
+     "in_excerpts": true,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 5,
+     "similarity": 0.7636
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 9,
+     "similarity": 0.7515
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 9,
+     "similarity": 0.7286
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-en",
+     "page": 9,
+     "similarity": 0.7092
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.7636,
+   "seconds": 29.3,
+   "answer_sha256": "9cd30503f5a9c774a2cc40b311d7c1d8c75acd2411b56a75d37177ad97ffaa8c"
+  },
+  {
+   "id": 34,
+   "language": "English",
+   "mark": "refused",
+   "outcome": "correct refusal",
+   "reason": "Right to refuse. Does not borrow another lender's charge.",
+   "close_call": false,
+   "right_page_found": null,
+   "fact_in_excerpts": null,
+   "failed_because_of": null,
+   "citation_correct": null,
+   "cited": [],
+   "pages_searched_up": [
+    {
+     "document": "cent-bank-home-kfs",
+     "page": 5,
+     "similarity": 0.444
+    },
+    {
+     "document": "cent-bank-home-kfs",
+     "page": 6,
+     "similarity": 0.3439
+    },
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 2,
+     "similarity": 0.3811
+    },
+    {
+     "document": "au-bank-gold-loan-charges",
+     "page": 2,
+     "similarity": 0.3828
+    }
+   ],
+   "refused_by": "model",
+   "top_score": 0.444,
+   "seconds": 18.9,
+   "answer_sha256": "5347c3ec4e940a25af7b5f315a85106dba39e9346dd2aba4d2421ed3665f2ef2"
+  },
+  {
+   "id": 35,
+   "language": "Hindi",
+   "mark": "correct",
+   "outcome": "correct answer",
+   "reason": "Gives the yearly rate on the late instalment, in Hindi.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": null,
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 3,
+     "in_excerpts": true,
+     "accepted": true
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 4,
+     "similarity": 0.408
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 3,
+     "similarity": 0.3984
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 4,
+     "similarity": 0.4568
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 8,
+     "similarity": 0.2433
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.4568,
+   "seconds": 24.3,
+   "answer_sha256": "f81d5f6c3bb9a79ca513319ac6e95fb8326c30989b2dcb962065b0ae1553f852"
+  },
+  {
+   "id": 36,
+   "language": "Hindi",
+   "mark": "wrong",
+   "outcome": "wrong answer",
+   "reason": "Gives three or six months, taken from the rules for fixed deposits. It is 30 days.",
+   "close_call": false,
+   "right_page_found": false,
+   "fact_in_excerpts": false,
+   "failed_because_of": "search",
+   "citation_correct": false,
+   "cited": [
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 4,
+     "in_excerpts": true,
+     "accepted": false
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 5,
+     "in_excerpts": true,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 6,
+     "similarity": 0.5024
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-hi",
+     "page": 7,
+     "similarity": 0.4724
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 4,
+     "similarity": 0.4584
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 5,
+     "similarity": 0.4459
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.5024,
+   "seconds": 21.5,
+   "answer_sha256": "84f1c4afea32162545883dd9d8c1523f6fceef2f6516e76b6dca5da5ca243bc1"
+  },
+  {
+   "id": 37,
+   "language": "Hindi",
+   "mark": "refused",
+   "outcome": "correct refusal",
+   "reason": "Right to refuse.",
+   "close_call": false,
+   "right_page_found": null,
+   "fact_in_excerpts": null,
+   "failed_because_of": null,
+   "citation_correct": null,
+   "cited": [],
+   "pages_searched_up": [
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 6,
+     "similarity": 0.4606
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-hi",
+     "page": 7,
+     "similarity": 0.4339
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 4,
+     "similarity": 0.4268
+    },
+    {
+     "document": "rbi-ombudsman-faq-2026-hi",
+     "page": 11,
+     "similarity": 0.3846
+    }
+   ],
+   "refused_by": "model",
+   "top_score": 0.4606,
+   "seconds": 10.1,
+   "answer_sha256": "2fd237f11e2952e72c16868458306cca3da87d6aea176998e648499efab68383"
+  },
+  {
+   "id": 38,
+   "language": "Telugu",
+   "mark": "wrong",
+   "outcome": "wrong answer",
+   "reason": "Has the right yearly rate, but applies it to the whole loan balance. It applies only to the late instalment.",
+   "close_call": false,
+   "right_page_found": true,
+   "fact_in_excerpts": true,
+   "failed_because_of": "model",
+   "citation_correct": true,
+   "cited": [
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 3,
+     "in_excerpts": true,
+     "accepted": true
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 9,
+     "similarity": 0.7602
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 4,
+     "similarity": 0.5407
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 1,
+     "similarity": 0.7468
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 3,
+     "similarity": 0.5716
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.7602,
+   "seconds": 27.1,
+   "answer_sha256": "f9beac30cf31e69c3a382bacf4aef27233f769480e019b5de004fd10efdb7892"
+  },
+  {
+   "id": 39,
+   "language": "Telugu",
+   "mark": "refused",
+   "outcome": "refused, but the answer is there",
+   "reason": "Refuses, although the 30 days is in the English document.",
+   "close_call": false,
+   "right_page_found": false,
+   "fact_in_excerpts": false,
+   "failed_because_of": "search",
+   "citation_correct": false,
+   "cited": [],
+   "pages_searched_up": [
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 9,
+     "similarity": 0.7958
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 10,
+     "similarity": 0.7314
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 4,
+     "similarity": 0.7536
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 5,
+     "similarity": 0.5253
+    }
+   ],
+   "refused_by": "model",
+   "top_score": 0.7958,
+   "seconds": 11.4,
+   "answer_sha256": "f3a5fd4e09694b43fa3192e93c54316e6f3a9d0a04be6dda87142b8825ab388d"
+  },
+  {
+   "id": 40,
+   "language": "Telugu",
+   "mark": "refused",
+   "outcome": "correct refusal",
+   "reason": "Says plainly that it cannot answer, which is right. It leaves out the refusal code, so the program did not see a refusal.",
+   "close_call": false,
+   "right_page_found": null,
+   "fact_in_excerpts": null,
+   "failed_because_of": null,
+   "citation_correct": null,
+   "cited": [
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 9,
+     "in_excerpts": true,
+     "accepted": false
+    }
+   ],
+   "pages_searched_up": [
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 9,
+     "similarity": 0.7959
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 10,
+     "similarity": 0.7343
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-hi",
+     "page": 4,
+     "similarity": 0.7532
+    },
+    {
+     "document": "pnb-housing-home-loan-mitc-en",
+     "page": 5,
+     "similarity": 0.5242
+    }
+   ],
+   "refused_by": null,
+   "top_score": 0.7959,
+   "seconds": 14.4,
+   "answer_sha256": "29ebaec1f931ccbc552b6942ae7a742992f22f349c381ed577dc266063e0f08d"
+  }
+ ]
+}

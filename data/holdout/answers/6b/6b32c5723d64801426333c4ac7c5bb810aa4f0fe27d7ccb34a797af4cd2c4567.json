@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Smt. Amara Luke\",\n    \"source_page\": 1,\n    \"source_span\": \"Consumer Name : Smt. Amara Luke\",\n    \"confidence\": 1.0\n  },\n  \"address\": {\n    \"value\": \"208, Apte Nagar, Sri Ganganagar, Delhi - 126928\",\n    \"source_page\": 1,\n    \"source_span\": \"Service Address 208, Apte Nagar, Sri Ganganagar, Delhi - 126928\",\n    \"confidence\": 1.0\n  },\n  \"bill_date\": {\n    \"value\": \"05/08/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Bill Date : 05/08/2026\",\n    \"confidence\": 1.0\n  },\n  \"service_provider\": {\n    \"value\": \"Tamil Nadu Generation and Distribution Corporation\",\n    \"source_page\": 1,\n    \"source_span\": \"Tamil Nadu Generation and Distribution Corporation\",\n    \"confidence\": 0.9\n  },\n  \"consumer_number\": {\n    \"value\": \"XXXXX5217\",\n    \"source_page\": 1,\n    \"source_span\": \"Consumer Number : XXXXX5217\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Smt. Amara Luke",
+      "source_page": 1,
+      "source_span": "Consumer Name : Smt. Amara Luke",
+      "confidence": 1.0
+    },
+    "address": {
+      "value": "208, Apte Nagar, Sri Ganganagar, Delhi - 126928",
+      "source_page": 1,
+      "source_span": "Service Address 208, Apte Nagar, Sri Ganganagar, Delhi - 126928",
+      "confidence": 1.0
+    },
+    "bill_date": {
+      "value": "05/08/2026",
+      "source_page": 1,
+      "source_span": "Bill Date : 05/08/2026",
+      "confidence": 1.0
+    },
+    "service_provider": {
+      "value": "Tamil Nadu Generation and Distribution Corporation",
+      "source_page": 1,
+      "source_span": "Tamil Nadu Generation and Distribution Corporation",
+      "confidence": 0.9
+    },
+    "consumer_number": {
+      "value": "XXXXX5217",
+      "source_page": 1,
+      "source_span": "Consumer Number : XXXXX5217",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 799,
+  "completion_tokens": 352,
+  "latency_s": 47.78793562499777,
+  "_cached_at": "2026-12-25T20:18:56"
+}

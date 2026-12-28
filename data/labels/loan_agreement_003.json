@@ -1,0 +1,23 @@
+{
+  "doc_id": "loan_agreement_003",
+  "doc_type": "loan_agreement",
+  "source_file": "loan_agreement_003.pdf",
+  "customer_id": "CUST0010",
+  "reference_name": "Bhavika Rajan",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Bhavika Rajan",
+    "co_applicant_name": "Karan Mital",
+    "loan_account_number": "XXXXXXX0733",
+    "principal_amount": "Rs. 2,50,000",
+    "annual_interest_rate": "12.09% per annum",
+    "tenure_months": "120 months",
+    "emi_amount": "Rs. 3,600",
+    "sanction_date": "08/11/2025",
+    "bank_name": "State Bank of India",
+    "ifsc_code": "SBIN0PKL0BL"
+  },
+  "signals": {}
+}

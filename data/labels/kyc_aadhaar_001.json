@@ -1,0 +1,22 @@
+{
+  "doc_id": "kyc_aadhaar_001",
+  "doc_type": "kyc_aadhaar",
+  "source_file": "kyc_aadhaar_001.pdf",
+  "customer_id": "CUST0010",
+  "reference_name": "Bhavika Rajan",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "invalid_aadhaar_checksum"
+  ],
+  "fields": {
+    "full_name": "Bhavika Rajan",
+    "date_of_birth": "29/01/1976",
+    "gender": "Female",
+    "aadhaar_number": "XXXX XXXX 9856",
+    "address": "29, Yadav Zila, Mau, Telangana - 682093"
+  },
+  "signals": {
+    "aadhaar_checksum_valid": false
+  }
+}

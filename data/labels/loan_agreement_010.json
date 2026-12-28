@@ -1,0 +1,23 @@
+{
+  "doc_id": "loan_agreement_010",
+  "doc_type": "loan_agreement",
+  "source_file": "loan_agreement_010.pdf",
+  "customer_id": "CUST0017",
+  "reference_name": "Dominic Solanki",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Dominic Solanki",
+    "co_applicant_name": null,
+    "loan_account_number": "XXXXXXX7379",
+    "principal_amount": "Rs. 25,00,000",
+    "annual_interest_rate": "8.95% per annum",
+    "tenure_months": "48 months",
+    "emi_amount": "Rs. 62,153",
+    "sanction_date": "07/06/2025",
+    "bank_name": "HDFC Bank",
+    "ifsc_code": "HDFC0L7R843"
+  },
+  "signals": {}
+}

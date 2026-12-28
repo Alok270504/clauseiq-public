@@ -1,0 +1,630 @@
+{
+  "seed": 42,
+  "as_of_date": "2026-10-05",
+  "total_documents": 70,
+  "total_pages": 90,
+  "by_doc_type": {
+    "kyc_pan": 9,
+    "kyc_aadhaar": 8,
+    "kyc_passport": 7,
+    "kyc_address_proof": 6,
+    "loan_agreement": 20,
+    "insurance_claim": 20
+  },
+  "scanned_documents": 18,
+  "defective_documents": 21,
+  "defects_by_type": {
+    "emi_mismatch": 3,
+    "expired_document": 3,
+    "future_dated": 2,
+    "invalid_aadhaar_checksum": 3,
+    "invalid_ifsc": 3,
+    "invalid_pan": 3,
+    "missing_required_field": 2,
+    "name_mismatch": 2
+  },
+  "documents": [
+    {
+      "doc_id": "kyc_pan_001",
+      "doc_type": "kyc_pan",
+      "customer_id": "CUST0001",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_pan_002",
+      "doc_type": "kyc_pan",
+      "customer_id": "CUST0002",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_pan_003",
+      "doc_type": "kyc_pan",
+      "customer_id": "CUST0003",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": [
+        "invalid_pan"
+      ]
+    },
+    {
+      "doc_id": "kyc_pan_004",
+      "doc_type": "kyc_pan",
+      "customer_id": "CUST0004",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_pan_005",
+      "doc_type": "kyc_pan",
+      "customer_id": "CUST0005",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "invalid_pan"
+      ]
+    },
+    {
+      "doc_id": "kyc_pan_006",
+      "doc_type": "kyc_pan",
+      "customer_id": "CUST0006",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_pan_007",
+      "doc_type": "kyc_pan",
+      "customer_id": "CUST0007",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_pan_008",
+      "doc_type": "kyc_pan",
+      "customer_id": "CUST0008",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "name_mismatch"
+      ]
+    },
+    {
+      "doc_id": "kyc_pan_009",
+      "doc_type": "kyc_pan",
+      "customer_id": "CUST0009",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "invalid_pan"
+      ]
+    },
+    {
+      "doc_id": "kyc_aadhaar_001",
+      "doc_type": "kyc_aadhaar",
+      "customer_id": "CUST0010",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "invalid_aadhaar_checksum"
+      ]
+    },
+    {
+      "doc_id": "kyc_aadhaar_002",
+      "doc_type": "kyc_aadhaar",
+      "customer_id": "CUST0011",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "invalid_aadhaar_checksum"
+      ]
+    },
+    {
+      "doc_id": "kyc_aadhaar_003",
+      "doc_type": "kyc_aadhaar",
+      "customer_id": "CUST0012",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_aadhaar_004",
+      "doc_type": "kyc_aadhaar",
+      "customer_id": "CUST0013",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_aadhaar_005",
+      "doc_type": "kyc_aadhaar",
+      "customer_id": "CUST0014",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_aadhaar_006",
+      "doc_type": "kyc_aadhaar",
+      "customer_id": "CUST0015",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_aadhaar_007",
+      "doc_type": "kyc_aadhaar",
+      "customer_id": "CUST0016",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "invalid_aadhaar_checksum"
+      ]
+    },
+    {
+      "doc_id": "kyc_aadhaar_008",
+      "doc_type": "kyc_aadhaar",
+      "customer_id": "CUST0017",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_passport_001",
+      "doc_type": "kyc_passport",
+      "customer_id": "CUST0018",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_passport_002",
+      "doc_type": "kyc_passport",
+      "customer_id": "CUST0019",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "expired_document"
+      ]
+    },
+    {
+      "doc_id": "kyc_passport_003",
+      "doc_type": "kyc_passport",
+      "customer_id": "CUST0020",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "expired_document"
+      ]
+    },
+    {
+      "doc_id": "kyc_passport_004",
+      "doc_type": "kyc_passport",
+      "customer_id": "CUST0021",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_passport_005",
+      "doc_type": "kyc_passport",
+      "customer_id": "CUST0022",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_passport_006",
+      "doc_type": "kyc_passport",
+      "customer_id": "CUST0023",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_passport_007",
+      "doc_type": "kyc_passport",
+      "customer_id": "CUST0001",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_address_proof_001",
+      "doc_type": "kyc_address_proof",
+      "customer_id": "CUST0002",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_address_proof_002",
+      "doc_type": "kyc_address_proof",
+      "customer_id": "CUST0003",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "expired_document"
+      ]
+    },
+    {
+      "doc_id": "kyc_address_proof_003",
+      "doc_type": "kyc_address_proof",
+      "customer_id": "CUST0004",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_address_proof_004",
+      "doc_type": "kyc_address_proof",
+      "customer_id": "CUST0005",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_address_proof_005",
+      "doc_type": "kyc_address_proof",
+      "customer_id": "CUST0006",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "kyc_address_proof_006",
+      "doc_type": "kyc_address_proof",
+      "customer_id": "CUST0007",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "missing_required_field"
+      ]
+    },
+    {
+      "doc_id": "loan_agreement_001",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0008",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": [
+        "emi_mismatch"
+      ]
+    },
+    {
+      "doc_id": "loan_agreement_002",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0009",
+      "is_scanned": true,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "loan_agreement_003",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0010",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "loan_agreement_004",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0011",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": [
+        "emi_mismatch"
+      ]
+    },
+    {
+      "doc_id": "loan_agreement_005",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0012",
+      "is_scanned": true,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "loan_agreement_006",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0013",
+      "is_scanned": true,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "loan_agreement_007",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0014",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "loan_agreement_008",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0015",
+      "is_scanned": true,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "loan_agreement_009",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0016",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "loan_agreement_010",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0017",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "loan_agreement_011",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0018",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "loan_agreement_012",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0019",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": [
+        "name_mismatch"
+      ]
+    },
+    {
+      "doc_id": "loan_agreement_013",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0020",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "loan_agreement_014",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0021",
+      "is_scanned": true,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "loan_agreement_015",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0022",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "loan_agreement_016",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0023",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": [
+        "emi_mismatch"
+      ]
+    },
+    {
+      "doc_id": "loan_agreement_017",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0001",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "loan_agreement_018",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0002",
+      "is_scanned": true,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "loan_agreement_019",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0003",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": []
+    },
+    {
+      "doc_id": "loan_agreement_020",
+      "doc_type": "loan_agreement",
+      "customer_id": "CUST0004",
+      "is_scanned": false,
+      "n_pages": 2,
+      "defects": [
+        "invalid_ifsc"
+      ]
+    },
+    {
+      "doc_id": "insurance_claim_001",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0005",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "insurance_claim_002",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0006",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "insurance_claim_003",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0007",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "insurance_claim_004",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0008",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "invalid_ifsc"
+      ]
+    },
+    {
+      "doc_id": "insurance_claim_005",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0009",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "insurance_claim_006",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0010",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "invalid_ifsc"
+      ]
+    },
+    {
+      "doc_id": "insurance_claim_007",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0011",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "future_dated"
+      ]
+    },
+    {
+      "doc_id": "insurance_claim_008",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0012",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "insurance_claim_009",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0013",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "insurance_claim_010",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0014",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "future_dated"
+      ]
+    },
+    {
+      "doc_id": "insurance_claim_011",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0015",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "insurance_claim_012",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0016",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "insurance_claim_013",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0017",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "insurance_claim_014",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0018",
+      "is_scanned": true,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "insurance_claim_015",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0019",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": [
+        "missing_required_field"
+      ]
+    },
+    {
+      "doc_id": "insurance_claim_016",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0020",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "insurance_claim_017",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0021",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "insurance_claim_018",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0022",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "insurance_claim_019",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0023",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    },
+    {
+      "doc_id": "insurance_claim_020",
+      "doc_type": "insurance_claim",
+      "customer_id": "CUST0001",
+      "is_scanned": false,
+      "n_pages": 1,
+      "defects": []
+    }
+  ]
+}

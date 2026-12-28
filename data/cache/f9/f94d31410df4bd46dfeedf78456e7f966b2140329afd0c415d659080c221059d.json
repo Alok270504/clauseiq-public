@@ -1,0 +1,33 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Finn Prabhakar\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : Finn Prabhakar\",\n    \"confidence\": 1.0\n  },\n  \"father_name\": {\n    \"value\": \"Balendra Garg\",\n    \"source_page\": 1,\n    \"source_span\": \"Father's Name : Balendra Garg\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"24/10/1974\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 24/10/1974\",\n    \"confidence\": 1.0\n  },\n  \"pan_number\": {\n    \"value\": \"XXXXXX355S\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXXXX355S\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Finn Prabhakar",
+      "source_page": 1,
+      "source_span": "Name : Finn Prabhakar",
+      "confidence": 1.0
+    },
+    "father_name": {
+      "value": "Balendra Garg",
+      "source_page": 1,
+      "source_span": "Father's Name : Balendra Garg",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "24/10/1974",
+      "source_page": 1,
+      "source_span": "Date of Birth : 24/10/1974",
+      "confidence": 1.0
+    },
+    "pan_number": {
+      "value": "XXXXXX355S",
+      "source_page": 1,
+      "source_span": "XXXXXX355S",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 748,
+  "completion_tokens": 248,
+  "latency_s": 43.106025124987355,
+  "_cached_at": "2026-10-11T22:01:10"
+}

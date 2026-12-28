@@ -1,0 +1,20 @@
+{
+  "doc_id": "kyc_aadhaar_005",
+  "doc_type": "kyc_aadhaar",
+  "source_file": "kyc_aadhaar_005.pdf",
+  "customer_id": "CUST0014",
+  "reference_name": "Gayathri Lanka",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Gayathri Lanka",
+    "date_of_birth": "02/02/1983",
+    "gender": "Female",
+    "aadhaar_number": "XXXX XXXX 5582",
+    "address": "213C, Muni Ganj, Dindigul, Telangana - 607733"
+  },
+  "signals": {
+    "aadhaar_checksum_valid": true
+  }
+}

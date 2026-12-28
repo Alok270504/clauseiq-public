@@ -1,0 +1,23 @@
+{
+  "doc_id": "holdout_kyc_pan_005",
+  "doc_type": "kyc_pan",
+  "source_file": "holdout_kyc_pan_005.pdf",
+  "customer_id": "CUST0005",
+  "reference_name": "Tanay Teerth Rau",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Tanay Teerth Rau",
+    "father_name": "Frado Doshi",
+    "date_of_birth": "18/01/1972",
+    "pan_number": "XXXXXX529O"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "three words",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

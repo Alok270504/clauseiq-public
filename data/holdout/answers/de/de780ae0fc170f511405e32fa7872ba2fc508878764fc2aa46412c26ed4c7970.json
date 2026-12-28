@@ -1,0 +1,45 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"PAL CHOUDHURI, JACOB\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : PAL CHOUDHURI, JACOB\",\n    \"confidence\": 1.0\n  },\n  \"passport_number\": {\n    \"value\": \"XXXXXX30\",\n    \"source_page\": 1,\n    \"source_span\": \"Passport No. : XXXXXX30\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"20/08/1982\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 20/08/1982\",\n    \"confidence\": 1.0\n  },\n  \"date_of_issue\": {\n    \"value\": \"15/02/2025\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Issue : 15/02/2025\",\n    \"confidence\": 1.0\n  },\n  \"date_of_expiry\": {\n    \"value\": \"13/02/2035\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Expiry : 13/02/2035\",\n    \"confidence\": 1.0\n  },\n  \"place_of_issue\": {\n    \"value\": \"Kirari Suleman Nagar\",\n    \"source_page\": 1,\n    \"source_span\": \"Place of Issue : Kirari Suleman Nagar\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "PAL CHOUDHURI, JACOB",
+      "source_page": 1,
+      "source_span": "Name : PAL CHOUDHURI, JACOB",
+      "confidence": 1.0
+    },
+    "passport_number": {
+      "value": "XXXXXX30",
+      "source_page": 1,
+      "source_span": "Passport No. : XXXXXX30",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "20/08/1982",
+      "source_page": 1,
+      "source_span": "Date of Birth : 20/08/1982",
+      "confidence": 1.0
+    },
+    "date_of_issue": {
+      "value": "15/02/2025",
+      "source_page": 1,
+      "source_span": "Date of Issue : 15/02/2025",
+      "confidence": 1.0
+    },
+    "date_of_expiry": {
+      "value": "13/02/2035",
+      "source_page": 1,
+      "source_span": "Date of Expiry : 13/02/2035",
+      "confidence": 1.0
+    },
+    "place_of_issue": {
+      "value": "Kirari Suleman Nagar",
+      "source_page": 1,
+      "source_span": "Place of Issue : Kirari Suleman Nagar",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 819,
+  "completion_tokens": 416,
+  "latency_s": 52.97277437500452,
+  "_cached_at": "2026-12-25T20:31:16"
+}

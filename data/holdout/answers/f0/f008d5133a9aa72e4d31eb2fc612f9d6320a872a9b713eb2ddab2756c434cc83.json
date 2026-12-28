@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"borrower_name\": {\n    \"value\": \"VAISHNAVI KAPUR\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : VAISHNAVI KAPUR\",\n    \"confidence\": 1.0\n  },\n  \"co_applicant_name\": {\n    \"value\": \"N/A\",\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name : N/A\",\n    \"confidence\": 1.0\n  },\n  \"loan_account_number\": {\n    \"value\": \"XXXXXXX2997\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX2997\",\n    \"confidence\": 1.0\n  },\n  \"principal_amount\": {\n    \"value\": \"2,50,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 2,50,000\",\n    \"confidence\": 1.0\n  },\n  \"annual_interest_rate\": {\n    \"value\": \"10.22%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 10.22% per annum\",\n    \"confidence\": 1.0\n  },\n  \"tenure_months\": {\n    \"value\": \"60\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 60 months\",\n    \"confidence\": 1.0\n  },\n  \"emi_amount\": {\n    \"value\": \"5,339\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 5,339\",\n    \"confidence\": 1.0\n  },\n  \"sanction_date\": {\n    \"value\": \"14/03/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 14/03/2026\",\n    \"confidence\": 1.0\n  },\n  \"bank_name\": {\n    \"value\": \"Kotak Mahindra Bank\",\n    \"source_page\": 1,\n    \"source_span\": \"KOTAK MAHINDRA BANK\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"KKBK0TMO3KX\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : KKBK0TMO3KX\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "borrower_name": {
+      "value": "VAISHNAVI KAPUR",
+      "source_page": 1,
+      "source_span": "Borrower Name : VAISHNAVI KAPUR",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "N/A",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : N/A",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX2997",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX2997",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "2,50,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 2,50,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "10.22%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 10.22% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "60",
+      "source_page": 1,
+      "source_span": "Tenure : 60 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "5,339",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 5,339",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "14/03/2026",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 14/03/2026",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "Kotak Mahindra Bank",
+      "source_page": 1,
+      "source_span": "KOTAK MAHINDRA BANK",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "KKBK0TMO3KX",
+      "source_page": 1,
+      "source_span": "IFSC Code : KKBK0TMO3KX",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1297,
+  "completion_tokens": 655,
+  "latency_s": 89.85979729200335,
+  "_cached_at": "2026-12-25T21:03:50"
+}

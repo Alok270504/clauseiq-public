@@ -1,0 +1,29 @@
+{
+  "doc_id": "holdout_loan_agreement_012",
+  "doc_type": "loan_agreement",
+  "source_file": "holdout_loan_agreement_012.pdf",
+  "customer_id": "CUST0042",
+  "reference_name": "K. Halder",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "K. HALDER",
+    "co_applicant_name": "ALKA SAMAKSH RATTAN",
+    "loan_account_number": "XXXXXXX4131",
+    "principal_amount": "Rs. 25,00,000",
+    "annual_interest_rate": "8.96% per annum",
+    "tenure_months": "180 months",
+    "emi_amount": "Rs. 25,297",
+    "sanction_date": "14/06/2025",
+    "bank_name": "Axis Bank",
+    "ifsc_code": "UTIB02PH9N2"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "initials",
+    "name_style": "capitals",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

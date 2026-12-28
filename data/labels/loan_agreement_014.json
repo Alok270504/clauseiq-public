@@ -1,0 +1,23 @@
+{
+  "doc_id": "loan_agreement_014",
+  "doc_type": "loan_agreement",
+  "source_file": "loan_agreement_014.pdf",
+  "customer_id": "CUST0021",
+  "reference_name": "Ayushman Gala",
+  "is_scanned": true,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Ayushman Gala",
+    "co_applicant_name": "Abhiram Mistry",
+    "loan_account_number": "XXXXXXX1746",
+    "principal_amount": "Rs. 2,50,000",
+    "annual_interest_rate": "12.86% per annum",
+    "tenure_months": "60 months",
+    "emi_amount": "Rs. 5,670",
+    "sanction_date": "21/12/2025",
+    "bank_name": "ICICI Bank",
+    "ifsc_code": "ICIC08OJRJE"
+  },
+  "signals": {}
+}

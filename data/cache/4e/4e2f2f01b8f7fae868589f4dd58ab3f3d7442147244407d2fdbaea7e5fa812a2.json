@@ -1,0 +1,69 @@
+{
+  "text": "{\"borrower_name\": {\n  \"value\": \"Dominic Solanki\",\n  \"source_page\": 1,\n  \"source_span\": \"Borrower Name : Dominic Solanki\",\n  \"confidence\": 1.0\n},\n\"co_applicant_name\": {\n  \"value\": \"Not applicable\",\n  \"source_page\": 1,\n  \"source_span\": \"Co-Applicant Name : Not applicable\",\n  \"confidence\": 1.0\n},\n\"loan_account_number\": {\n  \"value\": \"XXXXXXX7379\",\n  \"source_page\": 1,\n  \"source_span\": \"Loan Account Number : XXXXXXX7379\",\n  \"confidence\": 1.0\n},\n\"principal_amount\": {\n  \"value\": \"25,00,000\",\n  \"source_page\": 1,\n  \"source_span\": \"Sanctioned Principal : Rs. 25,00,000\",\n  \"confidence\": 1.0\n},\n\"annual_interest_rate\": {\n  \"value\": \"8.95%\",\n  \"source_page\": 1,\n  \"source_span\": \"Rate of Interest : 8.95% per annum\",\n  \"confidence\": 1.0\n},\n\"tenure_months\": {\n  \"value\": \"48\",\n  \"source_page\": 1,\n  \"source_span\": \"Tenure : 48 months\",\n  \"confidence\": 1.0\n},\n\"emi_amount\": {\n  \"value\": \"62,153\",\n  \"source_page\": 1,\n  \"source_span\": \"Equated Monthly Instalment : Rs. 62,153\",\n  \"confidence\": 1.0\n},\n\"sanction_date\": {\n  \"value\": \"07/06/2025\",\n  \"source_page\": 1,\n  \"source_span\": \"Date of Sanction : 07/06/2025\",\n  \"confidence\": 1.0\n},\n\"bank_name\": {\n  \"value\": \"HDFC Bank\",\n  \"source_page\": 1,\n  \"source_span\": \"Bank Name : HDFC Bank\",\n  \"confidence\": 1.0\n},\n\"ifsc_code\": {\n  \"value\": \"HDFC0L7R843\",\n  \"source_page\": 1,\n  \"source_span\": \"IFSC Code : HDFC0L7R843\",\n  \"confidence\": 1.0\n}}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Dominic Solanki",
+      "source_page": 1,
+      "source_span": "Borrower Name : Dominic Solanki",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "Not applicable",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : Not applicable",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX7379",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX7379",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "25,00,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 25,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "8.95%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 8.95% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "48",
+      "source_page": 1,
+      "source_span": "Tenure : 48 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "62,153",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 62,153",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "07/06/2025",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 07/06/2025",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "HDFC Bank",
+      "source_page": 1,
+      "source_span": "Bank Name : HDFC Bank",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "HDFC0L7R843",
+      "source_page": 1,
+      "source_span": "IFSC Code : HDFC0L7R843",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1290,
+  "completion_tokens": 626,
+  "latency_s": 99.0151264160013,
+  "_cached_at": "2026-10-05T22:33:40"
+}

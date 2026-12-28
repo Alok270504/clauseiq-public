@@ -1,0 +1,8 @@
+{
+  "text": "Officially valid documents include a passport, driving licence, Voter’s Identity Card, job card under the rural employment guarantee scheme, a letter under the National Population Register, and proof of possession of an Aadhaar number [rbi-kyc-01-customer-identification, page 1, chunk 1]. The Permanent Account Number is not considered a proof of address [rbi-kyc-01-customer-identification, page 1, chunk 2]. If a customer’s document does not show their current address, then a limited class of other records can be deemed acceptable as proof of address [rbi-kyc-07-address-proof, page 1, chunk 1]. The regulated entity must maintain an audit trail demonstrating which documents were relied upon, when they were seen, and who verified them [rbi-kyc-01-customer-identification, page 2, chunk 4].",
+  "parsed": null,
+  "prompt_tokens": 881,
+  "completion_tokens": 195,
+  "latency_s": 34.03301329098758,
+  "_cached_at": "2026-10-11T22:16:06"
+}

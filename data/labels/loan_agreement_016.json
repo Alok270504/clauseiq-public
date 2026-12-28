@@ -1,0 +1,25 @@
+{
+  "doc_id": "loan_agreement_016",
+  "doc_type": "loan_agreement",
+  "source_file": "loan_agreement_016.pdf",
+  "customer_id": "CUST0023",
+  "reference_name": "Idika Biswas",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [
+    "emi_mismatch"
+  ],
+  "fields": {
+    "borrower_name": "Idika Biswas",
+    "co_applicant_name": null,
+    "loan_account_number": "XXXXXXX3171",
+    "principal_amount": "Rs. 5,00,000",
+    "annual_interest_rate": "13.12% per annum",
+    "tenure_months": "180 months",
+    "emi_amount": "Rs. 4,711",
+    "sanction_date": "23/03/2025",
+    "bank_name": "HDFC Bank",
+    "ifsc_code": "HDFC0S25HBP"
+  },
+  "signals": {}
+}

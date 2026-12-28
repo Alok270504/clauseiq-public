@@ -1,0 +1,19 @@
+{
+  "doc_id": "kyc_pan_009",
+  "doc_type": "kyc_pan",
+  "source_file": "kyc_pan_009.pdf",
+  "customer_id": "CUST0009",
+  "reference_name": "Tanish Rastogi",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "invalid_pan"
+  ],
+  "fields": {
+    "full_name": "Tanish Rastogi",
+    "father_name": "Yatin Chand",
+    "date_of_birth": "19/02/1975",
+    "pan_number": "XXXXXX666A"
+  },
+  "signals": {}
+}

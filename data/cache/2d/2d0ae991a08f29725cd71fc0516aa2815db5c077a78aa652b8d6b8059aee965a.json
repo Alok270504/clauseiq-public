@@ -1,0 +1,33 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Udyati Oak\",\n    \"source_page\": 1,\n    \"source_span\": \":Udyati Oak\",\n    \"confidence\": 1.0\n  },\n  \"father_name\": {\n    \"value\": \"Om Chaudry\",\n    \"source_page\": 1,\n    \"source_span\": \"Om Chaudry\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"05/02/1971\",\n    \"source_page\": 1,\n    \"source_span\": \"05/02/1971\",\n    \"confidence\": 1.0\n  },\n  \"pan_number\": {\n    \"value\": \"XXXXOX155G\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXXOX155G\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Udyati Oak",
+      "source_page": 1,
+      "source_span": ":Udyati Oak",
+      "confidence": 1.0
+    },
+    "father_name": {
+      "value": "Om Chaudry",
+      "source_page": 1,
+      "source_span": "Om Chaudry",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "05/02/1971",
+      "source_page": 1,
+      "source_span": "05/02/1971",
+      "confidence": 1.0
+    },
+    "pan_number": {
+      "value": "XXXXOX155G",
+      "source_page": 1,
+      "source_span": "XXXXOX155G",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 754,
+  "completion_tokens": 240,
+  "latency_s": 44.738793542001076,
+  "_cached_at": "2026-10-05T22:07:29"
+}

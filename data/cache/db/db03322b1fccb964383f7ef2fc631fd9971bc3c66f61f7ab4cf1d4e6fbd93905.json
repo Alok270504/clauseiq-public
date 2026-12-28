@@ -1,0 +1,8 @@
+{
+  "text": "For low-risk customers, the periodic updation interval is ten years [rbi-kyc-02-risk-categorisation, page 1, chunk 1]. Medium-risk customers are revisited on an eight-year cycle [rbi-kyc-02-risk-categorisation, page 1, chunk 1], while high-risk customers require updates every two years [rbi-kyc-02-risk-categorisation, page 1, chunk 1]. A refresh is not simply a date stamp and requires fresh evidence if documents have expired or the address is no longer current [rbi-kyc-02-risk-categorisation, page 1, chunk 2].",
+  "parsed": null,
+  "prompt_tokens": 979,
+  "completion_tokens": 152,
+  "latency_s": 42.041316833987366,
+  "_cached_at": "2026-10-11T22:15:02"
+}

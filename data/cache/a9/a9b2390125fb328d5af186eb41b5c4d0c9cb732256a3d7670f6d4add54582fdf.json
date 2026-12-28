@@ -1,0 +1,69 @@
+{
+  "text": "{\"borrower_name\": {\n  \"value\": \"Tanish Rastogi\",\n  \"source_page\": 1,\n  \"source_span\": \"Borrower Name\\n：Tanish Rastogi\",\n  \"confidence\": 1.0\n},\n\"co_applicant_name\": {\n  \"value\": \"William Lanka\",\n  \"source_page\": 1,\n  \"source_span\": \"Co-Applicant Name\\n:William Lanka\",\n  \"confidence\": 1.0\n},\n\"loan_account_number\": {\n  \"value\": \"XXXXXXX4278\",\n  \"source_page\": 1,\n  \"source_span\": \"Loan Account Number\\nXXXXXXX4278\",\n  \"confidence\": 1.0\n},\n\"principal_amount\": {\n  \"value\": \"Rs. 2,50,000\",\n  \"source_page\": 1,\n  \"source_span\": \"Sanctioned Principal\\n：Rs.2,50,000\",\n  \"confidence\": 1.0\n},\n\"annual_interest_rate\": {\n  \"value\": \"12.51%\",\n  \"source_page\": 1,\n  \"source_span\": \"Rateof Interest\\n：12.51%perannum\",\n  \"confidence\": 1.0\n},\n\"tenure_months\": {\n  \"value\": \"180\",\n  \"source_page\": 1,\n  \"source_span\": \"Tenure\\n：180months\",\n  \"confidence\": 1.0\n},\n\"emi_amount\": {\n  \"value\": \"Rs. 3,083\",\n  \"source_page\": 1,\n  \"source_span\": \"Equated Monthly Instalment\\n：Rs.3,083\",\n  \"confidence\": 1.0\n},\n\"sanction_date\": {\n  \"value\": \"24/10/2025\",\n  \"source_page\": 1,\n  \"source_span\": \"Date of Sanction\\n：24/10/2025\",\n  \"confidence\": 1.0\n},\n\"bank_name\": {\n  \"value\": \"Bankof Baroda\",\n  \"source_page\": 1,\n  \"source_span\": \"Bank Name\\n：Bankof Baroda\",\n  \"confidence\": 1.0\n},\n\"ifsc_code\": {\n  \"value\": \"BARB0NQ65QD\",\n  \"source_page\": 1,\n  \"source_span\": \"IFSC Code\\n：BARB0NQ65QD\",\n  \"confidence\": 1.0\n}}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Tanish Rastogi",
+      "source_page": 1,
+      "source_span": "Borrower Name\n：Tanish Rastogi",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "William Lanka",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name\n:William Lanka",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX4278",
+      "source_page": 1,
+      "source_span": "Loan Account Number\nXXXXXXX4278",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "Rs. 2,50,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal\n：Rs.2,50,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "12.51%",
+      "source_page": 1,
+      "source_span": "Rateof Interest\n：12.51%perannum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "180",
+      "source_page": 1,
+      "source_span": "Tenure\n：180months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "Rs. 3,083",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment\n：Rs.3,083",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "24/10/2025",
+      "source_page": 1,
+      "source_span": "Date of Sanction\n：24/10/2025",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "Bankof Baroda",
+      "source_page": 1,
+      "source_span": "Bank Name\n：Bankof Baroda",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "BARB0NQ65QD",
+      "source_page": 1,
+      "source_span": "IFSC Code\n：BARB0NQ65QD",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1235,
+  "completion_tokens": 645,
+  "latency_s": 96.08281516599891,
+  "_cached_at": "2026-10-05T22:21:14"
+}

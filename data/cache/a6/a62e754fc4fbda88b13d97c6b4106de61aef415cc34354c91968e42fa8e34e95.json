@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"borrower_name\": {\n    \"value\": \"Advik Maharaj\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : Advik Maharaj\",\n    \"confidence\": 1.0\n  },\n  \"co_applicant_name\": {\n    \"value\": \"Hredhaan Dugal\",\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name : Hredhaan Dugal\",\n    \"confidence\": 1.0\n  },\n  \"loan_account_number\": {\n    \"value\": \"XXXXXXX1615\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX1615\",\n    \"confidence\": 1.0\n  },\n  \"principal_amount\": {\n    \"value\": \"4,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 4,00,000\",\n    \"confidence\": 1.0\n  },\n  \"annual_interest_rate\": {\n    \"value\": \"9.95%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 9.95% per annum\",\n    \"confidence\": 1.0\n  },\n  \"tenure_months\": {\n    \"value\": \"240\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 240 months\",\n    \"confidence\": 1.0\n  },\n  \"emi_amount\": {\n    \"value\": \"3,847\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 3,847\",\n    \"confidence\": 1.0\n  },\n  \"sanction_date\": {\n    \"value\": \"27/08/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 27/08/2026\",\n    \"confidence\": 1.0\n  },\n  \"bank_name\": {\n    \"value\": \"State Bank of India\",\n    \"source_page\": 1,\n    \"source_span\": \"Bank Name : State Bank of India\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"SBIN00O2RAK\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : SBIN00O2RAK\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Advik Maharaj",
+      "source_page": 1,
+      "source_span": "Borrower Name : Advik Maharaj",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "Hredhaan Dugal",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : Hredhaan Dugal",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX1615",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX1615",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "4,00,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 4,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "9.95%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 9.95% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "240",
+      "source_page": 1,
+      "source_span": "Tenure : 240 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "3,847",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 3,847",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "27/08/2026",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 27/08/2026",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "State Bank of India",
+      "source_page": 1,
+      "source_span": "Bank Name : State Bank of India",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "SBIN00O2RAK",
+      "source_page": 1,
+      "source_span": "IFSC Code : SBIN00O2RAK",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1293,
+  "completion_tokens": 653,
+  "latency_s": 84.53710487499848,
+  "_cached_at": "2026-10-06T07:54:12"
+}

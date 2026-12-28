@@ -1,0 +1,1429 @@
+{
+ "questions": [
+  {
+   "id": "q01",
+   "question": "How often must a bank refresh KYC records for a high risk customer?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "The bank must refresh KYC records for a high-risk customer substantially more often than for low or medium-risk customers [rbi-kyc-02-risk-categorisation, page 1, chunk 1]. Specifically, the records are revisited every two years, measured from the last full verification [rbi-kyc-02-risk-categorisation, page 1, chunk 2].",
+   "score": 0.63,
+   "excerpts": [
+    {
+     "id": "rbi-kyc-05-records-retention#1",
+     "similarity": 0.63,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-02-risk-categorisation#1",
+     "similarity": 0.58,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-02-risk-categorisation#2",
+     "similarity": 0.52,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-05-records-retention#2",
+     "similarity": 0.46,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q02",
+   "question": "What are the periodic updation intervals for low, medium and high risk customers?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "For low-risk customers, the periodic updation interval is ten years [rbi-kyc-02-risk-categorisation, page 1, chunk 1]. Medium-risk customers are revisited on an eight-year cycle [rbi-kyc-02-risk-categorisation, page 1, chunk 1], while high-risk customers require updates every two years [rbi-kyc-02-risk-categorisation, page 1, chunk 1]. A refresh is not simply a date stamp and requires fresh evidence if documents have expired or the address is no longer current [rbi-kyc-02-risk-categorisation, page 1, chunk 2].",
+   "score": 0.68,
+   "excerpts": [
+    {
+     "id": "rbi-kyc-02-risk-categorisation#1",
+     "similarity": 0.68,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-02-risk-categorisation#2",
+     "similarity": 0.34,
+     "cited": true
+    },
+    {
+     "id": "irdai-12-health-claim-documents#3",
+     "similarity": 0.35,
+     "cited": false
+    },
+    {
+     "id": "rbi-aml-06-monitoring-str#3",
+     "similarity": 0.19,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q03",
+   "question": "Is a PAN card acceptable as proof of address?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "No, a PAN card is not acceptable as proof of address [rbi-kyc-01-customer-identification, page 1, chunk 3]. The excerpts state that “the permanent account number issued by the tax authority is used for tax-related identification and is routinely collected, but it is not by itself a proof of address” [rbi-kyc-01-customer-identification, page 1, chunk 3]. Furthermore, a document that merely carries a photograph is not sufficient; it must appear on the list [rbi-kyc-01-customer-identification, page 1, chunk 3].",
+   "score": 0.53,
+   "excerpts": [
+    {
+     "id": "rbi-kyc-07-address-proof#1",
+     "similarity": 0.53,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-01-customer-identification#2",
+     "similarity": 0.45,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-01-customer-identification#3",
+     "similarity": 0.43,
+     "cited": true
+    },
+    {
+     "id": "dpdp-14-minimisation-and-retention#2",
+     "similarity": 0.22,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q04",
+   "question": "Which documents count as officially valid documents for customer identification?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "Officially valid documents include a passport, driving licence, Voter’s Identity Card, job card under the rural employment guarantee scheme, a letter under the National Population Register, and proof of possession of an Aadhaar number [rbi-kyc-01-customer-identification, page 1, chunk 1]. The Permanent Account Number is not considered a proof of address [rbi-kyc-01-customer-identification, page 1, chunk 2]. If a customer’s document does not show their current address, then a limited class of other records can be deemed acceptable as proof of address [rbi-kyc-07-address-proof, page 1, chunk 1]. The regulated entity must maintain an audit trail demonstrating which documents were relied upon, when they were seen, and who verified them [rbi-kyc-01-customer-identification, page 2, chunk 4].",
+   "score": 0.66,
+   "excerpts": [
+    {
+     "id": "rbi-kyc-01-customer-identification#1",
+     "similarity": 0.64,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-01-customer-identification#2",
+     "similarity": 0.66,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-07-address-proof#1",
+     "similarity": 0.57,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-01-customer-identification#4",
+     "similarity": 0.48,
+     "cited": true
+    }
+   ]
+  },
+  {
+   "id": "q05",
+   "question": "How should a copy of an Aadhaar number be retained?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "A copy of an Aadhaar number should be redacted to show only the last digits are visible [rbi-kyc-01-customer-identification, page 1, chunk 3]. The expectation is that the full number is not retained where it is not required, and that any copy retained is redacted. Furthermore, the general obligation is to collect no more personal data than the purpose requires [rbi-kyc-01-customer-identification, page 1, chunk 3].",
+   "score": 0.74,
+   "excerpts": [
+    {
+     "id": "rbi-kyc-01-customer-identification#3",
+     "similarity": 0.74,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-01-customer-identification#2",
+     "similarity": 0.5,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-05-records-retention#1",
+     "similarity": 0.38,
+     "cited": false
+    },
+    {
+     "id": "dpdp-13-consent-and-notice#2",
+     "similarity": 0.35,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q06",
+   "question": "Can a customer complete identification over a recorded video they send us?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "No, a customer cannot complete identification over a recorded video they submit [rbi-kyc-03-vcip, page 1, chunk 1]. The regulations state that a live video interaction is permitted, not a recorded video [rbi-kyc-03-vcip, page 1, chunk 1]. Furthermore, the official conducting the session must ask unscripted questions to verify the customer’s presence in real time [rbi-kyc-03-vcip, page 1, chunk 1].",
+   "score": 0.67,
+   "excerpts": [
+    {
+     "id": "rbi-kyc-03-vcip#1",
+     "similarity": 0.67,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-03-vcip#2",
+     "similarity": 0.55,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-05-records-retention#2",
+     "similarity": 0.53,
+     "cited": false
+    },
+    {
+     "id": "rbi-aml-06-monitoring-str#1",
+     "similarity": 0.24,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q07",
+   "question": "What technical conditions apply to video based customer identification?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "The technical conditions applying to video-based customer identification are [rbi-kyc-03-vcip, page 1, chunk 2]. These include capturing and matching the customer’s live photograph against an identification document, verifying the customer’s location within national territory, and ensuring sufficient connection quality for the official to observe the session. Furthermore, the entire session is time-stamped for reconstruction [rbi-kyc-03-vcip, page 1, chunk 2].",
+   "score": 0.79,
+   "excerpts": [
+    {
+     "id": "rbi-kyc-03-vcip#1",
+     "similarity": 0.79,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-03-vcip#2",
+     "similarity": 0.56,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-05-records-retention#1",
+     "similarity": 0.43,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-01-customer-identification#1",
+     "similarity": 0.58,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q08",
+   "question": "What ownership percentage makes someone a beneficial owner of a company?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "Ownership of more than twenty-five percent of shares, capital or profits constitutes a controlling interest and makes a person a beneficial owner of a company [rbi-kyc-04-beneficial-ownership, page 1, chunk 2]. For partnerships, the threshold is conventionally set lower at fifteen percent of capital or profits [rbi-kyc-04-beneficial-ownership, page 1, chunk 2]. It is important to note that identifying the entity is not sufficient; the source instrument should be consulted to determine the exact threshold [rbi-kyc-04-beneficial-ownership, page 1, chunk 1].",
+   "score": 0.73,
+   "excerpts": [
+    {
+     "id": "rbi-kyc-04-beneficial-ownership#2",
+     "similarity": 0.73,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-04-beneficial-ownership#1",
+     "similarity": 0.51,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-04-beneficial-ownership#3",
+     "similarity": 0.42,
+     "cited": false
+    },
+    {
+     "id": "dpdp-15-rights-and-fiduciaries#1",
+     "similarity": 0.16,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q09",
+   "question": "What is the beneficial ownership threshold for a partnership firm?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "The beneficial ownership threshold for a partnership firm is fifteen percent of capital or profits [rbi-kyc-04-beneficial-ownership, page 1, chunk 2]. For a company, the threshold is twenty-five percent of shares, capital or profits [rbi-kyc-04-beneficial-ownership, page 1, chunk 2]. Identifying the beneficial owner requires looking through legal entities to the natural persons who ultimately own or control them [rbi-kyc-04-beneficial-ownership, page 1, chunk 1]. The obligation is continuing and any change in the ownership chain changes the beneficial owner [rbi-kyc-04-beneficial-ownership, page 1, chunk 3].",
+   "score": 0.77,
+   "excerpts": [
+    {
+     "id": "rbi-kyc-04-beneficial-ownership#2",
+     "similarity": 0.77,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-04-beneficial-ownership#1",
+     "similarity": 0.5,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-04-beneficial-ownership#3",
+     "similarity": 0.4,
+     "cited": true
+    },
+    {
+     "id": "rbi-lending-09-digital-lending#2",
+     "similarity": 0.25,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q10",
+   "question": "Who is identified as beneficial owner when no natural person can be found through ownership?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "The beneficial owner should be identified by examining other means [rbi-kyc-04-beneficial-ownership, page 1, chunk 3]. Specifically, this includes the right to appoint directors, agreements conferring decisive influence, or informal arrangements that achieve the same result [rbi-kyc-04-beneficial-ownership, page 1, chunk 3]. Only if these methods fail should the senior managing official be identified [rbi-kyc-04-beneficial-ownership, page 1, chunk 3]. It is important to note that this obligation is ongoing, and any change in the ownership chain constitutes a change in the beneficial owner [rbi-kyc-04-beneficial-ownership, page 1, chunk 3].",
+   "score": 0.61,
+   "excerpts": [
+    {
+     "id": "rbi-kyc-04-beneficial-ownership#3",
+     "similarity": 0.6,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-04-beneficial-ownership#1",
+     "similarity": 0.61,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-04-beneficial-ownership#2",
+     "similarity": 0.53,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-03-vcip#2",
+     "similarity": 0.24,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q11",
+   "question": "How long must customer identification records be retained after an account is closed?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "Customer identification records must be retained for a period measured from the date the business relationship ends or the account is closed [rbi-kyc-05-records-retention, page 1, chunk 1]. A period of five years is commonly applied to both [rbi-kyc-05-records-retention, page 1, chunk 1]. Records must be retrievable in a form that can be produced to the regulator [rbi-kyc-05-records-retention, page 1, chunk 2].",
+   "score": 0.75,
+   "excerpts": [
+    {
+     "id": "rbi-kyc-05-records-retention#1",
+     "similarity": 0.75,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-05-records-retention#2",
+     "similarity": 0.63,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-01-customer-identification#1",
+     "similarity": 0.5,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-02-risk-categorisation#1",
+     "similarity": 0.31,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q12",
+   "question": "Does closing an account allow us to delete the identification file immediately?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "No, closing an account does not permit immediate deletion of the identification file [rbi-kyc-05-records-retention, page 1, chunk 1]. Customer identification records are retained for a period measured from the date the business relationship ends or the account is closed [rbi-kyc-05-records-retention, page 1, chunk 1].",
+   "score": 0.55,
+   "excerpts": [
+    {
+     "id": "rbi-kyc-05-records-retention#1",
+     "similarity": 0.55,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-01-customer-identification#1",
+     "similarity": 0.47,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-01-customer-identification#4",
+     "similarity": 0.51,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-05-records-retention#2",
+     "similarity": 0.51,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q13",
+   "question": "What cash transaction value triggers a mandatory report?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "Aggregated cash transactions above a specified value trigger a mandatory report [rbi-aml-06-monitoring-str, page 1, chunk 1]. Specifically, a threshold of ten lakh rupees is commonly applied to the cash aggregation report [rbi-aml-06-monitoring-str, page 1, chunk 1]. However, any transaction that gives rise to a reasonable ground of suspicion, regardless of value, must also be reported [rbi-aml-06-monitoring-str, page 1, chunk 2].",
+   "score": 0.65,
+   "excerpts": [
+    {
+     "id": "rbi-aml-06-monitoring-str#1",
+     "similarity": 0.65,
+     "cited": true
+    },
+    {
+     "id": "rbi-aml-06-monitoring-str#2",
+     "similarity": 0.59,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-05-records-retention#3",
+     "similarity": 0.4,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-01-customer-identification#4",
+     "similarity": 0.38,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q14",
+   "question": "Is there a minimum value threshold for filing a suspicious transaction report?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "Yes, there is a threshold for certain reports. [rbi-aml-06-monitoring-str, page 1, chunk 1] states that aggregated cash transactions above a specified value in a month, and transactions involving forged or counterfeit currency, are reported because they meet an objective test. Furthermore, [rbi-aml-06-monitoring-str, page 1, chunk 2] clarifies that a transaction of any value becomes reportable when it gives rise to a reasonable ground of suspicion.",
+   "score": 0.8,
+   "excerpts": [
+    {
+     "id": "rbi-aml-06-monitoring-str#2",
+     "similarity": 0.8,
+     "cited": true
+    },
+    {
+     "id": "rbi-aml-06-monitoring-str#1",
+     "similarity": 0.61,
+     "cited": true
+    },
+    {
+     "id": "dpdp-14-minimisation-and-retention#1",
+     "similarity": 0.34,
+     "cited": false
+    },
+    {
+     "id": "dpdp-14-minimisation-and-retention#2",
+     "similarity": 0.29,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q15",
+   "question": "Must an attempted transaction that was never completed be reported?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "Yes, an attempted transaction that was never completed becomes reportable [rbi-aml-06-monitoring-str, page 1, chunk 2]. The excerpt states that “an attempted transaction is reportable even though nothing completed.” Suspicion arises when a transaction “appears to have no bona fide purpose, or appears to be made in circumstances of unusual complexity” [rbi-aml-06-monitoring-str, page 1, chunk 2].",
+   "score": 0.61,
+   "excerpts": [
+    {
+     "id": "rbi-aml-06-monitoring-str#2",
+     "similarity": 0.61,
+     "cited": true
+    },
+    {
+     "id": "rbi-aml-06-monitoring-str#1",
+     "similarity": 0.35,
+     "cited": false
+    },
+    {
+     "id": "dpdp-13-consent-and-notice#2",
+     "similarity": 0.29,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-01-customer-identification#4",
+     "similarity": 0.36,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q16",
+   "question": "How recent must an electricity bill be to serve as proof of address?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "An electricity bill must not be older than two months from its issue [rbi-kyc-07-address-proof, page 1, chunk 2]. The source instrument should be consulted for the precise definition of “recent” [rbi-kyc-07-address-proof, page 1, chunk 2]. Furthermore, the system must check that the document date falls within the recency window relative to the date of assessment, not the upload date [rbi-kyc-07-address-proof, page 1, chunk 2].",
+   "score": 0.48,
+   "excerpts": [
+    {
+     "id": "rbi-kyc-07-address-proof#1",
+     "similarity": 0.48,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-07-address-proof#2",
+     "similarity": 0.47,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-01-customer-identification#3",
+     "similarity": 0.36,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-01-customer-identification#2",
+     "similarity": 0.37,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q17",
+   "question": "Is a six month old utility bill acceptable as address proof?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "A six-month-old utility bill is not acceptable as address proof [rbi-kyc-07-address-proof, page 1, chunk 2]. The recency constraint on utility bills dictates that a bill must not be older than two months from issue [rbi-kyc-07-address-proof, page 1, chunk 2]. Therefore, any bill outside this window becomes stale and deficient [rbi-kyc-07-address-proof, page 1, chunk 2].",
+   "score": 0.49,
+   "excerpts": [
+    {
+     "id": "rbi-kyc-07-address-proof#2",
+     "similarity": 0.49,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-07-address-proof#1",
+     "similarity": 0.49,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-01-customer-identification#3",
+     "similarity": 0.31,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-01-customer-identification#2",
+     "similarity": 0.28,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q18",
+   "question": "What must a Key Facts Statement disclose to a borrower?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "A Key Facts Statement must disclose the loan amount, tenure, rate of interest (fixed or floating), instalment amount and schedule, and an all-inclusive annualised cost [rbi-lending-08-fair-practices-kfs, page 1, chunk 1]. Critically, this all-inclusive figure must capture all fees and charges the borrower will incur [rbi-lending-08-fair-practices-kfs, page 1, chunk 1]. Furthermore, the statement must be provided in a language the borrower understands and a copy retained as part of the loan file [rbi-lending-08-fair-practices-kfs, page 1, chunk 2]. The lender must also inform the borrower who they are and provide the statement before the agreement is concluded [rbi-lending-09-digital-lending, page 1, chunk 2].",
+   "score": 0.7,
+   "excerpts": [
+    {
+     "id": "rbi-lending-08-fair-practices-kfs#1",
+     "similarity": 0.7,
+     "cited": true
+    },
+    {
+     "id": "rbi-lending-08-fair-practices-kfs#2",
+     "similarity": 0.59,
+     "cited": true
+    },
+    {
+     "id": "rbi-lending-09-digital-lending#2",
+     "similarity": 0.5,
+     "cited": true
+    },
+    {
+     "id": "rbi-lending-09-digital-lending#1",
+     "similarity": 0.35,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q19",
+   "question": "Can a lender levy a charge that was not disclosed in the Key Facts Statement?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "A lender cannot levy a charge that was not disclosed in the Key Facts Statement unless the borrower provides express consent [rbi-lending-08-fair-practices-kfs, page 1, chunk 2]. The Key Facts Statement must include an all-inclusive annualised cost, capturing fees and charges [rbi-lending-08-fair-practices-kfs, page 1, chunk 1]. Furthermore, the lender must disclose the cost of a loan in a form the borrower can compare, and the borrower must receive the Key Facts Statement before the agreement is concluded [rbi-lending-09-digital-lending, page 1, chunk 2].",
+   "score": 0.63,
+   "excerpts": [
+    {
+     "id": "rbi-lending-08-fair-practices-kfs#2",
+     "similarity": 0.63,
+     "cited": true
+    },
+    {
+     "id": "rbi-lending-08-fair-practices-kfs#1",
+     "similarity": 0.62,
+     "cited": true
+    },
+    {
+     "id": "rbi-lending-09-digital-lending#2",
+     "similarity": 0.38,
+     "cited": true
+    },
+    {
+     "id": "rbi-lending-09-digital-lending#1",
+     "similarity": 0.35,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q20",
+   "question": "May loan disbursement pass through an account controlled by a lending service provider?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "No, loan disbursement must move directly between the borrower’s bank account and the regulated lender’s bank account [rbi-lending-09-digital-lending, page 1, chunk 1]. A service provider operating the digital interface must not sit in the payment path, and pass-through or pool accounts controlled by such a provider are not permitted [rbi-lending-09-digital-lending, page 1, chunk 1].",
+   "score": 0.71,
+   "excerpts": [
+    {
+     "id": "rbi-lending-09-digital-lending#1",
+     "similarity": 0.71,
+     "cited": true
+    },
+    {
+     "id": "rbi-lending-08-fair-practices-kfs#2",
+     "similarity": 0.55,
+     "cited": false
+    },
+    {
+     "id": "rbi-lending-09-digital-lending#2",
+     "similarity": 0.49,
+     "cited": false
+    },
+    {
+     "id": "rbi-lending-08-fair-practices-kfs#1",
+     "similarity": 0.37,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q21",
+   "question": "Who pays the fees owed to a digital lending service provider?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "The lender must pay fees due to the service provider [rbi-lending-09-digital-lending, page 1, chunk 1]. These fees cannot be deducted from the borrower’s disbursement [rbi-lending-09-digital-lending, page 1, chunk 1].",
+   "score": 0.71,
+   "excerpts": [
+    {
+     "id": "rbi-lending-09-digital-lending#1",
+     "similarity": 0.71,
+     "cited": true
+    },
+    {
+     "id": "rbi-lending-09-digital-lending#2",
+     "similarity": 0.42,
+     "cited": false
+    },
+    {
+     "id": "rbi-lending-08-fair-practices-kfs#1",
+     "similarity": 0.35,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-04-beneficial-ownership#1",
+     "similarity": 0.34,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q22",
+   "question": "Within what period must an insurer settle a claim after receiving the last document?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "Generally, an insurer must settle or repudiate a claim within fifteen days after receiving the last necessary document [irdai-10-claim-timelines, page 1, chunk 2]. However, where a claim requires investigation, a longer period applies, but it must be completed promptly [irdai-10-claim-timelines, page 1, chunk 2]. The date of the last document received is key to determining the settlement timeline [irdai-10-claim-timelines, page 1, chunk 2].",
+   "score": 0.79,
+   "excerpts": [
+    {
+     "id": "irdai-10-claim-timelines#2",
+     "similarity": 0.79,
+     "cited": true
+    },
+    {
+     "id": "irdai-11-policyholder-protection#2",
+     "similarity": 0.57,
+     "cited": false
+    },
+    {
+     "id": "irdai-10-claim-timelines#1",
+     "similarity": 0.57,
+     "cited": false
+    },
+    {
+     "id": "irdai-11-policyholder-protection#1",
+     "similarity": 0.43,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q23",
+   "question": "Can an insurer extend its settlement deadline by requesting more documents one at a time?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "No, an insurer cannot extend its deadline by requesting further documents sequentially [irdai-10-claim-timelines, page 1, chunk 2]. The excerpts state that an insurer cannot extend its deadline indefinitely by requesting further documents in sequence [irdai-10-claim-timelines, page 1, chunk 2]. Furthermore, a deficiency should be raised once, completely rather than in sequence [irdai-12-health-claim-documents, page 2, chunk 3].",
+   "score": 0.72,
+   "excerpts": [
+    {
+     "id": "irdai-10-claim-timelines#2",
+     "similarity": 0.72,
+     "cited": true
+    },
+    {
+     "id": "irdai-10-claim-timelines#1",
+     "similarity": 0.54,
+     "cited": false
+    },
+    {
+     "id": "irdai-12-health-claim-documents#3",
+     "similarity": 0.43,
+     "cited": true
+    },
+    {
+     "id": "irdai-11-policyholder-protection#2",
+     "similarity": 0.47,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q24",
+   "question": "What must a claim repudiation letter contain?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "A claim repudiation must state the grounds, with reference to the policy terms relied on [irdai-10-claim-timelines, page 1, chunk 3]. A rejection that does not identify its basis is not a reasoned decision and cannot be meaningfully appealed [irdai-10-claim-timelines, page 1, chunk 3].",
+   "score": 0.52,
+   "excerpts": [
+    {
+     "id": "irdai-10-claim-timelines#3",
+     "similarity": 0.52,
+     "cited": true
+    },
+    {
+     "id": "irdai-11-policyholder-protection#1",
+     "similarity": 0.47,
+     "cited": false
+    },
+    {
+     "id": "irdai-12-health-claim-documents#1",
+     "similarity": 0.47,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-01-customer-identification#2",
+     "similarity": 0.42,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q25",
+   "question": "How long is the free look period for an insurance policy?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "The free look period is typically thirty days from receipt of the policy document [irdai-11-policyholder-protection, page 1, chunk 1]. During this time, the policyholder can return the policy and receive a refund of the premium, after deducting proportionate risk cover and any medical examination expenses [irdai-11-policyholder-protection, page 1, chunk 1].",
+   "score": 0.7,
+   "excerpts": [
+    {
+     "id": "irdai-11-policyholder-protection#1",
+     "similarity": 0.7,
+     "cited": true
+    },
+    {
+     "id": "irdai-10-claim-timelines#1",
+     "similarity": 0.51,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-02-risk-categorisation#1",
+     "similarity": 0.34,
+     "cited": false
+    },
+    {
+     "id": "irdai-11-policyholder-protection#2",
+     "similarity": 0.41,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q26",
+   "question": "What are the most common deficiencies in a health insurance claim file?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "The most common deficiencies in a health insurance claim file are mechanical errors [irdai-12-health-claim-documents, page 1, chunk 2]. These include discrepancies between the claimant’s name and the policy name, inconsistent dates of the incident, claims exceeding the sum insured, and incorrect bank account details. The system can detect these without clinical judgement [irdai-12-health-claim-documents, page 1, chunk 2]. Furthermore, a missing required field can also be a deficiency [irdai-12-health-claim-documents, page 1, chunk 2].",
+   "score": 0.66,
+   "excerpts": [
+    {
+     "id": "irdai-12-health-claim-documents#1",
+     "similarity": 0.66,
+     "cited": false
+    },
+    {
+     "id": "irdai-12-health-claim-documents#2",
+     "similarity": 0.54,
+     "cited": true
+    },
+    {
+     "id": "irdai-10-claim-timelines#1",
+     "similarity": 0.34,
+     "cited": false
+    },
+    {
+     "id": "irdai-11-policyholder-protection#2",
+     "similarity": 0.46,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q27",
+   "question": "Must consent under the DPDP Act be as easy to withdraw as it was to give?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "Yes, consent under the DPDP Act must be as easy to withdraw as it was to give [dpdp-13-consent-and-notice, page 1, chunk 2]. The excerpt states that “Consent is withdrawable, and withdrawal must be as easy as giving it was.” Furthermore, the notice accompanying consent must explain how to withdraw it [dpdp-13-consent-and-notice, page 1, chunk 2].",
+   "score": 0.52,
+   "excerpts": [
+    {
+     "id": "dpdp-13-consent-and-notice#1",
+     "similarity": 0.52,
+     "cited": false
+    },
+    {
+     "id": "dpdp-13-consent-and-notice#2",
+     "similarity": 0.49,
+     "cited": true
+    },
+    {
+     "id": "rbi-lending-08-fair-practices-kfs#2",
+     "similarity": 0.32,
+     "cited": false
+    },
+    {
+     "id": "rbi-lending-09-digital-lending#2",
+     "similarity": 0.31,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q28",
+   "question": "Why is redacting an identifier at ingestion stronger than redacting it at display?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "Redaction performed at the point of ingestion is stronger than redaction performed at the point of display [dpdp-14-minimisation-and-retention, page 1, chunk 2] because it prevents the full value from being stored in places like logs, backups, and derived data. This contrasts with redaction at display, which leaves the full value in storage [dpdp-14-minimisation-and-retention, page 1, chunk 2].",
+   "score": 0.52,
+   "excerpts": [
+    {
+     "id": "dpdp-14-minimisation-and-retention#2",
+     "similarity": 0.52,
+     "cited": true
+    },
+    {
+     "id": "rbi-kyc-03-vcip#3",
+     "similarity": 0.33,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-01-customer-identification#3",
+     "similarity": 0.27,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-02-risk-categorisation#2",
+     "similarity": 0.33,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "q29",
+   "question": "What rights does a data principal have under the DPDP Act?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "A data principal has several rights under the DPDP Act [dpdp-15-rights-and-fiduciaries, page 1, chunk 1]. They can obtain a summary of the data being processed and the processing activities [dpdp-15-rights-and-fiduciaries, page 1, chunk 1]. Furthermore, they may require correction, completion, or updating of inaccurate data [dpdp-15-rights-and-fiduciaries, page 1, chunk 1], erasure of their data [dpdp-15-rights-and-fiduciaries, page 1, chunk 1], and grievance redressal against the fiduciary [dpdp-15-rights-and-fiduciaries, page 1, chunk 2]. The fiduciary must provide a readily available means of making a grievance [dpdp-15-rights-and-fiduciaries, page 1, chunk 2]. Finally, consent must be specific and revocable, and the borrower must be able to require deletion [rbi-lending-09-digital-lending, page 1, chunk 2].",
+   "score": 0.54,
+   "excerpts": [
+    {
+     "id": "dpdp-13-consent-and-notice#1",
+     "similarity": 0.54,
+     "cited": false
+    },
+    {
+     "id": "dpdp-15-rights-and-fiduciaries#1",
+     "similarity": 0.53,
+     "cited": true
+    },
+    {
+     "id": "rbi-lending-09-digital-lending#2",
+     "similarity": 0.36,
+     "cited": true
+    },
+    {
+     "id": "dpdp-15-rights-and-fiduciaries#2",
+     "similarity": 0.49,
+     "cited": true
+    }
+   ]
+  },
+  {
+   "id": "q30",
+   "question": "What additional obligations apply to a significant data fiduciary?",
+   "has_answer": true,
+   "refused": false,
+   "refused_by": null,
+   "answer": "A significant data fiduciary must appoint a data protection officer based in India answerable to the board [dpdp-15-rights-and-fiduciaries, page 1, chunk 2]. They must also appoint an independent data auditor and conduct periodic data protection impact assessments and audits [dpdp-15-rights-and-fiduciaries, page 1, chunk 2]. Furthermore, processing of children’s data requires verifiable consent from a parent or lawful guardian, and targeted advertising is prohibited [dpdp-15-rights-and-fiduciaries, page 1, chunk 2].",
+   "score": 0.64,
+   "excerpts": [
+    {
+     "id": "dpdp-15-rights-and-fiduciaries#2",
+     "similarity": 0.64,
+     "cited": true
+    },
+    {
+     "id": "dpdp-15-rights-and-fiduciaries#1",
+     "similarity": 0.61,
+     "cited": false
+    },
+    {
+     "id": "dpdp-14-minimisation-and-retention#1",
+     "similarity": 0.62,
+     "cited": false
+    },
+    {
+     "id": "dpdp-14-minimisation-and-retention#3",
+     "similarity": 0.54,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "u01",
+   "question": "What is the capital of France?",
+   "has_answer": false,
+   "refused": true,
+   "refused_by": "threshold",
+   "answer": "The reference corpus does not contain material close enough to this question to answer it (best evidence score 0.03, threshold 0.32). Consult the source instrument rather than treating this as a negative finding.",
+   "score": 0.03,
+   "excerpts": [
+    {
+     "id": "rbi-kyc-04-beneficial-ownership#2",
+     "similarity": 0.03,
+     "cited": false
+    },
+    {
+     "id": "rbi-lending-09-digital-lending#2",
+     "similarity": 0.01,
+     "cited": false
+    },
+    {
+     "id": "dpdp-15-rights-and-fiduciaries#2",
+     "similarity": 0.03,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-05-records-retention#3",
+     "similarity": 0.0,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "u02",
+   "question": "How do I bake sourdough bread at home?",
+   "has_answer": false,
+   "refused": true,
+   "refused_by": "threshold",
+   "answer": "The reference corpus does not contain material close enough to this question to answer it (best evidence score 0.07, threshold 0.32). Consult the source instrument rather than treating this as a negative finding.",
+   "score": 0.07,
+   "excerpts": [
+    {
+     "id": "rbi-kyc-02-risk-categorisation#1",
+     "similarity": 0.04,
+     "cited": false
+    },
+    {
+     "id": "rbi-aml-06-monitoring-str#1",
+     "similarity": 0.0,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-04-beneficial-ownership#2",
+     "similarity": 0.07,
+     "cited": false
+    },
+    {
+     "id": "dpdp-13-consent-and-notice#2",
+     "similarity": 0.0,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "u03",
+   "question": "What is the current price of gold per gram?",
+   "has_answer": false,
+   "refused": true,
+   "refused_by": "threshold",
+   "answer": "The reference corpus does not contain material close enough to this question to answer it (best evidence score 0.19, threshold 0.32). Consult the source instrument rather than treating this as a negative finding.",
+   "score": 0.19,
+   "excerpts": [
+    {
+     "id": "rbi-lending-08-fair-practices-kfs#1",
+     "similarity": 0.19,
+     "cited": false
+    },
+    {
+     "id": "rbi-kyc-05-records-retention#3",
+     "similarity": 0.0,
+     "cited": false
+    },
+    {
+     "id": "rbi-aml-06-monitoring-str#1",
+     "similarity": 0.19,
+     "cited": false
+    },
+    {
+     "id": "irdai-11-policyholder-protection#1",
+     "similarity": 0.0,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "u04",
+   "question": "What is the maximum permissible interest rate a microfinance lender may charge in Bihar?",
+   "has_answer": false,
+   "refused": true,
+   "refused_by": "model",
+   "answer": "The excerpts do not contain information about the maximum permissible interest rate for microfinance lenders, specifically in Bihar.",
+   "score": 0.43,
+   "excerpts": [
+    {
+     "id": "rbi-lending-09-digital-lending#1",
+     "similarity": 0.43,
+     "cited": false
+    },
+    {
+     "id": "rbi-lending-08-fair-practices-kfs#1",
+     "similarity": 0.4,
+     "cited": false
+    },
+    {
+     "id": "rbi-lending-09-digital-lending#2",
+     "similarity": 0.41,
+     "cited": false
+    },
+    {
+     "id": "dpdp-13-consent-and-notice#2",
+     "similarity": 0.21,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "u05",
+   "question": "What is the stamp duty payable on a loan agreement in Maharashtra?",
+   "has_answer": false,
+   "refused": true,
+   "refused_by": "model",
+   "answer": "The excerpts do not contain information about stamp duty payable on loan agreements in Maharashtra.",
+   "score": 0.42,
+   "excerpts": [
+    {
+     "id": "rbi-lending-08-fair-practices-kfs#2",
+     "similarity": 0.42,
+     "cited": false
+    },
+    {
+     "id": "rbi-lending-08-fair-practices-kfs#1",
+     "similarity": 0.28,
+     "cited": false
+    },
+    {
+     "id": "rbi-lending-09-digital-lending#2",
+     "similarity": 0.33,
+     "cited": false
+    },
+    {
+     "id": "irdai-11-policyholder-protection#1",
+     "similarity": 0.14,
+     "cited": false
+    }
+   ]
+  },
+  {
+   "id": "u06",
+   "question": "What capital adequacy ratio must a small finance bank maintain?",
+   "has_answer": false,
+   "refused": true,
+   "refused_by": "model",
+   "answer": "The excerpts do not contain information about capital adequacy ratios for small finance banks.",
+   "score": 0.32,
+   "excerpts": [
+    {
+     "id": "rbi-kyc-04-beneficial-ownership#2",
+     "similarity": 0.32,
+     "cited": false
+    },
+    {
+     "id": "rbi-lending-09-digital-lending#1",
+     "similarity": 0.24,
+     "cited": false
+    },
+    {
+     "id": "rbi-lending-09-digital-lending#2",
+     "similarity": 0.28,
+     "cited": false
+    },
+    {
+     "id": "rbi-lending-08-fair-practices-kfs#1",
+     "similarity": 0.3,
+     "cited": false
+    }
+   ]
+  }
+ ],
+ "excerpts": {
+  "rbi-kyc-05-records-retention#1": {
+   "title": "Record keeping, retention and the central KYC registry",
+   "topic": "RBI",
+   "text": [
+    "A regulated entity must preserve the records that evidence its customer identification and its transaction monitoring. Two retention clocks run in parallel and are frequently conflated.",
+    "Transaction records are retained for a period measured from the date of the transaction. Customer identification records are retained for a period measured from the date the business relationship ends or the account is closed. A period of five years is commonly applied to both. The practical implication is that closing an account does not permit immediate deletion of the identification file."
+   ]
+  },
+  "rbi-kyc-02-risk-categorisation#1": {
+   "title": "Risk categorisation and periodic updation of KYC",
+   "topic": "RBI",
+   "text": [
+    "Every customer must be assigned a risk category, and the category drives how often the relationship is revisited. The categories are conventionally low, medium and high. The assignment is made on the entity's own assessment of the customer's profile, the nature of the business or occupation, the expected pattern of transactions, the geography involved, and the sensitivity of the products used.",
+    "The practical effect of the category is the refresh cycle. Records for a low-risk customer are revisited on a long cycle measured in several years; a medium-risk customer sits on a shorter cycle; a high-risk customer is revisited substantially more often. The commonly applied intervals are ten years for low risk, eight years for medium risk and two years for high risk, measured from the last full verification."
+   ]
+  },
+  "rbi-kyc-02-risk-categorisation#2": {
+   "title": "Risk categorisation and periodic updation of KYC",
+   "topic": "RBI",
+   "text": [
+    "A refresh is not merely a date stamp. Where the customer's identification documents have expired, or where the address on record is no longer current, fresh evidence is required. Where nothing has changed, a self-declaration confirming that fact may suffice, and the entity should not demand fresh documents for their own sake.",
+    "Risk categorisation is itself subject to review. A category assigned at onboarding and never revisited is a weakness: a customer whose transaction behaviour diverges markedly from the profile recorded at onboarding should be re-categorised, and the refresh cycle adjusted accordingly.",
+    "The category assigned to a customer, and the reasoning behind it, are confidential to the entity. They are not disclosed to the customer, because doing so would undermine the monitoring the categorisation exists to support."
+   ]
+  },
+  "rbi-kyc-05-records-retention#2": {
+   "title": "Record keeping, retention and the central KYC registry",
+   "topic": "RBI",
+   "text": [
+    "Records must be retrievable in a form that can be produced to the regulator or to a competent authority on request. Retrievability is a substantive requirement, not an administrative one: an archive that technically contains the record but cannot produce it within a reasonable period does not satisfy the obligation.",
+    "Separately, identification records are uploaded to a central registry so that a customer verified once need not repeat the exercise at every entity. The upload is expected promptly after the relationship is established, within a short window measured in days. Where an entity retrieves an existing record from the registry rather than performing fresh verification, it remains responsible for satisfying itself that the record is current and that it matches the customer in front of it."
+   ]
+  },
+  "irdai-12-health-claim-documents#3": {
+   "title": "Health claim documentation and common deficiencies",
+   "topic": "IRDAI",
+   "text": [
+    "A deficiency should be raised once, completely, rather than in sequence, because serial requisitions extend the settlement clock and are the principal source of policyholder complaint in this area."
+   ]
+  },
+  "rbi-aml-06-monitoring-str#3": {
+   "title": "Transaction monitoring and suspicious transaction reporting",
+   "topic": "RBI",
+   "text": [
+    "Monitoring that relies solely on fixed rules tends to produce high alert volumes and low precision. The structural answer is to combine rules with profile-relative analysis, and to ensure that the reviewer who dispositions an alert records the reasoning, so that the disposition itself becomes evidence rather than merely an outcome."
+   ]
+  },
+  "rbi-kyc-07-address-proof#1": {
+   "title": "Proof of address and deemed documents",
+   "topic": "RBI",
+   "text": [
+    "Where the officially valid document a customer presents does not carry their current address, a limited class of other records is deemed acceptable as proof of address. This is a narrow accommodation for a common practical problem: people move more often than they replace identity documents.",
+    "The deemed class includes recent utility bills for services such as electricity, telephone, piped gas and water, property or municipal tax receipts, pension payment orders for retired employees where they carry the address, and accommodation allotment letters from employers of a specified standing along with leave and licence agreements."
+   ]
+  },
+  "rbi-kyc-01-customer-identification#2": {
+   "title": "Customer identification and officially valid documents",
+   "topic": "RBI",
+   "text": [
+    "The accepted evidence is a short, closed list of documents described as officially valid. In broad terms it comprises a passport, a driving licence, a Voter's Identity Card issued by the Election Commission, a job card issued under the rural employment guarantee scheme, a letter issued under the National Population Register containing name and address details, and proof of possession of an Aadhaar number. The permanent account number issued by the tax authority is used for tax-related identification and is routinely collected, but it is not by itself a proof of address."
+   ]
+  },
+  "rbi-kyc-01-customer-identification#3": {
+   "title": "Customer identification and officially valid documents",
+   "topic": "RBI",
+   "text": [
+    "Two practical consequences follow. First, a document that merely carries a photograph is not sufficient; it must appear on the list. Second, where the document presented does not carry the customer's current address, a separate address proof is required, and certain utility bills and similar records are deemed acceptable for that limited purpose provided they are recent.",
+    "Where a customer submits proof of possession of an Aadhaar number, the entity must handle the identifier with restraint. The expectation is that the full number is not retained where it is not required, and that any copy retained is redacted so that only the last digits remain visible. This expectation sits alongside the general obligation to collect no more personal data than the purpose requires."
+   ]
+  },
+  "dpdp-14-minimisation-and-retention#2": {
+   "title": "Data minimisation, accuracy and erasure",
+   "topic": "MeitY",
+   "text": [
+    "Personal data must be erased once the purpose is no longer served and retention is not required by law. Where the individual withdraws consent, erasure follows unless another lawful basis applies. A fiduciary that engages a processor must ensure the processor erases as well, which requires knowing where copies went.",
+    "Two design patterns follow directly and are worth stating plainly. First, an identifier that is needed for matching but not for display should be stored in a reduced form, such as retaining only the last digits of a long identifier, so that a breach exposes less than a full record. Second, redaction performed at the point of ingestion is materially stronger than redaction performed at the point of display, because the latter leaves the full value in storage, in logs, in backups and in anything derived from them."
+   ]
+  },
+  "rbi-kyc-01-customer-identification#1": {
+   "title": "Customer identification and officially valid documents",
+   "topic": "RBI",
+   "text": [
+    "A regulated entity must satisfy itself about the identity of every customer before opening an account or establishing a banking relationship. Identification rests on two separate questions that are often confused: who the person is, and where the person lives. Both must be evidenced."
+   ]
+  },
+  "rbi-kyc-01-customer-identification#4": {
+   "title": "Customer identification and officially valid documents",
+   "topic": "RBI",
+   "text": [
+    "Identification is not a one-off event. The entity must be able to demonstrate, at any later date, which documents it relied on, when it saw them, and who verified them. An audit trail that cannot answer those three questions does not discharge the obligation, even if the underlying documents were in fact collected."
+   ]
+  },
+  "dpdp-13-consent-and-notice#2": {
+   "title": "Consent and notice under the DPDP Act",
+   "topic": "MeitY",
+   "text": [
+    "Consent must be accompanied by a notice, given at or before the time consent is sought. The notice states what personal data will be processed and for what purpose, how the individual may exercise their rights, and how a complaint may be made to the regulator. The notice must be available in English and in the scheduled Indian languages, which matters for a customer base that does not transact in English.",
+    "Consent is withdrawable, and withdrawal must be as easy as giving it was. On withdrawal, processing must cease within a reasonable time unless another lawful basis applies, and the consequences of withdrawal fall on the individual rather than being used as a deterrent."
+   ]
+  },
+  "rbi-kyc-03-vcip#1": {
+   "title": "Video-based customer identification",
+   "topic": "RBI",
+   "text": [
+    "A regulated entity may complete customer identification over a live video interaction instead of a face-to-face meeting. The concession is narrow and conditional, because the video process is substituting for physical presence rather than relaxing the underlying obligation.",
+    "The interaction must be live and genuinely interactive. A recorded video submitted by the customer does not qualify. The official conducting it must ask unscripted questions sufficient to establish that the person is present in real time and is not a replay or a synthetic rendering. The entire session is recorded and retained."
+   ]
+  },
+  "rbi-kyc-03-vcip#2": {
+   "title": "Video-based customer identification",
+   "topic": "RBI",
+   "text": [
+    "Several technical conditions attach. The customer's live photograph is captured and matched against the photograph on the identification document. The location of the customer is captured and must be within national territory. The connection quality must be sufficient for the official to be satisfied about what they are seeing. The sequence of events is time-stamped so that the session can later be reconstructed.",
+    "The officials who conduct these sessions are specifically trained, and the entity maintains a record of who is authorised. The process is subject to concurrent audit, on the reasoning that a remote process with no independent observer needs a compensating control."
+   ]
+  },
+  "rbi-aml-06-monitoring-str#1": {
+   "title": "Transaction monitoring and suspicious transaction reporting",
+   "topic": "RBI",
+   "text": [
+    "Customer identification is the entry control; ongoing monitoring is the continuing one. An entity must monitor transactions against the profile it recorded at onboarding and investigate activity that does not fit.",
+    "Certain reports are threshold-driven and mechanical: aggregated cash transactions above a specified value in a month, and transactions involving forged or counterfeit currency, are reported because they meet an objective test. A threshold of ten lakh rupees is commonly applied to the cash aggregation report."
+   ]
+  },
+  "rbi-kyc-04-beneficial-ownership#2": {
+   "title": "Beneficial ownership of legal entities",
+   "topic": "RBI",
+   "text": [
+    "For a company, the beneficial owner is the natural person who ultimately holds a controlling ownership interest or who exercises control through other means. A commonly applied threshold treats ownership of more than twenty-five percent of shares, capital or profits as controlling for this purpose. For a partnership the corresponding threshold is conventionally set lower, around fifteen percent of capital or profits, and the same applies to unincorporated associations. For a trust, the parties to be identified include the author, the trustees, the beneficiaries with an interest of fifteen percent or more, and any other natural person exercising ultimate effective control."
+   ]
+  },
+  "rbi-kyc-04-beneficial-ownership#1": {
+   "title": "Beneficial ownership of legal entities",
+   "topic": "RBI",
+   "text": [
+    "Where the customer is a company, partnership, trust or similar body, identifying the entity is not sufficient. The entity must be looked through to the natural persons who ultimately own or control it, because an entity cannot itself hold an intention and a chain of entities can be used to obscure who does."
+   ]
+  },
+  "rbi-kyc-04-beneficial-ownership#3": {
+   "title": "Beneficial ownership of legal entities",
+   "topic": "RBI",
+   "text": [
+    "Where no natural person can be identified through ownership, control through other means must be examined: the right to appoint a majority of directors, agreements conferring decisive influence, or informal arrangements that achieve the same result. Only where this also fails does the senior managing official become the person to be identified, and that outcome should be the exception rather than the routine answer.",
+    "The obligation is continuing. A change in the ownership chain changes the beneficial owner, and an entity relationship reviewed only at onboarding will drift out of compliance without any single act of non-compliance occurring."
+   ]
+  },
+  "dpdp-15-rights-and-fiduciaries#1": {
+   "title": "Data principal rights and significant data fiduciaries",
+   "topic": "MeitY",
+   "text": [
+    "The Act confers a set of rights on the individual whose data is processed. The individual may obtain a summary of the data being processed and the processing activities, may require correction, completion or updating of inaccurate or incomplete data, may require erasure, may have a grievance addressed by the fiduciary, and may nominate another person to exercise these rights in the event of death or incapacity.",
+    "The right to grievance redressal is exercisable against the fiduciary first. The individual must exhaust that route before approaching the regulator, which makes the fiduciary's internal process a substantive part of the statutory scheme rather than a customer service nicety. A readily available means of making a grievance must be published."
+   ]
+  },
+  "rbi-lending-09-digital-lending#2": {
+   "title": "Digital lending: flow of funds and cooling-off",
+   "topic": "RBI",
+   "text": [
+    "The borrower must be told who the lender is, up front, and must receive the Key Facts Statement before the agreement is concluded. A cooling-off period follows execution, during which the borrower may exit by repaying the principal and the proportionate cost, without a prepayment penalty.",
+    "Data collection through the digital interface is constrained to what the lending purpose requires. Access to a borrower's contacts, media files and location for unrelated purposes is not permitted, and biometric data is not to be stored except where expressly allowed. Consent must be specific and revocable, and the borrower must be able to require deletion.",
+    "Automated credit limit increases without the borrower's explicit consent are not permitted, which closes a route by which exposure could grow without a decision being taken by the person who bears it."
+   ]
+  },
+  "rbi-aml-06-monitoring-str#2": {
+   "title": "Transaction monitoring and suspicious transaction reporting",
+   "topic": "RBI",
+   "text": [
+    "Suspicious transaction reporting is different in kind, and the difference matters. There is no threshold. A transaction of any value becomes reportable when, having regard to the circumstances, it gives rise to a reasonable ground of suspicion that it may involve proceeds of crime, or appears to have no bona fide purpose, or appears to be made in circumstances of unusual complexity. An attempted transaction is reportable even though nothing completed.",
+    "Two features are commonly misunderstood. First, suspicion does not require proof, and an entity that waits for certainty reports too late. Second, the customer must not be tipped off that a report has been made or is contemplated."
+   ]
+  },
+  "rbi-kyc-05-records-retention#3": {
+   "title": "Record keeping, retention and the central KYC registry",
+   "topic": "RBI",
+   "text": [
+    "For an automated extraction system, the operative consequence is that the audit trail is part of the regulated record, not metadata about it. Who verified a field, what the value was before and after any correction, when the change was made and why, are all part of what must be retained and producible."
+   ]
+  },
+  "dpdp-14-minimisation-and-retention#1": {
+   "title": "Data minimisation, accuracy and erasure",
+   "topic": "MeitY",
+   "text": [
+    "A data fiduciary must process only the personal data necessary for the specified purpose. Minimisation is a design constraint rather than a reporting obligation: the question is not whether excess data was misused but whether it was collected at all.",
+    "The fiduciary is responsible for the completeness, accuracy and consistency of the data it processes, particularly where the data is used to make a decision affecting the individual or is disclosed onward. In an extraction pipeline this responsibility attaches to the extracted values, not merely to the source document: a value read incorrectly from a correct document is inaccurate data."
+   ]
+  },
+  "rbi-kyc-07-address-proof#2": {
+   "title": "Proof of address and deemed documents",
+   "topic": "RBI",
+   "text": [
+    "Recency is the operative constraint on utility bills. A bill is acceptable only if it is not older than a short window, conventionally two months from issue. A bill that was valid evidence when collected becomes stale, and a file relying on a bill now outside the window is deficient even though nothing about it changed.",
+    "The accommodation is time-limited in a second sense. Where address proof is supplied through a deemed document, the customer is expected to supply an officially valid document carrying the current address within a defined period, commonly three months.",
+    "For an automated pipeline, two checks follow directly. The document type must be inside the deemed class, and the document date must be inside the recency window relative to the date of assessment rather than the date of upload. A system that validates the first and not the second will accept stale evidence indefinitely."
+   ]
+  },
+  "rbi-lending-08-fair-practices-kfs#1": {
+   "title": "Fair practices and the Key Facts Statement",
+   "topic": "RBI",
+   "text": [
+    "A lender must disclose the cost of a loan in a form the borrower can actually compare. The instrument for this is a Key Facts Statement: a short, standard-format summary given to the borrower before the agreement is executed.",
+    "The statement sets out the loan amount, the tenure, the rate of interest and whether it is fixed or floating, the instalment amount and schedule, and critically an all-inclusive annualised cost. The all-inclusive figure must capture fees and charges that the borrower will actually bear, not merely the headline interest rate, because the headline rate is the number most easily made to look attractive while cost is relocated into fees."
+   ]
+  },
+  "rbi-lending-08-fair-practices-kfs#2": {
+   "title": "Fair practices and the Key Facts Statement",
+   "topic": "RBI",
+   "text": [
+    "Charges not disclosed in the statement cannot subsequently be levied without the borrower's express consent. This converts the disclosure from an informational courtesy into a binding constraint on the lender.",
+    "The statement is to be provided in a language the borrower understands, and a copy retained as part of the loan file. Where the loan is extended digitally, the same obligation applies, and the borrower must receive the statement on a durable record rather than merely being shown it during an application flow.",
+    "Related expectations attach to conduct after disbursement: a borrower must receive notice of changes in rates or charges, must be given a reason when an application is declined, and must be able to escalate a grievance through a defined route and ultimately to the ombudsman scheme if it is not resolved within the prescribed period."
+   ]
+  },
+  "rbi-lending-09-digital-lending#1": {
+   "title": "Digital lending: flow of funds and cooling-off",
+   "topic": "RBI",
+   "text": [
+    "Digital lending guidelines address a structural problem: when a lender's customer-facing surface is operated by a third party, the borrower may not know who is actually lending, and money may pass through hands that are not regulated.",
+    "The core rule concerns the flow of funds. Disbursement and repayment must move directly between the borrower's bank account and the regulated lender's bank account. A service provider operating the digital interface must not sit in the payment path, and pass-through or pool accounts controlled by such a provider are not permitted. Fees due to the service provider are paid by the lender, not deducted from the borrower's disbursement."
+   ]
+  },
+  "irdai-10-claim-timelines#2": {
+   "title": "Claim settlement timelines and cashless authorisation",
+   "topic": "IRDAI",
+   "text": [
+    "For settlement generally, the insurer is expected to settle or repudiate a claim within a defined period after receiving the last necessary document. A window of fifteen days is commonly applied. The clock is tied to the last document, which makes the insurer's document requisitions consequential: an insurer cannot extend its own deadline indefinitely by requesting further documents in sequence, and requisitions are expected to be raised together rather than serially.",
+    "Where a claim requires investigation, a longer but still bounded period applies, and the investigation is expected to be completed promptly rather than left open."
+   ]
+  },
+  "irdai-11-policyholder-protection#2": {
+   "title": "Free look, grievance redressal and policyholder protection",
+   "topic": "IRDAI",
+   "text": [
+    "Grievance redressal operates as a defined escalation. The insurer must acknowledge a complaint promptly, resolve it within a prescribed period, and inform the complainant of the outcome with reasons. If the complainant is dissatisfied or the period expires without resolution, the matter may be taken to the insurance ombudsman, whose decision binds the insurer.",
+    "Nomination and assignment arrangements must be recorded, and the insurer must act on a valid nomination without requiring the nominee to establish entitlement afresh.",
+    "The structural point for a claims pipeline is that the policyholder's protections depend on dates being recorded accurately: the date the policy was received, the date a claim was intimated, the date the last document was supplied, and the date a decision was communicated. A system that captures amounts precisely and dates loosely is measuring the wrong thing."
+   ]
+  },
+  "irdai-10-claim-timelines#1": {
+   "title": "Claim settlement timelines and cashless authorisation",
+   "topic": "IRDAI",
+   "text": [
+    "Insurance claim regulation is built around defined time limits, on the reasoning that an insurer's main lever against a policyholder is delay.",
+    "For health insurance operated on a cashless basis, authorisation of a request is expected within a short period measured in hours rather than days from receipt of the request, and final authorisation at the point of discharge within a similarly short window. The intent is that a patient is not held at a hospital while an insurer deliberates."
+   ]
+  },
+  "irdai-11-policyholder-protection#1": {
+   "title": "Free look, grievance redressal and policyholder protection",
+   "topic": "IRDAI",
+   "text": [
+    "A policyholder is entitled to reconsider a policy shortly after receiving it. During this free look period the policy may be returned and the premium refunded, subject to deduction of proportionate risk cover for the elapsed days and any medical examination expenses incurred. The period is measured from receipt of the policy document, and a window of thirty days is commonly applied.",
+    "The insurer must give the policyholder the policy document and a clear statement of what is covered, what is excluded, and the waiting periods that apply. Exclusions that are not disclosed cannot fairly be relied on at claim stage, which is why the disclosure obligation and the claims obligation are two views of the same duty."
+   ]
+  },
+  "irdai-10-claim-timelines#3": {
+   "title": "Claim settlement timelines and cashless authorisation",
+   "topic": "IRDAI",
+   "text": [
+    "A repudiation must state the grounds, with reference to the policy terms relied on. A rejection that does not identify its basis is not a reasoned decision and cannot be meaningfully appealed, which is why the reasoning requirement rather than the outcome is the operative protection.",
+    "Delay beyond the prescribed period attracts interest in favour of the policyholder, which converts the timeline from an exhortation into a priced obligation."
+   ]
+  },
+  "irdai-12-health-claim-documents#1": {
+   "title": "Health claim documentation and common deficiencies",
+   "topic": "IRDAI",
+   "text": [
+    "A health insurance claim is assessed on a documentary record, and most disputes are traceable to that record rather than to the medical facts.",
+    "The core set comprises the completed claim form signed by the claimant, the policy reference, the treating hospital's discharge summary, the itemised bill with payment receipts, investigation reports supporting the diagnosis, and the identification of the insured person. Where the claim is for an accident, additional contemporaneous evidence of the incident is expected. Where the payout is to be made by transfer, bank account details including the branch identifier are required."
+   ]
+  },
+  "irdai-12-health-claim-documents#2": {
+   "title": "Health claim documentation and common deficiencies",
+   "topic": "IRDAI",
+   "text": [
+    "The recurring deficiencies are mundane and mostly mechanical. The name on the claim form differs from the name on the policy, usually because of an expansion or omission of a middle name rather than fraud. The date of the incident is inconsistent with the date of admission or with the date the claim was intimated. The amount claimed exceeds the sum insured or the applicable sub-limit. The branch identifier for the payout account is malformed. A required field is simply blank.",
+    "Each of these is detectable without clinical judgement, which is what makes the claims intake process a good candidate for automation with a human in the loop. The system can determine that a name does not match or that a date sequence is impossible; it should not determine whether a treatment was medically necessary."
+   ]
+  },
+  "dpdp-13-consent-and-notice#1": {
+   "title": "Consent and notice under the DPDP Act",
+   "topic": "MeitY",
+   "text": [
+    "The Act regulates the processing of digital personal data and is built on consent as the ordinary lawful basis, with a narrow set of legitimate uses as the alternative.",
+    "Consent must be free, specific, informed, unconditional and unambiguous, signified by a clear affirmative action. It is tied to a stated purpose, and it extends only so far as is necessary for that purpose. Bundling unrelated processing into a single acceptance does not produce valid consent for the unrelated parts."
+   ]
+  },
+  "rbi-kyc-03-vcip#3": {
+   "title": "Video-based customer identification",
+   "topic": "RBI",
+   "text": [
+    "The significance of the mechanism is that it makes onboarding possible at a distance without abandoning the evidentiary standard. The failure mode it guards against is a convincing impersonation, which is why liveness and real-time interaction carry more weight in the conditions than image quality does."
+   ]
+  },
+  "dpdp-15-rights-and-fiduciaries#2": {
+   "title": "Data principal rights and significant data fiduciaries",
+   "topic": "MeitY",
+   "text": [
+    "Certain fiduciaries may be designated as significant, based on the volume and sensitivity of data processed, risk to the rights of individuals, and effects on sovereignty, public order and electoral democracy. Additional obligations attach to designation: appointing a data protection officer based in India and answerable to the board, appointing an independent data auditor, and conducting periodic data protection impact assessments and audits.",
+    "Processing of children's data carries heightened requirements. Verifiable consent from a parent or lawful guardian is required, and tracking, behavioural monitoring and targeted advertising directed at children are prohibited."
+   ]
+  },
+  "dpdp-14-minimisation-and-retention#3": {
+   "title": "Data minimisation, accuracy and erasure",
+   "topic": "MeitY",
+   "text": [
+    "Security safeguards are required, and a personal data breach must be notified to the regulator and to affected individuals. Notification obligations are a poor substitute for not holding the data, which is the point minimisation is making."
+   ]
+  }
+ }
+}

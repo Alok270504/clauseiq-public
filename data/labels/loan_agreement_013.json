@@ -1,0 +1,23 @@
+{
+  "doc_id": "loan_agreement_013",
+  "doc_type": "loan_agreement",
+  "source_file": "loan_agreement_013.pdf",
+  "customer_id": "CUST0020",
+  "reference_name": "Arya Zachariah",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Arya Zachariah",
+    "co_applicant_name": "Nakul Sarma",
+    "loan_account_number": "XXXXXXX1334",
+    "principal_amount": "Rs. 25,00,000",
+    "annual_interest_rate": "13.28% per annum",
+    "tenure_months": "240 months",
+    "emi_amount": "Rs. 29,789",
+    "sanction_date": "23/12/2024",
+    "bank_name": "Canara Bank",
+    "ifsc_code": "CNRB0O7Y22T"
+  },
+  "signals": {}
+}

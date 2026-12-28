@@ -1,0 +1,8 @@
+{
+  "text": "INSUFFICIENT_EVIDENCE\nThe excerpts do not contain information about stamp duty payable on loan agreements in Maharashtra.",
+  "parsed": null,
+  "prompt_tokens": 1171,
+  "completion_tokens": 25,
+  "latency_s": 19.07827945900499,
+  "_cached_at": "2026-10-11T22:29:18"
+}

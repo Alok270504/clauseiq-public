@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"insured_name\": {\n    \"value\": \"Leela Babu\",\n    \"source_page\": 1,\n    \"source_span\": \"Name of Insured : Leela Babu\",\n    \"confidence\": 1.0\n  },\n  \"policy_number\": {\n    \"value\": \"POL/29/4503167\",\n    \"source_page\": 1,\n    \"source_span\": \"Policy Number : POL/29/4503167\",\n    \"confidence\": 1.0\n  },\n  \"claim_number\": {\n    \"value\": \"CLM2026799145\",\n    \"source_page\": 1,\n    \"source_span\": \"Claim Number : CLM2026799145\",\n    \"confidence\": 1.0\n  },\n  \"claim_amount\": {\n    \"value\": \"2,22,700\",\n    \"source_page\": 1,\n    \"source_span\": \"Amount Claimed : Rs. 2,22,700\",\n    \"confidence\": 1.0\n  },\n  \"sum_insured\": {\n    \"value\": \"7,50,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sum Insured : Rs. 7,50,000\",\n    \"confidence\": 1.0\n  },\n  \"incident_date\": {\n    \"value\": \"11/07/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Incident : 11/07/2026\",\n    \"confidence\": 1.0\n  },\n  \"claim_date\": {\n    \"value\": \"26/07/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Claim Intimation : 26/07/2026\",\n    \"confidence\": 1.0\n  },\n  \"nominee_name\": {\n    \"value\": \"NONE\",\n    \"source_page\": 1,\n    \"source_span\": \"Nominee : NONE\",\n    \"confidence\": 1.0\n  },\n  \"hospital_or_garage\": {\n    \"value\": \"Shree Auto Works\",\n    \"source_page\": 1,\n    \"source_span\": \"Repairing Garage : Shree Auto Works\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"BARB00X2MFG\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : BARB00X2MFG\",\n    \"confidence\": 0.9\n  }\n}",
+  "parsed": {
+    "insured_name": {
+      "value": "Leela Babu",
+      "source_page": 1,
+      "source_span": "Name of Insured : Leela Babu",
+      "confidence": 1.0
+    },
+    "policy_number": {
+      "value": "POL/29/4503167",
+      "source_page": 1,
+      "source_span": "Policy Number : POL/29/4503167",
+      "confidence": 1.0
+    },
+    "claim_number": {
+      "value": "CLM2026799145",
+      "source_page": 1,
+      "source_span": "Claim Number : CLM2026799145",
+      "confidence": 1.0
+    },
+    "claim_amount": {
+      "value": "2,22,700",
+      "source_page": 1,
+      "source_span": "Amount Claimed : Rs. 2,22,700",
+      "confidence": 1.0
+    },
+    "sum_insured": {
+      "value": "7,50,000",
+      "source_page": 1,
+      "source_span": "Sum Insured : Rs. 7,50,000",
+      "confidence": 1.0
+    },
+    "incident_date": {
+      "value": "11/07/2026",
+      "source_page": 1,
+      "source_span": "Date of Incident : 11/07/2026",
+      "confidence": 1.0
+    },
+    "claim_date": {
+      "value": "26/07/2026",
+      "source_page": 1,
+      "source_span": "Date of Claim Intimation : 26/07/2026",
+      "confidence": 1.0
+    },
+    "nominee_name": {
+      "value": "NONE",
+      "source_page": 1,
+      "source_span": "Nominee : NONE",
+      "confidence": 1.0
+    },
+    "hospital_or_garage": {
+      "value": "Shree Auto Works",
+      "source_page": 1,
+      "source_span": "Repairing Garage : Shree Auto Works",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "BARB00X2MFG",
+      "source_page": 1,
+      "source_span": "IFSC Code : BARB00X2MFG",
+      "confidence": 0.9
+    }
+  },
+  "prompt_tokens": 1050,
+  "completion_tokens": 666,
+  "latency_s": 76.5119598329984,
+  "_cached_at": "2026-12-25T19:53:00"
+}

@@ -1,0 +1,69 @@
+{
+  "text": "{\"borrower_name\": {\n    \"value\": \"Naveen Dewan\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : Naveen Dewan\",\n    \"confidence\": 1.0\n},\n\"co_applicant_name\": {\n    \"value\": \"NIL\",\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name : NIL\",\n    \"confidence\": 1.0\n},\n\"loan_account_number\": {\n    \"value\": \"XXXXXXX7321\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX7321\",\n    \"confidence\": 1.0\n},\n\"principal_amount\": {\n    \"value\": \"4,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 4,00,000\",\n    \"confidence\": 1.0\n},\n\"annual_interest_rate\": {\n    \"value\": \"12.87%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 12.87% per annum\",\n    \"confidence\": 1.0\n},\n\"tenure_months\": {\n    \"value\": \"48\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 48 months\",\n    \"confidence\": 1.0\n},\n\"emi_amount\": {\n    \"value\": \"10,705\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 10,705\",\n    \"confidence\": 1.0\n},\n\"sanction_date\": {\n    \"value\": \"23/11/2024\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction > 23/11/2024\",\n    \"confidence\": 1.0\n},\n\"bank_name\": {\n    \"value\": \"ICICI Bank\",\n    \"source_page\": 1,\n    \"source_span\": \"Bank Name : ICICI Bank\",\n    \"confidence\": 1.0\n},\n\"ifsc_code\": {\n    \"value\": \"ICICOXHR82X\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : ICICOXHR82X\",\n    \"confidence\": 1.0\n}}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Naveen Dewan",
+      "source_page": 1,
+      "source_span": "Borrower Name : Naveen Dewan",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "NIL",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : NIL",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX7321",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX7321",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "4,00,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 4,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "12.87%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 12.87% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "48",
+      "source_page": 1,
+      "source_span": "Tenure : 48 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "10,705",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 10,705",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "23/11/2024",
+      "source_page": 1,
+      "source_span": "Date of Sanction > 23/11/2024",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "ICICI Bank",
+      "source_page": 1,
+      "source_span": "Bank Name : ICICI Bank",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "ICICOXHR82X",
+      "source_page": 1,
+      "source_span": "IFSC Code : ICICOXHR82X",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1245,
+  "completion_tokens": 621,
+  "latency_s": 79.32351387499511,
+  "_cached_at": "2026-12-25T20:44:13"
+}

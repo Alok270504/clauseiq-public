@@ -1,0 +1,19 @@
+{
+  "doc_id": "kyc_passport_001",
+  "doc_type": "kyc_passport",
+  "source_file": "kyc_passport_001.pdf",
+  "customer_id": "CUST0018",
+  "reference_name": "Tripti Sibal",
+  "is_scanned": true,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "full_name": "Tripti Sibal",
+    "passport_number": "XXXXXX66",
+    "date_of_birth": "23/03/1999",
+    "date_of_issue": "22/04/2023",
+    "date_of_expiry": "19/04/2033",
+    "place_of_issue": "Kulti"
+  },
+  "signals": {}
+}

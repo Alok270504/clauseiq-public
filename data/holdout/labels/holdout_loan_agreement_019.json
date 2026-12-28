@@ -1,0 +1,29 @@
+{
+  "doc_id": "holdout_loan_agreement_019",
+  "doc_type": "loan_agreement",
+  "source_file": "holdout_loan_agreement_019.pdf",
+  "customer_id": "CUST0049",
+  "reference_name": "Maria D'Souza",
+  "is_scanned": false,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Maria D'Souza",
+    "co_applicant_name": "Mr. Jean-Paul Mathew",
+    "loan_account_number": "XXXXXXX7502",
+    "principal_amount": "Rs. 4,00,000",
+    "annual_interest_rate": "14.04% per annum",
+    "tenure_months": "120 months",
+    "emi_amount": "Rs. 6,220",
+    "sanction_date": "11/08/2026",
+    "bank_name": "Canara Bank",
+    "ifsc_code": "CNRB0RUPVNN"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "apostrophe or hyphen",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

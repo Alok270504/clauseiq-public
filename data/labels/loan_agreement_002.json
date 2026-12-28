@@ -1,0 +1,23 @@
+{
+  "doc_id": "loan_agreement_002",
+  "doc_type": "loan_agreement",
+  "source_file": "loan_agreement_002.pdf",
+  "customer_id": "CUST0009",
+  "reference_name": "Tanish Rastogi",
+  "is_scanned": true,
+  "n_pages": 2,
+  "defects": [],
+  "fields": {
+    "borrower_name": "Tanish Rastogi",
+    "co_applicant_name": "William Lanka",
+    "loan_account_number": "XXXXXXX4278",
+    "principal_amount": "Rs. 2,50,000",
+    "annual_interest_rate": "12.51% per annum",
+    "tenure_months": "180 months",
+    "emi_amount": "Rs. 3,083",
+    "sanction_date": "24/10/2025",
+    "bank_name": "Bank of Baroda",
+    "ifsc_code": "BARB0NQ65QD"
+  },
+  "signals": {}
+}

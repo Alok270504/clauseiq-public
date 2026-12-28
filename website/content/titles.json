@@ -1,0 +1,50 @@
+[
+ {
+  "slug": "loan-1",
+  "title": "Home loan agreement, instalment wrong"
+ },
+ {
+  "slug": "loan-2",
+  "title": "Loan agreement, all correct"
+ },
+ {
+  "slug": "loan-3",
+  "title": "Home loan agreement, scanned"
+ },
+ {
+  "slug": "loan-4",
+  "title": "Loan agreement, no co-applicant"
+ },
+ {
+  "slug": "claim-1",
+  "title": "Insurance claim, no nominee"
+ },
+ {
+  "slug": "claim-2",
+  "title": "Insurance claim, dates in the wrong order"
+ },
+ {
+  "slug": "claim-3",
+  "title": "Insurance claim, no policy number"
+ },
+ {
+  "slug": "claim-4",
+  "title": "Insurance claim, all correct"
+ },
+ {
+  "slug": "identity-1",
+  "title": "Identity form, number fails its checksum"
+ },
+ {
+  "slug": "identity-2",
+  "title": "Tax form, name does not match"
+ },
+ {
+  "slug": "identity-3",
+  "title": "Travel form, name in the wrong order"
+ },
+ {
+  "slug": "address-1",
+  "title": "Electricity bill, too old"
+ }
+]

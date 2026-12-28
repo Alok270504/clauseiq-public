@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"insured_name\": {\n    \"value\": \"Yashoda Bora\",\n    \"source_page\": 1,\n    \"source_span\": \"Name of Insured : Yashoda Bora\",\n    \"confidence\": 1.0\n  },\n  \"policy_number\": {\n    \"value\": \"POL/35/4014472\",\n    \"source_page\": 1,\n    \"source_span\": \"Policy Number : POL/35/4014472\",\n    \"confidence\": 1.0\n  },\n  \"claim_number\": {\n    \"value\": \"CLM2026738629\",\n    \"source_page\": 1,\n    \"source_span\": \"Claim Number : CLM2026738629\",\n    \"confidence\": 1.0\n  },\n  \"claim_amount\": {\n    \"value\": \"5,32,200\",\n    \"source_page\": 1,\n    \"source_span\": \"Amount Claimed : Rs. 5,32,200\",\n    \"confidence\": 1.0\n  },\n  \"sum_insured\": {\n    \"value\": \"7,50,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sum Insured : Rs. 7,50,000\",\n    \"confidence\": 1.0\n  },\n  \"incident_date\": {\n    \"value\": \"11/06/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Incident : 11/06/2026\",\n    \"confidence\": 1.0\n  },\n  \"claim_date\": {\n    \"value\": \"14/06/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Claim Intimation : 14/06/2026\",\n    \"confidence\": 1.0\n  },\n  \"nominee_name\": {\n    \"value\": \"Neil D'Mello\",\n    \"source_page\": 1,\n    \"source_span\": \"Nominee : Neil D'Mello\",\n    \"confidence\": 1.0\n  },\n  \"hospital_or_garage\": {\n    \"value\": \"Shree Auto Works\",\n    \"source_page\": 1,\n    \"source_span\": \"Repairing Garage : Shree Auto Works\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"SBIN0SGBIP1\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : SBIN0SGBIP1\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "insured_name": {
+      "value": "Yashoda Bora",
+      "source_page": 1,
+      "source_span": "Name of Insured : Yashoda Bora",
+      "confidence": 1.0
+    },
+    "policy_number": {
+      "value": "POL/35/4014472",
+      "source_page": 1,
+      "source_span": "Policy Number : POL/35/4014472",
+      "confidence": 1.0
+    },
+    "claim_number": {
+      "value": "CLM2026738629",
+      "source_page": 1,
+      "source_span": "Claim Number : CLM2026738629",
+      "confidence": 1.0
+    },
+    "claim_amount": {
+      "value": "5,32,200",
+      "source_page": 1,
+      "source_span": "Amount Claimed : Rs. 5,32,200",
+      "confidence": 1.0
+    },
+    "sum_insured": {
+      "value": "7,50,000",
+      "source_page": 1,
+      "source_span": "Sum Insured : Rs. 7,50,000",
+      "confidence": 1.0
+    },
+    "incident_date": {
+      "value": "11/06/2026",
+      "source_page": 1,
+      "source_span": "Date of Incident : 11/06/2026",
+      "confidence": 1.0
+    },
+    "claim_date": {
+      "value": "14/06/2026",
+      "source_page": 1,
+      "source_span": "Date of Claim Intimation : 14/06/2026",
+      "confidence": 1.0
+    },
+    "nominee_name": {
+      "value": "Neil D'Mello",
+      "source_page": 1,
+      "source_span": "Nominee : Neil D'Mello",
+      "confidence": 1.0
+    },
+    "hospital_or_garage": {
+      "value": "Shree Auto Works",
+      "source_page": 1,
+      "source_span": "Repairing Garage : Shree Auto Works",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "SBIN0SGBIP1",
+      "source_page": 1,
+      "source_span": "IFSC Code : SBIN0SGBIP1",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1056,
+  "completion_tokens": 673,
+  "latency_s": 77.27691874999437,
+  "_cached_at": "2026-12-25T19:59:45"
+}

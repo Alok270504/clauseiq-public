@@ -1,0 +1,8 @@
+{
+  "text": "Aggregated cash transactions above a specified value trigger a mandatory report [rbi-aml-06-monitoring-str, page 1, chunk 1]. Specifically, a threshold of ten lakh rupees is commonly applied to the cash aggregation report [rbi-aml-06-monitoring-str, page 1, chunk 1]. However, any transaction that gives rise to a reasonable ground of suspicion, regardless of value, must also be reported [rbi-aml-06-monitoring-str, page 1, chunk 2].",
+  "parsed": null,
+  "prompt_tokens": 900,
+  "completion_tokens": 114,
+  "latency_s": 25.06054579099873,
+  "_cached_at": "2026-10-11T22:20:10"
+}

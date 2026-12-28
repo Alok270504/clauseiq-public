@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"borrower_name\": {\n    \"value\": \"K. HALDER\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : K. HALDER\",\n    \"confidence\": 1.0\n  },\n  \"co_applicant_name\": {\n    \"value\": \"ALKA SAMAKSH RATTAN\",\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name : ALKA SAMAKSH RATTAN\",\n    \"confidence\": 1.0\n  },\n  \"loan_account_number\": {\n    \"value\": \"XXXXXXX4131\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX4131\",\n    \"confidence\": 1.0\n  },\n  \"principal_amount\": {\n    \"value\": \"25,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 25,00,000\",\n    \"confidence\": 1.0\n  },\n  \"annual_interest_rate\": {\n    \"value\": \"8.96%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 8.96% per annum\",\n    \"confidence\": 1.0\n  },\n  \"tenure_months\": {\n    \"value\": \"180\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 180 months\",\n    \"confidence\": 1.0\n  },\n  \"emi_amount\": {\n    \"value\": \"25,297\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 25,297\",\n    \"confidence\": 1.0\n  },\n  \"sanction_date\": {\n    \"value\": \"14/06/2025\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 14/06/2025\",\n    \"confidence\": 1.0\n  },\n  \"bank_name\": {\n    \"value\": \"Axis Bank\",\n    \"source_page\": 1,\n    \"source_span\": \"AXIS BANK\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"UTIB02PH9N2\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : UTIB02PH9N2\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "borrower_name": {
+      "value": "K. HALDER",
+      "source_page": 1,
+      "source_span": "Borrower Name : K. HALDER",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "ALKA SAMAKSH RATTAN",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : ALKA SAMAKSH RATTAN",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX4131",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX4131",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "25,00,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 25,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "8.96%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 8.96% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "180",
+      "source_page": 1,
+      "source_span": "Tenure : 180 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "25,297",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 25,297",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "14/06/2025",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 14/06/2025",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "Axis Bank",
+      "source_page": 1,
+      "source_span": "AXIS BANK",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "UTIB02PH9N2",
+      "source_page": 1,
+      "source_span": "IFSC Code : UTIB02PH9N2",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1293,
+  "completion_tokens": 659,
+  "latency_s": 91.02150662500208,
+  "_cached_at": "2026-12-25T20:57:26"
+}

@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Shri Ranveer Pal Choudhuri\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : Shri Ranveer Pal Choudhuri\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"25/06/1995\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 25/06/1995\",\n    \"confidence\": 1.0\n  },\n  \"gender\": {\n    \"value\": \"Male\",\n    \"source_page\": 1,\n    \"source_span\": \"PHOTO Gender : Male\",\n    \"confidence\": 1.0\n  },\n  \"aadhaar_number\": {\n    \"value\": \"XXXX XXXX 8959\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXX XXXX 8959\",\n    \"confidence\": 0.9\n  },\n  \"address\": {\n    \"value\": \"107, Narain Marg, Gurgaon, Telangana - 343958\",\n    \"source_page\": 1,\n    \"source_span\": \"Address\\n107, Narain Marg, Gurgaon, Telangana - 343958\",\n    \"confidence\": 0.8\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Shri Ranveer Pal Choudhuri",
+      "source_page": 1,
+      "source_span": "Name : Shri Ranveer Pal Choudhuri",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "25/06/1995",
+      "source_page": 1,
+      "source_span": "Date of Birth : 25/06/1995",
+      "confidence": 1.0
+    },
+    "gender": {
+      "value": "Male",
+      "source_page": 1,
+      "source_span": "PHOTO Gender : Male",
+      "confidence": 1.0
+    },
+    "aadhaar_number": {
+      "value": "XXXX XXXX 8959",
+      "source_page": 1,
+      "source_span": "XXXX XXXX 8959",
+      "confidence": 0.9
+    },
+    "address": {
+      "value": "107, Narain Marg, Gurgaon, Telangana - 343958",
+      "source_page": 1,
+      "source_span": "Address\n107, Narain Marg, Gurgaon, Telangana - 343958",
+      "confidence": 0.8
+    }
+  },
+  "prompt_tokens": 757,
+  "completion_tokens": 335,
+  "latency_s": 41.098248040994804,
+  "_cached_at": "2026-12-25T20:15:28"
+}

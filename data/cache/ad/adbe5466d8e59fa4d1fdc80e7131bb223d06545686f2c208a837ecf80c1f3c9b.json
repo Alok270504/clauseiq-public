@@ -1,0 +1,33 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Lopa Kanda\",\n    \"source_page\": 1,\n    \"source_span\": \"Name : Lopa Kanda\",\n    \"confidence\": 1.0\n  },\n  \"father_name\": {\n    \"value\": \"Ishwar Balay\",\n    \"source_page\": 1,\n    \"source_span\": \"Father's Name : Ishwar Balay\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"15/08/1990\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Birth : 15/08/1990\",\n    \"confidence\": 1.0\n  },\n  \"pan_number\": {\n    \"value\": \"XXXXXX502M\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXXXX502M\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Lopa Kanda",
+      "source_page": 1,
+      "source_span": "Name : Lopa Kanda",
+      "confidence": 1.0
+    },
+    "father_name": {
+      "value": "Ishwar Balay",
+      "source_page": 1,
+      "source_span": "Father's Name : Ishwar Balay",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "15/08/1990",
+      "source_page": 1,
+      "source_span": "Date of Birth : 15/08/1990",
+      "confidence": 1.0
+    },
+    "pan_number": {
+      "value": "XXXXXX502M",
+      "source_page": 1,
+      "source_span": "XXXXXX502M",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 755,
+  "completion_tokens": 254,
+  "latency_s": 47.518502167000406,
+  "_cached_at": "2026-10-05T22:11:01"
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.build/
+.wrangler/
+# Holds the secret that scrambles visitors' addresses.
+.dev.vars*
+shots/
+# The two early designs. They are kept on disk and not part of the site.
+previews/

@@ -1,0 +1,29 @@
+{
+  "doc_id": "holdout_insurance_claim_011",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_011.pdf",
+  "customer_id": "CUST0061",
+  "reference_name": "Neil D'Mello",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Neil D'Mello",
+    "policy_number": "POL/30/7729854",
+    "claim_number": "CLM2026328593",
+    "claim_amount": "Rs. 3,01,100",
+    "sum_insured": "Rs. 5,00,000",
+    "incident_date": "18/05/2026",
+    "claim_date": "30/05/2026",
+    "nominee_name": "Ms. Tanmayi Sarraf",
+    "hospital_or_garage": "Nirmal Nursing Home",
+    "ifsc_code": "SBIN0S8XTAS"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "apostrophe or hyphen",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {}
+  }
+}

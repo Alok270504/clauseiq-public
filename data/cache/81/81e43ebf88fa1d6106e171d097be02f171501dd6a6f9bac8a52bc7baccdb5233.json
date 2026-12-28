@@ -1,0 +1,33 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Janani Kaul\",\n    \"source_page\": 1,\n    \"source_span\": \":Janani Kaul\",\n    \"confidence\": 1.0\n  },\n  \"father_name\": {\n    \"value\": \"Hardik Saini\",\n    \"source_page\": 1,\n    \"source_span\": \"Hardik Saini\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"06/01/1982\",\n    \"source_page\": 1,\n    \"source_span\": \"06/01/1982\",\n    \"confidence\": 1.0\n  },\n  \"pan_number\": {\n    \"value\": \"XXXXXX803U\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXXXX803U\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Janani Kaul",
+      "source_page": 1,
+      "source_span": ":Janani Kaul",
+      "confidence": 1.0
+    },
+    "father_name": {
+      "value": "Hardik Saini",
+      "source_page": 1,
+      "source_span": "Hardik Saini",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "06/01/1982",
+      "source_page": 1,
+      "source_span": "06/01/1982",
+      "confidence": 1.0
+    },
+    "pan_number": {
+      "value": "XXXXXX803U",
+      "source_page": 1,
+      "source_span": "XXXXXX803U",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 756,
+  "completion_tokens": 242,
+  "latency_s": 49.21714545799841,
+  "_cached_at": "2026-10-05T22:06:32"
+}

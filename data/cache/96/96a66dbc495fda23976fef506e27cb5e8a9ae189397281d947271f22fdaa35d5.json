@@ -1,0 +1,39 @@
+{
+  "text": "{\n  \"full_name\": {\n    \"value\": \"Upkaar Dara\",\n    \"source_page\": 1,\n    \"source_span\": \":Upkaar Dara\",\n    \"confidence\": 1.0\n  },\n  \"date_of_birth\": {\n    \"value\": \"29/08/1969\",\n    \"source_page\": 1,\n    \"source_span\": \":29/08/1969\",\n    \"confidence\": 1.0\n  },\n  \"gender\": {\n    \"value\": \"Male\",\n    \"source_page\": 1,\n    \"source_span\": \":Male\",\n    \"confidence\": 1.0\n  },\n  \"aadhaar_number\": {\n    \"value\": \"XXXX XXXX 5620\",\n    \"source_page\": 1,\n    \"source_span\": \"XXXX XXXX 5620\",\n    \"confidence\": 0.9\n  },\n  \"address\": {\n    \"value\": \"123,Karpe,Chennai,Gujarat-423119\",\n    \"source_page\": 1,\n    \"source_span\": \"123,Karpe,Chennai,Gujarat-423119\",\n    \"confidence\": 0.9\n  }\n}",
+  "parsed": {
+    "full_name": {
+      "value": "Upkaar Dara",
+      "source_page": 1,
+      "source_span": ":Upkaar Dara",
+      "confidence": 1.0
+    },
+    "date_of_birth": {
+      "value": "29/08/1969",
+      "source_page": 1,
+      "source_span": ":29/08/1969",
+      "confidence": 1.0
+    },
+    "gender": {
+      "value": "Male",
+      "source_page": 1,
+      "source_span": ":Male",
+      "confidence": 1.0
+    },
+    "aadhaar_number": {
+      "value": "XXXX XXXX 5620",
+      "source_page": 1,
+      "source_span": "XXXX XXXX 5620",
+      "confidence": 0.9
+    },
+    "address": {
+      "value": "123,Karpe,Chennai,Gujarat-423119",
+      "source_page": 1,
+      "source_span": "123,Karpe,Chennai,Gujarat-423119",
+      "confidence": 0.9
+    }
+  },
+  "prompt_tokens": 757,
+  "completion_tokens": 311,
+  "latency_s": 39.333272459,
+  "_cached_at": "2026-10-05T21:58:09"
+}

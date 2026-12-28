@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"insured_name\": {\n    \"value\": \"Harita Shenoy\",\n    \"source_page\": 1,\n    \"source_span\": \"Name of Insured : Harita Shenoy\",\n    \"confidence\": 1.0\n  },\n  \"policy_number\": {\n    \"value\": \"POL/70/8491073\",\n    \"source_page\": 1,\n    \"source_span\": \"Policy Number : POL/70/8491073\",\n    \"confidence\": 1.0\n  },\n  \"claim_number\": {\n    \"value\": \"CLM2026764062\",\n    \"source_page\": 1,\n    \"source_span\": \"Claim Number : CLM2026764062\",\n    \"confidence\": 1.0\n  },\n  \"claim_amount\": {\n    \"value\": \"2,58,800\",\n    \"source_page\": 1,\n    \"source_span\": \"Amount Claimed : Rs. 2,58,800\",\n    \"confidence\": 1.0\n  },\n  \"sum_insured\": {\n    \"value\": \"10,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sum Insured : Rs. 10,00,000\",\n    \"confidence\": 1.0\n  },\n  \"incident_date\": {\n    \"value\": \"29/04/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Incident : 29/04/2026\",\n    \"confidence\": 1.0\n  },\n  \"claim_date\": {\n    \"value\": \"25/03/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Claim Intimation : 25/03/2026\",\n    \"confidence\": 1.0\n  },\n  \"nominee_name\": {\n    \"value\": \"Ms. Kamala Behl\",\n    \"source_page\": 1,\n    \"source_span\": \"Nominee : Ms. Kamala Behl\",\n    \"confidence\": 1.0\n  },\n  \"hospital_or_garage\": {\n    \"value\": \"N.A.\",\n    \"source_page\": 1,\n    \"source_span\": \"Repairing Garage : N.A.\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"BARB0H5Q92F\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : BARB0H5Q92F\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "insured_name": {
+      "value": "Harita Shenoy",
+      "source_page": 1,
+      "source_span": "Name of Insured : Harita Shenoy",
+      "confidence": 1.0
+    },
+    "policy_number": {
+      "value": "POL/70/8491073",
+      "source_page": 1,
+      "source_span": "Policy Number : POL/70/8491073",
+      "confidence": 1.0
+    },
+    "claim_number": {
+      "value": "CLM2026764062",
+      "source_page": 1,
+      "source_span": "Claim Number : CLM2026764062",
+      "confidence": 1.0
+    },
+    "claim_amount": {
+      "value": "2,58,800",
+      "source_page": 1,
+      "source_span": "Amount Claimed : Rs. 2,58,800",
+      "confidence": 1.0
+    },
+    "sum_insured": {
+      "value": "10,00,000",
+      "source_page": 1,
+      "source_span": "Sum Insured : Rs. 10,00,000",
+      "confidence": 1.0
+    },
+    "incident_date": {
+      "value": "29/04/2026",
+      "source_page": 1,
+      "source_span": "Date of Incident : 29/04/2026",
+      "confidence": 1.0
+    },
+    "claim_date": {
+      "value": "25/03/2026",
+      "source_page": 1,
+      "source_span": "Date of Claim Intimation : 25/03/2026",
+      "confidence": 1.0
+    },
+    "nominee_name": {
+      "value": "Ms. Kamala Behl",
+      "source_page": 1,
+      "source_span": "Nominee : Ms. Kamala Behl",
+      "confidence": 1.0
+    },
+    "hospital_or_garage": {
+      "value": "N.A.",
+      "source_page": 1,
+      "source_span": "Repairing Garage : N.A.",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "BARB0H5Q92F",
+      "source_page": 1,
+      "source_span": "IFSC Code : BARB0H5Q92F",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1059,
+  "completion_tokens": 679,
+  "latency_s": 77.78359600000113,
+  "_cached_at": "2026-12-25T19:51:41"
+}

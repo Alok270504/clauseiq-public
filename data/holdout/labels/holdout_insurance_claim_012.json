@@ -1,0 +1,35 @@
+{
+  "doc_id": "holdout_insurance_claim_012",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_012.pdf",
+  "customer_id": "CUST0062",
+  "reference_name": "Christopher",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Shri Christopher",
+    "policy_number": "POL/32/5362300",
+    "claim_number": "CLM2026858843",
+    "claim_amount": "Rs. 1,18,200",
+    "sum_insured": "Rs. 2,00,000",
+    "incident_date": "02/09/2026",
+    "claim_date": "12/09/2026",
+    "nominee_name": null,
+    "hospital_or_garage": "Kumar Motors Service Centre",
+    "ifsc_code": "CNRB05FQVFI"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "single name",
+    "name_style": "title",
+    "passport_layout": null,
+    "empty_fields": {
+      "nominee_name": {
+        "printed": "Not available",
+        "wording": "Not declared, Not applicable and similar",
+        "from_defect": false
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "doc_id": "holdout_loan_agreement_010",
+  "doc_type": "loan_agreement",
+  "source_file": "holdout_loan_agreement_010.pdf",
+  "customer_id": "CUST0040",
+  "reference_name": "Peter Madhav Mukherjee",
+  "is_scanned": true,
+  "n_pages": 2,
+  "defects": [
+    "name_mismatch"
+  ],
+  "fields": {
+    "borrower_name": "Sathvik Amble",
+    "co_applicant_name": null,
+    "loan_account_number": "XXXXXXX5095",
+    "principal_amount": "Rs. 4,00,000",
+    "annual_interest_rate": "13.36% per annum",
+    "tenure_months": "84 months",
+    "emi_amount": "Rs. 7,355",
+    "sanction_date": "25/06/2025",
+    "bank_name": "Kotak Mahindra Bank",
+    "ifsc_code": "KKBK0LV73PY"
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "three words",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {
+      "co_applicant_name": {
+        "printed": "Single applicant",
+        "wording": "wording the rule does not cover",
+        "from_defect": false
+      }
+    }
+  }
+}

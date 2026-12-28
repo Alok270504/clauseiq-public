@@ -1,0 +1,20 @@
+{
+  "doc_id": "kyc_address_proof_006",
+  "doc_type": "kyc_address_proof",
+  "source_file": "kyc_address_proof_006.pdf",
+  "customer_id": "CUST0007",
+  "reference_name": "Lopa Kanda",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "missing_required_field"
+  ],
+  "fields": {
+    "full_name": "Lopa Kanda",
+    "address": null,
+    "bill_date": "10/09/2026",
+    "service_provider": "BSES Rajdhani Power Ltd.",
+    "consumer_number": "XXXXX6943"
+  },
+  "signals": {}
+}

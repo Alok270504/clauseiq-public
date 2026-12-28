@@ -1,0 +1,40 @@
+{
+  "doc_id": "holdout_insurance_claim_016",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_016.pdf",
+  "customer_id": "CUST0066",
+  "reference_name": "Laban Brijesh Sachdeva",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Laban Brijesh Sachdeva",
+    "policy_number": "POL/57/3445827",
+    "claim_number": "CLM2026278017",
+    "claim_amount": "Rs. 1,49,600",
+    "sum_insured": "Rs. 5,00,000",
+    "incident_date": "14/05/2026",
+    "claim_date": "01/06/2026",
+    "nominee_name": null,
+    "hospital_or_garage": "Kumar Motors Service Centre",
+    "ifsc_code": null
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "three words",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {
+      "nominee_name": {
+        "printed": "Not given",
+        "wording": "Not declared, Not applicable and similar",
+        "from_defect": false
+      },
+      "ifsc_code": {
+        "printed": "Cheque payment",
+        "wording": "wording the rule does not cover",
+        "from_defect": false
+      }
+    }
+  }
+}

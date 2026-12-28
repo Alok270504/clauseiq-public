@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"insured_name\": {\n    \"value\": \"Advik Maharaj\",\n    \"source_page\": 1,\n    \"source_span\": \"Name of Insured : Advik Maharaj\",\n    \"confidence\": 1.0\n  },\n  \"policy_number\": {\n    \"value\": \"POL/73/5835492\",\n    \"source_page\": 1,\n    \"source_span\": \"Policy Number : POL/73/5835492\",\n    \"confidence\": 1.0\n  },\n  \"claim_number\": {\n    \"value\": \"CLM2026794769\",\n    \"source_page\": 1,\n    \"source_span\": \"Claim Number : CLM2026794769\",\n    \"confidence\": 1.0\n  },\n  \"claim_amount\": {\n    \"value\": \"2,20,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Amount Claimed : Rs. 2,20,000\",\n    \"confidence\": 1.0\n  },\n  \"sum_insured\": {\n    \"value\": \"7,50,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sum Insured : Rs. 7,50,000\",\n    \"confidence\": 1.0\n  },\n  \"incident_date\": {\n    \"value\": \"28/08/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Incident : 28/08/2026\",\n    \"confidence\": 1.0\n  },\n  \"claim_date\": {\n    \"value\": \"04/09/2026\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Claim Intimation : 04/09/2026\",\n    \"confidence\": 1.0\n  },\n  \"nominee_name\": {\n    \"value\": \"Warjas Gaba\",\n    \"source_page\": 1,\n    \"source_span\": \"Nominee : Warjas Gaba\",\n    \"confidence\": 1.0\n  },\n  \"hospital_or_garage\": {\n    \"value\": \"Kumar Motors Service Centre\",\n    \"source_page\": 1,\n    \"source_span\": \"Repairing Garage : Kumar Motors Service Centre\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"SBIN00O2RAK\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : SBIN00O2RAK\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "insured_name": {
+      "value": "Advik Maharaj",
+      "source_page": 1,
+      "source_span": "Name of Insured : Advik Maharaj",
+      "confidence": 1.0
+    },
+    "policy_number": {
+      "value": "POL/73/5835492",
+      "source_page": 1,
+      "source_span": "Policy Number : POL/73/5835492",
+      "confidence": 1.0
+    },
+    "claim_number": {
+      "value": "CLM2026794769",
+      "source_page": 1,
+      "source_span": "Claim Number : CLM2026794769",
+      "confidence": 1.0
+    },
+    "claim_amount": {
+      "value": "2,20,000",
+      "source_page": 1,
+      "source_span": "Amount Claimed : Rs. 2,20,000",
+      "confidence": 1.0
+    },
+    "sum_insured": {
+      "value": "7,50,000",
+      "source_page": 1,
+      "source_span": "Sum Insured : Rs. 7,50,000",
+      "confidence": 1.0
+    },
+    "incident_date": {
+      "value": "28/08/2026",
+      "source_page": 1,
+      "source_span": "Date of Incident : 28/08/2026",
+      "confidence": 1.0
+    },
+    "claim_date": {
+      "value": "04/09/2026",
+      "source_page": 1,
+      "source_span": "Date of Claim Intimation : 04/09/2026",
+      "confidence": 1.0
+    },
+    "nominee_name": {
+      "value": "Warjas Gaba",
+      "source_page": 1,
+      "source_span": "Nominee : Warjas Gaba",
+      "confidence": 1.0
+    },
+    "hospital_or_garage": {
+      "value": "Kumar Motors Service Centre",
+      "source_page": 1,
+      "source_span": "Repairing Garage : Kumar Motors Service Centre",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "SBIN00O2RAK",
+      "source_page": 1,
+      "source_span": "IFSC Code : SBIN00O2RAK",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1055,
+  "completion_tokens": 673,
+  "latency_s": 114.54382237499885,
+  "_cached_at": "2026-10-05T21:52:59"
+}

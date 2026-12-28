@@ -1,0 +1,69 @@
+{
+  "text": "{\n  \"borrower_name\": {\n    \"value\": \"Wakeeta Samra\",\n    \"source_page\": 1,\n    \"source_span\": \"Borrower Name : Wakeeta Samra\",\n    \"confidence\": 1.0\n  },\n  \"co_applicant_name\": {\n    \"value\": \"Chameli Aarnav Devi\",\n    \"source_page\": 1,\n    \"source_span\": \"Co-Applicant Name : Chameli Aarnav Devi\",\n    \"confidence\": 1.0\n  },\n  \"loan_account_number\": {\n    \"value\": \"XXXXXXX0445\",\n    \"source_page\": 1,\n    \"source_span\": \"Loan Account Number : XXXXXXX0445\",\n    \"confidence\": 1.0\n  },\n  \"principal_amount\": {\n    \"value\": \"18,00,000\",\n    \"source_page\": 1,\n    \"source_span\": \"Sanctioned Principal : Rs. 18,00,000\",\n    \"confidence\": 1.0\n  },\n  \"annual_interest_rate\": {\n    \"value\": \"13.65%\",\n    \"source_page\": 1,\n    \"source_span\": \"Rate of Interest : 13.65% per annum\",\n    \"confidence\": 1.0\n  },\n  \"tenure_months\": {\n    \"value\": \"24\",\n    \"source_page\": 1,\n    \"source_span\": \"Tenure : 24 months\",\n    \"confidence\": 1.0\n  },\n  \"emi_amount\": {\n    \"value\": \"86,126\",\n    \"source_page\": 1,\n    \"source_span\": \"Equated Monthly Instalment : Rs. 86,126\",\n    \"confidence\": 1.0\n  },\n  \"sanction_date\": {\n    \"value\": \"24/05/2025\",\n    \"source_page\": 1,\n    \"source_span\": \"Date of Sanction : 24/05/2025\",\n    \"confidence\": 1.0\n  },\n  \"bank_name\": {\n    \"value\": \"Kotak Mahindra Bank\",\n    \"source_page\": 1,\n    \"source_span\": \"KOTAK MAHINDRA BANK\",\n    \"confidence\": 1.0\n  },\n  \"ifsc_code\": {\n    \"value\": \"KKBK014FFCT\",\n    \"source_page\": 1,\n    \"source_span\": \"IFSC Code : KKBK014FFCT\",\n    \"confidence\": 1.0\n  }\n}",
+  "parsed": {
+    "borrower_name": {
+      "value": "Wakeeta Samra",
+      "source_page": 1,
+      "source_span": "Borrower Name : Wakeeta Samra",
+      "confidence": 1.0
+    },
+    "co_applicant_name": {
+      "value": "Chameli Aarnav Devi",
+      "source_page": 1,
+      "source_span": "Co-Applicant Name : Chameli Aarnav Devi",
+      "confidence": 1.0
+    },
+    "loan_account_number": {
+      "value": "XXXXXXX0445",
+      "source_page": 1,
+      "source_span": "Loan Account Number : XXXXXXX0445",
+      "confidence": 1.0
+    },
+    "principal_amount": {
+      "value": "18,00,000",
+      "source_page": 1,
+      "source_span": "Sanctioned Principal : Rs. 18,00,000",
+      "confidence": 1.0
+    },
+    "annual_interest_rate": {
+      "value": "13.65%",
+      "source_page": 1,
+      "source_span": "Rate of Interest : 13.65% per annum",
+      "confidence": 1.0
+    },
+    "tenure_months": {
+      "value": "24",
+      "source_page": 1,
+      "source_span": "Tenure : 24 months",
+      "confidence": 1.0
+    },
+    "emi_amount": {
+      "value": "86,126",
+      "source_page": 1,
+      "source_span": "Equated Monthly Instalment : Rs. 86,126",
+      "confidence": 1.0
+    },
+    "sanction_date": {
+      "value": "24/05/2025",
+      "source_page": 1,
+      "source_span": "Date of Sanction : 24/05/2025",
+      "confidence": 1.0
+    },
+    "bank_name": {
+      "value": "Kotak Mahindra Bank",
+      "source_page": 1,
+      "source_span": "KOTAK MAHINDRA BANK",
+      "confidence": 1.0
+    },
+    "ifsc_code": {
+      "value": "KKBK014FFCT",
+      "source_page": 1,
+      "source_span": "IFSC Code : KKBK014FFCT",
+      "confidence": 1.0
+    }
+  },
+  "prompt_tokens": 1300,
+  "completion_tokens": 661,
+  "latency_s": 125.65507641700242,
+  "_cached_at": "2026-12-25T21:10:51"
+}

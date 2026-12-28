@@ -1,0 +1,20 @@
+{
+  "doc_id": "kyc_address_proof_002",
+  "doc_type": "kyc_address_proof",
+  "source_file": "kyc_address_proof_002.pdf",
+  "customer_id": "CUST0003",
+  "reference_name": "Udyati Oak",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [
+    "expired_document"
+  ],
+  "fields": {
+    "full_name": "Udyati Oak",
+    "address": "59, Rai Zila, Secunderabad, Gujarat - 530652",
+    "bill_date": "09/02/2026",
+    "service_provider": "Telangana Southern Power Distribution Co. Ltd.",
+    "consumer_number": "XXXXX3666"
+  },
+  "signals": {}
+}

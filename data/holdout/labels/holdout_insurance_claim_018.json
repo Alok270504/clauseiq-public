@@ -1,0 +1,35 @@
+{
+  "doc_id": "holdout_insurance_claim_018",
+  "doc_type": "insurance_claim",
+  "source_file": "holdout_insurance_claim_018.pdf",
+  "customer_id": "CUST0068",
+  "reference_name": "Varsha Borah",
+  "is_scanned": false,
+  "n_pages": 1,
+  "defects": [],
+  "fields": {
+    "insured_name": "Varsha Borah",
+    "policy_number": "POL/55/7713764",
+    "claim_number": "CLM2026653414",
+    "claim_amount": "Rs. 80,000",
+    "sum_insured": "Rs. 2,00,000",
+    "incident_date": "12/06/2026",
+    "claim_date": "26/06/2026",
+    "nominee_name": "ROSY D'SILVA",
+    "hospital_or_garage": "Kumar Motors Service Centre",
+    "ifsc_code": null
+  },
+  "signals": {},
+  "holdout": {
+    "name_shape": "two words",
+    "name_style": "plain",
+    "passport_layout": null,
+    "empty_fields": {
+      "ifsc_code": {
+        "printed": "-",
+        "wording": "a dash",
+        "from_defect": false
+      }
+    }
+  }
+}

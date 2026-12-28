@@ -1,0 +1,1536 @@
+{
+  "run": {
+    "timestamp": "2026-10-11 17:26 UTC",
+    "backend": "ollama",
+    "model": "gemma3:4b",
+    "prompt_version": "extract_v1@1",
+    "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "ocr_engine": "tesseract",
+    "temperature": 0.0,
+    "seed": 42,
+    "documents": 70,
+    "corpus_as_of": "2026-10-05",
+    "git_sha": "15009de",
+    "machine": "Darwin arm64, Python 3.11.0",
+    "git_sha_recorded_at_run": "dfe76cd"
+  },
+  "extraction": {
+    "overall": {
+      "precision": 0.9501,
+      "recall": 0.968,
+      "f1": 0.959,
+      "true_positive": 514,
+      "wrong_value": 16,
+      "false_positive": 11,
+      "false_negative": 1,
+      "true_negative": 6
+    },
+    "by_doc_type": {
+      "insurance_claim": {
+        "precision": 0.9442,
+        "recall": 0.9688,
+        "f1": 0.9563,
+        "true_positive": 186,
+        "wrong_value": 5,
+        "false_positive": 6,
+        "false_negative": 1,
+        "true_negative": 2
+      },
+      "kyc_aadhaar": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 40,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "kyc_address_proof": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 29,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 1
+      },
+      "kyc_pan": {
+        "precision": 0.9722,
+        "recall": 0.9722,
+        "f1": 0.9722,
+        "true_positive": 35,
+        "wrong_value": 1,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "kyc_passport": {
+        "precision": 0.9286,
+        "recall": 0.9286,
+        "f1": 0.9286,
+        "true_positive": 39,
+        "wrong_value": 3,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "loan_agreement": {
+        "precision": 0.9391,
+        "recall": 0.9635,
+        "f1": 0.9512,
+        "true_positive": 185,
+        "wrong_value": 7,
+        "false_positive": 5,
+        "false_negative": 0,
+        "true_negative": 3
+      }
+    },
+    "by_field": {
+      "aadhaar_number": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 8,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "address": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 13,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 1
+      },
+      "annual_interest_rate": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 20,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "bank_name": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 20,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "bill_date": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 6,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "borrower_name": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 20,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "claim_amount": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 20,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "claim_date": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 20,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "claim_number": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 20,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "co_applicant_name": {
+        "precision": 0.7059,
+        "recall": 1.0,
+        "f1": 0.8276,
+        "true_positive": 12,
+        "wrong_value": 0,
+        "false_positive": 5,
+        "false_negative": 0,
+        "true_negative": 3
+      },
+      "consumer_number": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 6,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "date_of_birth": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 24,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "date_of_expiry": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 7,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "date_of_issue": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 7,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "emi_amount": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 20,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "father_name": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 9,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "full_name": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1": 0.9,
+        "true_positive": 27,
+        "wrong_value": 3,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "gender": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 8,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "hospital_or_garage": {
+        "precision": 0.95,
+        "recall": 0.95,
+        "f1": 0.95,
+        "true_positive": 19,
+        "wrong_value": 1,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "ifsc_code": {
+        "precision": 0.775,
+        "recall": 0.775,
+        "f1": 0.775,
+        "true_positive": 31,
+        "wrong_value": 9,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "incident_date": {
+        "precision": 0.95,
+        "recall": 0.95,
+        "f1": 0.95,
+        "true_positive": 19,
+        "wrong_value": 1,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "insured_name": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 20,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "loan_account_number": {
+        "precision": 0.95,
+        "recall": 0.95,
+        "f1": 0.95,
+        "true_positive": 19,
+        "wrong_value": 1,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "nominee_name": {
+        "precision": 0.6667,
+        "recall": 0.9231,
+        "f1": 0.7742,
+        "true_positive": 12,
+        "wrong_value": 0,
+        "false_positive": 6,
+        "false_negative": 1,
+        "true_negative": 1
+      },
+      "pan_number": {
+        "precision": 0.8889,
+        "recall": 0.8889,
+        "f1": 0.8889,
+        "true_positive": 8,
+        "wrong_value": 1,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "passport_number": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 7,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "place_of_issue": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 7,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "policy_number": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 19,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 1
+      },
+      "principal_amount": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 20,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "sanction_date": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 20,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "service_provider": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 6,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "sum_insured": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 20,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      },
+      "tenure_months": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "true_positive": 20,
+        "wrong_value": 0,
+        "false_positive": 0,
+        "false_negative": 0,
+        "true_negative": 0
+      }
+    },
+    "by_text_source": {
+      "ocr": {
+        "precision": 0.8906,
+        "recall": 0.8837,
+        "f1": 0.8872,
+        "true_positive": 114,
+        "wrong_value": 14,
+        "false_positive": 0,
+        "false_negative": 1,
+        "true_negative": 3
+      },
+      "text_layer": {
+        "precision": 0.9685,
+        "recall": 0.995,
+        "f1": 0.9816,
+        "true_positive": 400,
+        "wrong_value": 2,
+        "false_positive": 11,
+        "false_negative": 0,
+        "true_negative": 3
+      }
+    },
+    "misclassified_documents": []
+  },
+  "classification": {
+    "accuracy": 1.0,
+    "correct": 70,
+    "total": 70,
+    "by_method": {
+      "rules": {
+        "correct": 70,
+        "total": 70,
+        "accuracy": 1.0
+      }
+    },
+    "by_text_source": {
+      "ocr": {
+        "correct": 18,
+        "total": 18,
+        "accuracy": 1.0
+      },
+      "text_layer": {
+        "correct": 52,
+        "total": 52,
+        "accuracy": 1.0
+      }
+    },
+    "llm_fallback_rate": 0.0,
+    "confusion": {
+      "insurance_claim": {
+        "insurance_claim": 20
+      },
+      "kyc_aadhaar": {
+        "kyc_aadhaar": 8
+      },
+      "kyc_address_proof": {
+        "kyc_address_proof": 6
+      },
+      "kyc_pan": {
+        "kyc_pan": 9
+      },
+      "kyc_passport": {
+        "kyc_passport": 7
+      },
+      "loan_agreement": {
+        "loan_agreement": 20
+      }
+    }
+  },
+  "defects": {
+    "detection_rate": 1.0,
+    "detected": 21,
+    "total_defects": 21,
+    "by_type": {
+      "emi_mismatch": {
+        "detected": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "expired_document": {
+        "detected": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "future_dated": {
+        "detected": 2,
+        "total": 2,
+        "rate": 1.0
+      },
+      "invalid_aadhaar_checksum": {
+        "detected": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "invalid_ifsc": {
+        "detected": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "invalid_pan": {
+        "detected": 3,
+        "total": 3,
+        "rate": 1.0
+      },
+      "missing_required_field": {
+        "detected": 2,
+        "total": 2,
+        "rate": 1.0
+      },
+      "name_mismatch": {
+        "detected": 2,
+        "total": 2,
+        "rate": 1.0
+      }
+    },
+    "clean_documents": 49,
+    "clean_documents_flagged": 9,
+    "flagged_but_extraction_was_wrong": 9,
+    "flagged_with_perfect_extraction": 0,
+    "warranted_flag_ids": [
+      "insurance_claim_008",
+      "insurance_claim_009",
+      "insurance_claim_014",
+      "loan_agreement_002",
+      "loan_agreement_005",
+      "loan_agreement_006",
+      "loan_agreement_008",
+      "loan_agreement_014",
+      "loan_agreement_018"
+    ],
+    "wasted_review_ids": [],
+    "wasted_review_rate": 0.0,
+    "naive_false_alarm_rate": 0.1837
+  },
+  "routing": {
+    "total": 70,
+    "auto_approved": 40,
+    "routed_to_review": 30,
+    "pct_auto_approved": 0.5714,
+    "pct_routed": 0.4286,
+    "as_defect_detector": {
+      "precision": 0.7,
+      "recall": 1.0,
+      "f1": 0.8235,
+      "caught_defective": 21,
+      "missed_defective": 0,
+      "flagged_clean": 9,
+      "passed_clean": 40
+    }
+  },
+  "auto_approval_errors": {
+    "auto_approved": 40,
+    "with_wrong_field": 11,
+    "causes": {
+      "placeholder_read_as_name": 8,
+      "passport_name_reversed": 3,
+      "other": 0
+    },
+    "doc_ids": [
+      "insurance_claim_001",
+      "insurance_claim_012",
+      "insurance_claim_013",
+      "insurance_claim_018",
+      "insurance_claim_019",
+      "kyc_passport_001",
+      "kyc_passport_004",
+      "kyc_passport_006",
+      "loan_agreement_009",
+      "loan_agreement_010",
+      "loan_agreement_019"
+    ]
+  },
+  "uninjected_errors": {
+    "documents": 49,
+    "with_extraction_error": 20,
+    "routed_to_review": 9,
+    "auto_approved": 11,
+    "caught_rate": 0.45,
+    "auto_approved_confidence_min": 0.9625,
+    "auto_approved_confidence_max": 0.99
+  },
+  "calibration_blended": {
+    "signal": "blended",
+    "graded_fields": 542,
+    "expected_calibration_error": 0.0281,
+    "buckets": [
+      {
+        "lo": 0.0,
+        "hi": 0.5,
+        "n": 0,
+        "accuracy": null,
+        "mean_confidence": null
+      },
+      {
+        "lo": 0.5,
+        "hi": 0.6,
+        "n": 10,
+        "accuracy": 0.0,
+        "mean_confidence": 0.5898
+      },
+      {
+        "lo": 0.6,
+        "hi": 0.7,
+        "n": 15,
+        "accuracy": 1.0,
+        "mean_confidence": 0.6
+      },
+      {
+        "lo": 0.7,
+        "hi": 0.8,
+        "n": 0,
+        "accuracy": null,
+        "mean_confidence": null
+      },
+      {
+        "lo": 0.8,
+        "hi": 0.9,
+        "n": 50,
+        "accuracy": 0.94,
+        "mean_confidence": 0.8789
+      },
+      {
+        "lo": 0.9,
+        "hi": 1.0,
+        "n": 467,
+        "accuracy": 0.9679,
+        "mean_confidence": 0.9684
+      }
+    ]
+  },
+  "calibration_llm": {
+    "signal": "llm",
+    "graded_fields": 542,
+    "expected_calibration_error": 0.0483,
+    "buckets": [
+      {
+        "lo": 0.0,
+        "hi": 0.5,
+        "n": 0,
+        "accuracy": null,
+        "mean_confidence": null
+      },
+      {
+        "lo": 0.5,
+        "hi": 0.6,
+        "n": 0,
+        "accuracy": null,
+        "mean_confidence": null
+      },
+      {
+        "lo": 0.6,
+        "hi": 0.7,
+        "n": 0,
+        "accuracy": null,
+        "mean_confidence": null
+      },
+      {
+        "lo": 0.7,
+        "hi": 0.8,
+        "n": 0,
+        "accuracy": null,
+        "mean_confidence": null
+      },
+      {
+        "lo": 0.8,
+        "hi": 0.9,
+        "n": 2,
+        "accuracy": 1.0,
+        "mean_confidence": 0.8
+      },
+      {
+        "lo": 0.9,
+        "hi": 1.0,
+        "n": 540,
+        "accuracy": 0.9481,
+        "mean_confidence": 0.9959
+      }
+    ]
+  },
+  "performance": {
+    "documents": 70,
+    "documents_with_fresh_inference": 0,
+    "model_latency_s": {
+      "mean": 93.45,
+      "p50": 79.64,
+      "p95": 179.21,
+      "min": 38.01,
+      "max": 272.67,
+      "n": 70
+    },
+    "pipeline_latency_s": {
+      "mean": null,
+      "p95": null,
+      "n": 0
+    },
+    "tokens": {
+      "mean_in": 997.8,
+      "mean_out": 503.0,
+      "total_in": 69848,
+      "total_out": 35210
+    },
+    "generation_tokens_per_s": 5.38
+  },
+  "cost": {
+    "api_spend_usd": 0.0,
+    "api_spend_note": "All inference ran locally. No API was called and nothing was billed.",
+    "derived_hosted_equivalent": {
+      "model": "claude-opus-5-5",
+      "input_per_mtok_usd": 4.0,
+      "output_per_mtok_usd": 20.0,
+      "total_usd": 0.9836,
+      "per_document_usd": 0.01405,
+      "per_1000_documents_usd": 14.05,
+      "basis": "DERIVED ESTIMATE, not incurred spend: measured local token counts multiplied by published list prices. Shown to size the cost local inference avoids."
+    }
+  },
+  "review_effort_estimate": {
+    "is_estimate": true,
+    "label": "ESTIMATE, not a measurement",
+    "assumptions": {
+      "manual_minutes_per_doc": 7.0,
+      "assisted_minutes_per_doc": 2.0,
+      "source": "Analyst estimate for this project, not an industry benchmark and not measured. 7 min assumes manual keying of ~12 fields plus a cross-check; 2 min assumes confirming pre-filled fields and correcting flagged ones."
+    },
+    "documents": 70,
+    "documents_needing_human_attention": 30,
+    "manual_review_minutes_total": 490.0,
+    "clauseiq_review_minutes_total": 60.0,
+    "minutes_saved": 430.0,
+    "reduction_pct": 0.8776,
+    "caveat": "Human minutes per document are assumed, not observed: no human was timed reviewing these documents. Only the share of documents routed to review is measured. Treat the reduction as the arithmetic consequence of the stated assumptions, not as an observed productivity result."
+  },
+  "threshold_sweep": {
+    "configured": 0.7,
+    "rows": [
+      {
+        "threshold": 0.5,
+        "auto_approved": 40,
+        "routed": 30,
+        "pct_auto": 0.5714,
+        "defect_recall": 1.0,
+        "defects_missed": 0,
+        "routing_precision": 0.7,
+        "false_alarm_rate": 0.1837
+      },
+      {
+        "threshold": 0.55,
+        "auto_approved": 40,
+        "routed": 30,
+        "pct_auto": 0.5714,
+        "defect_recall": 1.0,
+        "defects_missed": 0,
+        "routing_precision": 0.7,
+        "false_alarm_rate": 0.1837
+      },
+      {
+        "threshold": 0.6,
+        "auto_approved": 40,
+        "routed": 30,
+        "pct_auto": 0.5714,
+        "defect_recall": 1.0,
+        "defects_missed": 0,
+        "routing_precision": 0.7,
+        "false_alarm_rate": 0.1837
+      },
+      {
+        "threshold": 0.65,
+        "auto_approved": 40,
+        "routed": 30,
+        "pct_auto": 0.5714,
+        "defect_recall": 1.0,
+        "defects_missed": 0,
+        "routing_precision": 0.7,
+        "false_alarm_rate": 0.1837
+      },
+      {
+        "threshold": 0.7,
+        "auto_approved": 40,
+        "routed": 30,
+        "pct_auto": 0.5714,
+        "defect_recall": 1.0,
+        "defects_missed": 0,
+        "routing_precision": 0.7,
+        "false_alarm_rate": 0.1837
+      },
+      {
+        "threshold": 0.75,
+        "auto_approved": 40,
+        "routed": 30,
+        "pct_auto": 0.5714,
+        "defect_recall": 1.0,
+        "defects_missed": 0,
+        "routing_precision": 0.7,
+        "false_alarm_rate": 0.1837
+      },
+      {
+        "threshold": 0.8,
+        "auto_approved": 40,
+        "routed": 30,
+        "pct_auto": 0.5714,
+        "defect_recall": 1.0,
+        "defects_missed": 0,
+        "routing_precision": 0.7,
+        "false_alarm_rate": 0.1837
+      },
+      {
+        "threshold": 0.85,
+        "auto_approved": 40,
+        "routed": 30,
+        "pct_auto": 0.5714,
+        "defect_recall": 1.0,
+        "defects_missed": 0,
+        "routing_precision": 0.7,
+        "false_alarm_rate": 0.1837
+      },
+      {
+        "threshold": 0.9,
+        "auto_approved": 40,
+        "routed": 30,
+        "pct_auto": 0.5714,
+        "defect_recall": 1.0,
+        "defects_missed": 0,
+        "routing_precision": 0.7,
+        "false_alarm_rate": 0.1837
+      }
+    ],
+    "forced_to_review_by_hard_rules": 30,
+    "threshold_could_decide": 40,
+    "lowest_non_forced_confidence": 0.9328,
+    "highest_non_forced_confidence": 0.99,
+    "threshold_is_inert": true
+  },
+  "rag": {
+    "questions": 36,
+    "answerable": 30,
+    "unanswerable": 6,
+    "retrieval_recall": 1.0,
+    "answered": 30,
+    "false_refusal_rate": 0.0,
+    "citation_precision": 0.9417,
+    "gold_document_cited_rate": 1.0,
+    "uncited_answers": 0,
+    "unresolvable_citation_rate": 0.0,
+    "keyword_recall_proxy": 1.0,
+    "refusal_accuracy": 1.0,
+    "correct_refusals": 6,
+    "mean_latency_s": 0.65,
+    "per_question": [
+      {
+        "id": "q01",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.6348,
+        "gold_docs": [
+          "rbi-kyc-02-risk-categorisation"
+        ],
+        "retrieved_docs": [
+          "rbi-kyc-02-risk-categorisation",
+          "rbi-kyc-05-records-retention"
+        ],
+        "cited_docs": [
+          "rbi-kyc-02-risk-categorisation",
+          "rbi-kyc-02-risk-categorisation"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q02",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.6847,
+        "gold_docs": [
+          "rbi-kyc-02-risk-categorisation"
+        ],
+        "retrieved_docs": [
+          "irdai-12-health-claim-documents",
+          "rbi-aml-06-monitoring-str",
+          "rbi-kyc-02-risk-categorisation"
+        ],
+        "cited_docs": [
+          "rbi-kyc-02-risk-categorisation",
+          "rbi-kyc-02-risk-categorisation"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q03",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.5261,
+        "gold_docs": [
+          "rbi-kyc-01-customer-identification"
+        ],
+        "retrieved_docs": [
+          "dpdp-14-minimisation-and-retention",
+          "rbi-kyc-01-customer-identification",
+          "rbi-kyc-07-address-proof"
+        ],
+        "cited_docs": [
+          "rbi-kyc-01-customer-identification"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q04",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.6581,
+        "gold_docs": [
+          "rbi-kyc-01-customer-identification"
+        ],
+        "retrieved_docs": [
+          "rbi-kyc-01-customer-identification",
+          "rbi-kyc-07-address-proof"
+        ],
+        "cited_docs": [
+          "rbi-kyc-01-customer-identification",
+          "rbi-kyc-01-customer-identification",
+          "rbi-kyc-07-address-proof",
+          "rbi-kyc-01-customer-identification"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q05",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.7399,
+        "gold_docs": [
+          "dpdp-14-minimisation-and-retention",
+          "rbi-kyc-01-customer-identification"
+        ],
+        "retrieved_docs": [
+          "dpdp-13-consent-and-notice",
+          "rbi-kyc-01-customer-identification",
+          "rbi-kyc-05-records-retention"
+        ],
+        "cited_docs": [
+          "rbi-kyc-01-customer-identification"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q06",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.6734,
+        "gold_docs": [
+          "rbi-kyc-03-vcip"
+        ],
+        "retrieved_docs": [
+          "rbi-aml-06-monitoring-str",
+          "rbi-kyc-03-vcip",
+          "rbi-kyc-05-records-retention"
+        ],
+        "cited_docs": [
+          "rbi-kyc-03-vcip"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q07",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.7895,
+        "gold_docs": [
+          "rbi-kyc-03-vcip"
+        ],
+        "retrieved_docs": [
+          "rbi-kyc-01-customer-identification",
+          "rbi-kyc-03-vcip",
+          "rbi-kyc-05-records-retention"
+        ],
+        "cited_docs": [
+          "rbi-kyc-03-vcip"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q08",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.7321,
+        "gold_docs": [
+          "rbi-kyc-04-beneficial-ownership"
+        ],
+        "retrieved_docs": [
+          "dpdp-15-rights-and-fiduciaries",
+          "rbi-kyc-04-beneficial-ownership"
+        ],
+        "cited_docs": [
+          "rbi-kyc-04-beneficial-ownership",
+          "rbi-kyc-04-beneficial-ownership"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q09",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.7678,
+        "gold_docs": [
+          "rbi-kyc-04-beneficial-ownership"
+        ],
+        "retrieved_docs": [
+          "rbi-kyc-04-beneficial-ownership",
+          "rbi-lending-09-digital-lending"
+        ],
+        "cited_docs": [
+          "rbi-kyc-04-beneficial-ownership",
+          "rbi-kyc-04-beneficial-ownership",
+          "rbi-kyc-04-beneficial-ownership"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q10",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.6133,
+        "gold_docs": [
+          "rbi-kyc-04-beneficial-ownership"
+        ],
+        "retrieved_docs": [
+          "rbi-kyc-03-vcip",
+          "rbi-kyc-04-beneficial-ownership"
+        ],
+        "cited_docs": [
+          "rbi-kyc-04-beneficial-ownership"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q11",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.7468,
+        "gold_docs": [
+          "rbi-kyc-05-records-retention"
+        ],
+        "retrieved_docs": [
+          "rbi-kyc-01-customer-identification",
+          "rbi-kyc-02-risk-categorisation",
+          "rbi-kyc-05-records-retention"
+        ],
+        "cited_docs": [
+          "rbi-kyc-05-records-retention",
+          "rbi-kyc-05-records-retention"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q12",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.5482,
+        "gold_docs": [
+          "rbi-kyc-05-records-retention"
+        ],
+        "retrieved_docs": [
+          "rbi-kyc-01-customer-identification",
+          "rbi-kyc-05-records-retention"
+        ],
+        "cited_docs": [
+          "rbi-kyc-05-records-retention"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q13",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.652,
+        "gold_docs": [
+          "rbi-aml-06-monitoring-str"
+        ],
+        "retrieved_docs": [
+          "rbi-aml-06-monitoring-str",
+          "rbi-kyc-01-customer-identification",
+          "rbi-kyc-05-records-retention"
+        ],
+        "cited_docs": [
+          "rbi-aml-06-monitoring-str",
+          "rbi-aml-06-monitoring-str"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q14",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.8043,
+        "gold_docs": [
+          "rbi-aml-06-monitoring-str"
+        ],
+        "retrieved_docs": [
+          "dpdp-14-minimisation-and-retention",
+          "rbi-aml-06-monitoring-str"
+        ],
+        "cited_docs": [
+          "rbi-aml-06-monitoring-str",
+          "rbi-aml-06-monitoring-str"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q15",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.6075,
+        "gold_docs": [
+          "rbi-aml-06-monitoring-str"
+        ],
+        "retrieved_docs": [
+          "dpdp-13-consent-and-notice",
+          "rbi-aml-06-monitoring-str",
+          "rbi-kyc-01-customer-identification"
+        ],
+        "cited_docs": [
+          "rbi-aml-06-monitoring-str"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q16",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.4807,
+        "gold_docs": [
+          "rbi-kyc-07-address-proof"
+        ],
+        "retrieved_docs": [
+          "rbi-kyc-01-customer-identification",
+          "rbi-kyc-07-address-proof"
+        ],
+        "cited_docs": [
+          "rbi-kyc-07-address-proof"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q17",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.4927,
+        "gold_docs": [
+          "rbi-kyc-07-address-proof"
+        ],
+        "retrieved_docs": [
+          "rbi-kyc-01-customer-identification",
+          "rbi-kyc-07-address-proof"
+        ],
+        "cited_docs": [
+          "rbi-kyc-07-address-proof"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q18",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.6997,
+        "gold_docs": [
+          "rbi-lending-08-fair-practices-kfs"
+        ],
+        "retrieved_docs": [
+          "rbi-lending-08-fair-practices-kfs",
+          "rbi-lending-09-digital-lending"
+        ],
+        "cited_docs": [
+          "rbi-lending-08-fair-practices-kfs",
+          "rbi-lending-08-fair-practices-kfs",
+          "rbi-lending-09-digital-lending"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q19",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.6346,
+        "gold_docs": [
+          "rbi-lending-08-fair-practices-kfs"
+        ],
+        "retrieved_docs": [
+          "rbi-lending-08-fair-practices-kfs",
+          "rbi-lending-09-digital-lending"
+        ],
+        "cited_docs": [
+          "rbi-lending-08-fair-practices-kfs",
+          "rbi-lending-08-fair-practices-kfs",
+          "rbi-lending-09-digital-lending"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q20",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.7115,
+        "gold_docs": [
+          "rbi-lending-09-digital-lending"
+        ],
+        "retrieved_docs": [
+          "rbi-lending-08-fair-practices-kfs",
+          "rbi-lending-09-digital-lending"
+        ],
+        "cited_docs": [
+          "rbi-lending-09-digital-lending"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q21",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.7133,
+        "gold_docs": [
+          "rbi-lending-09-digital-lending"
+        ],
+        "retrieved_docs": [
+          "rbi-kyc-04-beneficial-ownership",
+          "rbi-lending-08-fair-practices-kfs",
+          "rbi-lending-09-digital-lending"
+        ],
+        "cited_docs": [
+          "rbi-lending-09-digital-lending"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q22",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.7913,
+        "gold_docs": [
+          "irdai-10-claim-timelines"
+        ],
+        "retrieved_docs": [
+          "irdai-10-claim-timelines",
+          "irdai-11-policyholder-protection"
+        ],
+        "cited_docs": [
+          "irdai-10-claim-timelines"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q23",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.7209,
+        "gold_docs": [
+          "irdai-10-claim-timelines"
+        ],
+        "retrieved_docs": [
+          "irdai-10-claim-timelines",
+          "irdai-11-policyholder-protection",
+          "irdai-12-health-claim-documents"
+        ],
+        "cited_docs": [
+          "irdai-10-claim-timelines",
+          "irdai-12-health-claim-documents"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q24",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.5236,
+        "gold_docs": [
+          "irdai-10-claim-timelines"
+        ],
+        "retrieved_docs": [
+          "irdai-10-claim-timelines",
+          "irdai-11-policyholder-protection",
+          "irdai-12-health-claim-documents",
+          "rbi-kyc-01-customer-identification"
+        ],
+        "cited_docs": [
+          "irdai-10-claim-timelines"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q25",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.6977,
+        "gold_docs": [
+          "irdai-11-policyholder-protection"
+        ],
+        "retrieved_docs": [
+          "irdai-10-claim-timelines",
+          "irdai-11-policyholder-protection",
+          "rbi-kyc-02-risk-categorisation"
+        ],
+        "cited_docs": [
+          "irdai-11-policyholder-protection"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q26",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.6627,
+        "gold_docs": [
+          "irdai-12-health-claim-documents"
+        ],
+        "retrieved_docs": [
+          "irdai-10-claim-timelines",
+          "irdai-11-policyholder-protection",
+          "irdai-12-health-claim-documents"
+        ],
+        "cited_docs": [
+          "irdai-12-health-claim-documents"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q27",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.5171,
+        "gold_docs": [
+          "dpdp-13-consent-and-notice"
+        ],
+        "retrieved_docs": [
+          "dpdp-13-consent-and-notice",
+          "rbi-lending-08-fair-practices-kfs",
+          "rbi-lending-09-digital-lending"
+        ],
+        "cited_docs": [
+          "dpdp-13-consent-and-notice"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q28",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.5185,
+        "gold_docs": [
+          "dpdp-14-minimisation-and-retention"
+        ],
+        "retrieved_docs": [
+          "dpdp-14-minimisation-and-retention",
+          "rbi-kyc-01-customer-identification",
+          "rbi-kyc-02-risk-categorisation",
+          "rbi-kyc-03-vcip"
+        ],
+        "cited_docs": [
+          "dpdp-14-minimisation-and-retention"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q29",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.5437,
+        "gold_docs": [
+          "dpdp-15-rights-and-fiduciaries"
+        ],
+        "retrieved_docs": [
+          "dpdp-13-consent-and-notice",
+          "dpdp-15-rights-and-fiduciaries",
+          "rbi-lending-09-digital-lending"
+        ],
+        "cited_docs": [
+          "dpdp-15-rights-and-fiduciaries",
+          "dpdp-15-rights-and-fiduciaries",
+          "rbi-lending-09-digital-lending"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "q30",
+        "answerable": true,
+        "insufficient": false,
+        "top_score": 0.6394,
+        "gold_docs": [
+          "dpdp-15-rights-and-fiduciaries"
+        ],
+        "retrieved_docs": [
+          "dpdp-14-minimisation-and-retention",
+          "dpdp-15-rights-and-fiduciaries"
+        ],
+        "cited_docs": [
+          "dpdp-15-rights-and-fiduciaries"
+        ],
+        "unresolved": [],
+        "keyword_hit": true
+      },
+      {
+        "id": "u01",
+        "answerable": false,
+        "insufficient": true,
+        "top_score": 0.0301,
+        "gold_docs": [],
+        "retrieved_docs": [
+          "dpdp-15-rights-and-fiduciaries",
+          "rbi-kyc-04-beneficial-ownership",
+          "rbi-kyc-05-records-retention",
+          "rbi-lending-09-digital-lending"
+        ],
+        "cited_docs": [],
+        "unresolved": []
+      },
+      {
+        "id": "u02",
+        "answerable": false,
+        "insufficient": true,
+        "top_score": 0.0745,
+        "gold_docs": [],
+        "retrieved_docs": [
+          "dpdp-13-consent-and-notice",
+          "rbi-aml-06-monitoring-str",
+          "rbi-kyc-02-risk-categorisation",
+          "rbi-kyc-04-beneficial-ownership"
+        ],
+        "cited_docs": [],
+        "unresolved": []
+      },
+      {
+        "id": "u03",
+        "answerable": false,
+        "insufficient": true,
+        "top_score": 0.193,
+        "gold_docs": [],
+        "retrieved_docs": [
+          "irdai-11-policyholder-protection",
+          "rbi-aml-06-monitoring-str",
+          "rbi-kyc-05-records-retention",
+          "rbi-lending-08-fair-practices-kfs"
+        ],
+        "cited_docs": [],
+        "unresolved": []
+      },
+      {
+        "id": "u04",
+        "answerable": false,
+        "insufficient": true,
+        "top_score": 0.4268,
+        "gold_docs": [],
+        "retrieved_docs": [
+          "dpdp-13-consent-and-notice",
+          "rbi-lending-08-fair-practices-kfs",
+          "rbi-lending-09-digital-lending"
+        ],
+        "cited_docs": [],
+        "unresolved": []
+      },
+      {
+        "id": "u05",
+        "answerable": false,
+        "insufficient": true,
+        "top_score": 0.4203,
+        "gold_docs": [],
+        "retrieved_docs": [
+          "irdai-11-policyholder-protection",
+          "rbi-lending-08-fair-practices-kfs",
+          "rbi-lending-09-digital-lending"
+        ],
+        "cited_docs": [],
+        "unresolved": []
+      },
+      {
+        "id": "u06",
+        "answerable": false,
+        "insufficient": true,
+        "top_score": 0.3249,
+        "gold_docs": [],
+        "retrieved_docs": [
+          "rbi-kyc-04-beneficial-ownership",
+          "rbi-lending-08-fair-practices-kfs",
+          "rbi-lending-09-digital-lending"
+        ],
+        "cited_docs": [],
+        "unresolved": []
+      }
+    ]
+  }
+}
